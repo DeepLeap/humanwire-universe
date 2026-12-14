@@ -1,0 +1,3369 @@
+{
+  "hard_cap_usd": 85.0,
+  "spent_usd": 0.408042,
+  "remaining_usd": 84.591958,
+  "dry_run": true,
+  "call_count": 336,
+  "entries": [
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.822073+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-000",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.822073+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-001",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.822073+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-002",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.822073+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-003",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.822073+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-004",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.822073+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-005",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.825082+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-006",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.825082+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-007",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.825589+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-008",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.825589+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-009",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.825589+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-010",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.825589+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-011",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.825589+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-012",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.827152+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-013",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.827558+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-014",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.828067+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-015",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.828067+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-016",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.828067+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-017",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.828067+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-018",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.828067+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-019",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.828067+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-020",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.828067+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-021",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.828067+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-022",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.828067+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-023",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.828067+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-024",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.828067+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-025",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.828067+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-026",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.828067+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-027",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.828067+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-028",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.833202+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "baseline_no_memory:swebench-lite-029",
+      "input_tokens": 3800,
+      "output_tokens": 750,
+      "cost_usd": 0.00102,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.833558+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-000",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.834244+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-001",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.834244+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-002",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.834244+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-003",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.834244+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-004",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.834244+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-005",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.834244+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-006",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.834244+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-007",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.834244+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-008",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.834244+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-009",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.834244+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-010",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.834244+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-011",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.834244+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-012",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.839275+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-013",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.839667+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-014",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.839667+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-015",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.839667+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-016",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.839667+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-017",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.839667+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-018",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.839667+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-019",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.839667+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-020",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.843233+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-021",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.843736+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-022",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.843736+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-023",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.843736+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-024",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.845352+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-025",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.845861+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-026",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.845861+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-027",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.845861+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-028",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.845861+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "positive_capsule_only:swebench-lite-029",
+      "input_tokens": 4400,
+      "output_tokens": 750,
+      "cost_usd": 0.00111,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.845861+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-000",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.845861+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-001",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.845861+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-002",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.845861+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-003",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.845861+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-004",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.845861+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-005",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.845861+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-006",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.851781+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-007",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.851781+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-008",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.851781+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-009",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.851781+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-010",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.851781+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-011",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.851781+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-012",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.851781+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-013",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.851781+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-014",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.851781+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-015",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.851781+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-016",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.851781+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-017",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.857801+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-018",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.857801+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-019",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.857801+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-020",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.859845+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-021",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.860397+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-022",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.860905+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-023",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.860905+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-024",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.860905+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-025",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.860905+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-026",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.863517+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-027",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.864486+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-028",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.864486+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "dual_channel_solution_tombstone:swebench-lite-029",
+      "input_tokens": 4600,
+      "output_tokens": 750,
+      "cost_usd": 0.00114,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.864486+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-000",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.864486+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-001",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.864486+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-002",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.864486+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-003",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.864486+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-004",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.864486+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-005",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.869895+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-006",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.869895+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-007",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.869895+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-008",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.869895+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-009",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.869895+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-010",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.869895+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-011",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.869895+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-012",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.874408+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-013",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.874408+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-014",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.875955+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-015",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.875955+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-016",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.875955+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-017",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.875955+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-018",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.875955+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-019",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.875955+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-020",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.875955+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-021",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.875955+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-022",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.882602+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-023",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.883823+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-024",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.884523+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-025",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.885037+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-026",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.886218+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-027",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.886951+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-028",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.887719+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "v03_look_at_me_pointer_progressive:swebench-lite-029",
+      "input_tokens": 3920,
+      "output_tokens": 750,
+      "cost_usd": 0.001038,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.888795+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-000",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.889964+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-001",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.889964+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-002",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.889964+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-003",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.889964+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-004",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.892496+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-005",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.892496+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-006",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.894184+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-007",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.894184+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-008",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.894184+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-009",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.894184+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-010",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.894184+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-011",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.894184+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-012",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.894184+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-013",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.900291+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-014",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.900291+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-015",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.902334+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-016",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.902334+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-017",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.902334+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-018",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.902334+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-019",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.902334+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-020",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.906920+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-021",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.906920+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-022",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.906920+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-023",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.906920+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-024",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.909922+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-025",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.909922+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-026",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.911995+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-027",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.912870+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-028",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.912870+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-029",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.912870+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-030",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.912870+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-031",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.912870+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-032",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.912870+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-033",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.918340+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-034",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.918340+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-035",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.918340+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-036",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.918340+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-037",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.918340+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-038",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.923043+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "without_customs:dojo-039",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.924108+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-000",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.924531+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-001",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.924531+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-002",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.927127+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-003",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.928155+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-004",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.929183+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-005",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.930168+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-006",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.931260+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-007",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.932293+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-008",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.933315+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-009",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.934338+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-010",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.935365+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-011",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.936222+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-012",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.937737+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-013",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.938767+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-014",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.939859+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-015",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.940867+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-016",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.940867+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-017",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.942279+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-018",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.943797+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-019",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.943797+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-020",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.943797+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-021",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.943797+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-022",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.943797+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-023",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.949298+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-024",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.949298+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-025",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.949298+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-026",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.949298+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-027",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.949298+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-028",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.954408+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-029",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.955453+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-030",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.955453+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-031",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.955453+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-032",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.955453+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-033",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.959991+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-034",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.961409+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-035",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.961409+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-036",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.961409+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-037",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.961409+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-038",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.961409+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_hw_customs_gate:dojo-039",
+      "input_tokens": 2100,
+      "output_tokens": 450,
+      "cost_usd": 0.000585,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.966515+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-000",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.967594+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-001",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.967594+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-002",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.970603+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-003",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.971678+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-004",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.972549+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-005",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.973998+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-006",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.973998+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-007",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.973998+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-008",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.973998+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-009",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.978697+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-010",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.979064+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-011",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.979064+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-012",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.979064+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-013",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.979064+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-014",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.985142+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-015",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.985665+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-016",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.985665+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-017",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.985665+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-018",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.985665+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-019",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.991154+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-020",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.992662+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-021",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.994075+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-022",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.995076+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-023",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.996562+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-024",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.997521+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-025",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:46.999583+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-026",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.000095+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-027",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.000095+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-028",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.004207+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-029",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.004207+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-030",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.004207+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-031",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.004207+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-032",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.009564+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-033",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.010072+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-034",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.010072+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-035",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.010072+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-036",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.014081+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-037",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.016038+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-038",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.016038+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "with_v03_pointer_fastpath:dojo-039",
+      "input_tokens": 1650,
+      "output_tokens": 450,
+      "cost_usd": 0.000517,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.016038+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-000",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.016038+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-000",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.021473+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-000",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.021473+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-000",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.021473+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-001",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.021473+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-001",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.025978+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-001",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.027524+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-001",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.027524+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-002",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.027524+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-002",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.027524+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-002",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.027524+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-002",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.034007+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-003",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.034007+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-003",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.034007+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-003",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.034007+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-003",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.040144+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-004",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.040144+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-004",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.040144+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-004",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.040144+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-004",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.045751+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-005",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.046854+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-005",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.047363+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-005",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.047363+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-005",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.050428+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-006",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.050934+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-006",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.052290+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-006",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.052290+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-006",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.052290+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-007",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.052290+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-007",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.057738+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-007",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.059742+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-007",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.059742+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-008",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.059742+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-008",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.063861+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-008",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.063861+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-008",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.063861+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-009",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.063861+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-009",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.069874+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-009",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.069874+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-009",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.069874+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-010",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.069874+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-010",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.069874+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-010",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.076583+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-010",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.076583+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-011",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.076583+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-011",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.082053+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-011",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.083564+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-011",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.083564+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-012",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.083564+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-012",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.087740+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-012",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.088197+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-012",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.088197+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-013",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.092701+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-013",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.094193+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-013",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.094193+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-013",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.094193+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-014",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.094193+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-014",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.100217+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-014",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.100217+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-014",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.100217+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-015",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.100217+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-015",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.100217+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-015",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.107145+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-015",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.107145+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-016",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.110160+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-016",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.112303+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-016",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.112303+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-016",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.112303+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-017",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.112303+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-017",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.118401+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-017",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.118401+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-017",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.121451+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-018",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.122505+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-018",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.124499+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-018",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.125008+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-018",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.125008+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-019",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.129017+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-019",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.131076+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-019",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.131076+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-019",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.131076+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-020",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.134614+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-020",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.137548+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-020",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.137548+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-020",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.137548+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-021",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.141058+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-021",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.143177+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-021",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.143177+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-021",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.148981+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-022",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.148981+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-022",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.148981+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-022",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.148981+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-022",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.154896+00:00",
+      "model": "claude-sonnet-4",
+      "family": "anthropic",
+      "task_id": "blind-court-L3-023",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.0075,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.154896+00:00",
+      "model": "gpt-4o-mini",
+      "family": "openai",
+      "task_id": "blind-court-L2-023",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.159933+00:00",
+      "model": "gemini-2.5-flash",
+      "family": "google",
+      "task_id": "blind-court-L2-023",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.000342,
+      "dry_run": true
+    },
+    {
+      "timestamp_utc": "2026-11-25T10:50:47.161414+00:00",
+      "model": "deepseek-chat",
+      "family": "deepseek",
+      "task_id": "blind-court-L3-023",
+      "input_tokens": 1400,
+      "output_tokens": 220,
+      "cost_usd": 0.00062,
+      "dry_run": true
+    }
+  ]
+}

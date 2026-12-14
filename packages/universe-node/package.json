@@ -1,0 +1,13 @@
+{
+  "name": "@humanwire/universe-node",
+  "version": "0.3.0",
+  "description": "HumanWire Universe v0.3 pluggable autonomous node: open facet_coordinates & tombstone compaction, counterfactual holdout_audit, Look-at-Me progressive pointer disclosure, L1/L2/L3 symbiosis ledger, objective fraud-proof bond/cooldown timelock, and BLAKE2b Tit-for-Tat storage.",
+  "type": "module",
+  "main": "./index.js",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {},
+  "author": "YUKE · DeepLeap <dangiakodi@gmail.com>",
+  "license": "Apache-2.0"
+}

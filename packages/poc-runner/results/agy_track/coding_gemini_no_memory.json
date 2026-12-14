@@ -1,0 +1,30 @@
+{
+  "model_tag": "gemini",
+  "arm": "no_memory",
+  "solutions": [
+    {
+      "task_id": "CODE-01",
+      "code": "def add_event(event: str, bucket: list[str] = None) -> list[str]:\n    if bucket is None:\n        bucket = []\n    bucket.append(event)\n    return bucket\n"
+    },
+    {
+      "task_id": "CODE-02",
+      "code": "from decimal import Decimal\n\ndef sum_cents_from_dollars(prices: list[str]) -> int:\n    return int(sum((Decimal(p) for p in prices), Decimal(0)) * 100)\n"
+    },
+    {
+      "task_id": "CODE-03",
+      "code": "import threading\n\ndef transfer_locked(locks: dict[int, threading.Lock], balances: dict[int, int], src: int, dst: int, amount: int) -> bool:\n    if src == dst:\n        with locks[src]:\n            if balances[src] < amount:\n                return False\n            balances[src] -= amount\n            balances[dst] += amount\n            return True\n\n    first, second = (src, dst) if src < dst else (dst, src)\n    with locks[first]:\n        with locks[second]:\n            if balances[src] < amount:\n                return False\n            balances[src] -= amount\n            balances[dst] += amount\n            return True\n"
+    },
+    {
+      "task_id": "CODE-04",
+      "code": "import os\nfrom pathlib import Path\n\ndef safe_join_extract(base_dir: str, member_path: str) -> str:\n    if not member_path:\n        raise ValueError(\"traversal: empty path\")\n    if os.path.isabs(member_path) or member_path.startswith(('/', '\\\\')):\n        raise ValueError(\"traversal: absolute path\")\n    drive, _ = os.path.splitdrive(member_path)\n    if drive:\n        raise ValueError(\"traversal: drive specified\")\n\n    normalized = member_path.replace('\\\\', '/')\n    if normalized.startswith('/'):\n        raise ValueError(\"traversal: absolute path\")\n\n    base = Path(base_dir).resolve()\n    target = (base / normalized).resolve()\n\n    try:\n        rel = target.relative_to(base)\n        if str(rel) in ('.', ''):\n            raise ValueError(\"traversal: target must be strictly inside base_dir\")\n    except ValueError:\n        raise ValueError(\"traversal: path escapes base_dir\")\n\n    return str(target)\n"
+    },
+    {
+      "task_id": "CODE-05",
+      "code": "import hmac\nimport hashlib\n\ndef verify_hmac_hex(secret: bytes, payload: bytes, sig_hex: str) -> bool:\n    try:\n        if not isinstance(sig_hex, str):\n            return False\n        sig_bytes = bytes.fromhex(sig_hex)\n        expected_bytes = hmac.new(secret, payload, hashlib.sha256).digest()\n        return hmac.compare_digest(expected_bytes, sig_bytes)\n    except Exception:\n        return False\n"
+    },
+    {
+      "task_id": "CODE-06",
+      "code": "import asyncio\n\nasync def fetch_all_values(sync_fn, keys: list[str]) -> list[str]:\n    return await asyncio.gather(*(asyncio.to_thread(sync_fn, k) for k in keys))\n"
+    }
+  ]
+}

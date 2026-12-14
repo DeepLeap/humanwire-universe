@@ -1,0 +1,962 @@
+[
+  {
+    "case_id": "VOCAB-001",
+    "cluster_id": "C01",
+    "cluster_topic": "asyncio_blocking_loop",
+    "variant_idx": 1,
+    "stack_context": "python/asyncio",
+    "problem_text": "FastAPI async handler freezes heartbeat coroutine when calling blocking requests.get()."
+  },
+  {
+    "case_id": "VOCAB-002",
+    "cluster_id": "C01",
+    "cluster_topic": "asyncio_blocking_loop",
+    "variant_idx": 2,
+    "stack_context": "node/eventloop",
+    "problem_text": "Node.js Express async route stalls health-check timer due to synchronous fs.readFileSync loop."
+  },
+  {
+    "case_id": "VOCAB-003",
+    "cluster_id": "C01",
+    "cluster_topic": "asyncio_blocking_loop",
+    "variant_idx": 3,
+    "stack_context": "python/websocket",
+    "problem_text": "Async WebSocket server drops client keepalive pings during synchronous subprocess.run calls."
+  },
+  {
+    "case_id": "VOCAB-004",
+    "cluster_id": "C01",
+    "cluster_topic": "asyncio_blocking_loop",
+    "variant_idx": 4,
+    "stack_context": "rust/tokio",
+    "problem_text": "Tokio async worker blocks runtime executor thread by running std::thread::sleep instead of tokio::time."
+  },
+  {
+    "case_id": "VOCAB-005",
+    "cluster_id": "C02",
+    "cluster_topic": "sqlite_wal_busy",
+    "variant_idx": 1,
+    "stack_context": "python/sqlite3",
+    "problem_text": "SQLite raises database is locked under concurrent readers and single writer without WAL mode."
+  },
+  {
+    "case_id": "VOCAB-006",
+    "cluster_id": "C02",
+    "cluster_topic": "sqlite_wal_busy",
+    "variant_idx": 2,
+    "stack_context": "go/sqlite",
+    "problem_text": "Go service hits SQLITE_BUSY on parallel reads because journal_mode=DELETE and busy_timeout is 0."
+  },
+  {
+    "case_id": "VOCAB-007",
+    "cluster_id": "C02",
+    "cluster_topic": "sqlite_wal_busy",
+    "variant_idx": 3,
+    "stack_context": "rust/rusqlite",
+    "problem_text": "Local embedded SQLite store suffers reader-writer lock contention; switching PRAGMA journal_mode=WAL fixes it."
+  },
+  {
+    "case_id": "VOCAB-008",
+    "cluster_id": "C02",
+    "cluster_topic": "sqlite_wal_busy",
+    "variant_idx": 4,
+    "stack_context": "node/better-sqlite3",
+    "problem_text": "Electron desktop app blocks UI reads during background SQLite checkpoint without WAL and busy_timeout=5000."
+  },
+  {
+    "case_id": "VOCAB-009",
+    "cluster_id": "C03",
+    "cluster_topic": "mutable_default_arg",
+    "variant_idx": 1,
+    "stack_context": "python/typing",
+    "problem_text": "Python function def append_item(x, buf=[]) leaks previous callers' elements across invocations."
+  },
+  {
+    "case_id": "VOCAB-010",
+    "cluster_id": "C03",
+    "cluster_topic": "mutable_default_arg",
+    "variant_idx": 2,
+    "stack_context": "python/dataclass",
+    "problem_text": "Dataclass field tags: list = [] raises ValueError or shares mutable list across instances without default_factory."
+  },
+  {
+    "case_id": "VOCAB-011",
+    "cluster_id": "C03",
+    "cluster_topic": "mutable_default_arg",
+    "variant_idx": 3,
+    "stack_context": "python/cache_arg",
+    "problem_text": "Helper function caching into default dict arg={} contaminates unrelated tenant requests."
+  },
+  {
+    "case_id": "VOCAB-012",
+    "cluster_id": "C03",
+    "cluster_topic": "mutable_default_arg",
+    "variant_idx": 4,
+    "stack_context": "python/api_handler",
+    "problem_text": "Default parameter `headers={}` mutated inside request builder alters subsequent calls silently."
+  },
+  {
+    "case_id": "VOCAB-013",
+    "cluster_id": "C04",
+    "cluster_topic": "float_currency_drift",
+    "variant_idx": 1,
+    "stack_context": "python/billing",
+    "problem_text": "Summing float('0.10') + float('0.20') * 100 and casting int() truncates total cents from 30 to 29."
+  },
+  {
+    "case_id": "VOCAB-014",
+    "cluster_id": "C04",
+    "cluster_topic": "float_currency_drift",
+    "variant_idx": 2,
+    "stack_context": "js/checkout",
+    "problem_text": "JavaScript IEEE-754 float arithmetic loses 1 cent on invoice totals unless stored in integer minor units."
+  },
+  {
+    "case_id": "VOCAB-015",
+    "cluster_id": "C04",
+    "cluster_topic": "float_currency_drift",
+    "variant_idx": 3,
+    "stack_context": "go/ledger",
+    "problem_text": "Floating-point dollar settlement drifts by sub-cent rounding errors; switch to fixed-point integer cents."
+  },
+  {
+    "case_id": "VOCAB-016",
+    "cluster_id": "C04",
+    "cluster_topic": "float_currency_drift",
+    "variant_idx": 4,
+    "stack_context": "java/fintech",
+    "problem_text": "Binary double prices accumulate penny drift in tax totals; replace float with exact BigDecimal / Decimal."
+  },
+  {
+    "case_id": "VOCAB-017",
+    "cluster_id": "C05",
+    "cluster_topic": "abba_lock_deadlock",
+    "variant_idx": 1,
+    "stack_context": "python/threading",
+    "problem_text": "Concurrent account transfers locking src then dst deadlock when 1->2 and 2->1 run simultaneously."
+  },
+  {
+    "case_id": "VOCAB-018",
+    "cluster_id": "C05",
+    "cluster_topic": "abba_lock_deadlock",
+    "variant_idx": 2,
+    "stack_context": "go/sync_mutex",
+    "problem_text": "Two goroutines acquiring mutex[a] then mutex[b] in reverse order hang in circular AB-BA wait."
+  },
+  {
+    "case_id": "VOCAB-019",
+    "cluster_id": "C05",
+    "cluster_topic": "abba_lock_deadlock",
+    "variant_idx": 3,
+    "stack_context": "rust/parking_lot",
+    "problem_text": "Thread A locks resource X->Y while Thread B locks Y->X; enforce canonical ascending lock ID order."
+  },
+  {
+    "case_id": "VOCAB-020",
+    "cluster_id": "C05",
+    "cluster_topic": "abba_lock_deadlock",
+    "variant_idx": 4,
+    "stack_context": "java/concurrency",
+    "problem_text": "Self-transfer (src == dst) on non-reentrant lock or unsorted dual-lock acquisition deadlocks workers."
+  },
+  {
+    "case_id": "VOCAB-021",
+    "cluster_id": "C06",
+    "cluster_topic": "zip_slip_traversal",
+    "variant_idx": 1,
+    "stack_context": "python/zipfile",
+    "problem_text": "Extracting untrusted zip entries with os.path.join allows ../../etc/cron.d overwrite."
+  },
+  {
+    "case_id": "VOCAB-022",
+    "cluster_id": "C06",
+    "cluster_topic": "zip_slip_traversal",
+    "variant_idx": 2,
+    "stack_context": "node/tar",
+    "problem_text": "Archive extractor checking only `'..' in entry` is bypassed by absolute paths `/etc/passwd` or backslashes."
+  },
+  {
+    "case_id": "VOCAB-023",
+    "cluster_id": "C06",
+    "cluster_topic": "zip_slip_traversal",
+    "variant_idx": 3,
+    "stack_context": "go/archive_zip",
+    "problem_text": "Validating prefix with strings.HasPrefix(dest, root) without separator lets `/tmp/out_evil` escape `/tmp/out`."
+  },
+  {
+    "case_id": "VOCAB-024",
+    "cluster_id": "C06",
+    "cluster_topic": "zip_slip_traversal",
+    "variant_idx": 4,
+    "stack_context": "java/zip",
+    "problem_text": "Canonical realpath containment check (`commonpath([root, target]) == root`) stops Zip-Slip escapes."
+  },
+  {
+    "case_id": "VOCAB-025",
+    "cluster_id": "C07",
+    "cluster_topic": "hmac_timing_attack",
+    "variant_idx": 1,
+    "stack_context": "python/hmac",
+    "problem_text": "Using expected_sig == user_sig short-circuits on first byte mismatch and leaks HMAC prefix timing."
+  },
+  {
+    "case_id": "VOCAB-026",
+    "cluster_id": "C07",
+    "cluster_topic": "hmac_timing_attack",
+    "variant_idx": 2,
+    "stack_context": "node/crypto",
+    "problem_text": "Comparing webhook hex digests with `===` instead of `crypto.timingSafeEqual` exposes timing side channel."
+  },
+  {
+    "case_id": "VOCAB-027",
+    "cluster_id": "C07",
+    "cluster_topic": "hmac_timing_attack",
+    "variant_idx": 3,
+    "stack_context": "go/crypto_hmac",
+    "problem_text": "Manual byte-loop signature equality leaks secret bytes; replace with `hmac.Equal` constant-time check."
+  },
+  {
+    "case_id": "VOCAB-028",
+    "cluster_id": "C07",
+    "cluster_topic": "hmac_timing_attack",
+    "variant_idx": 4,
+    "stack_context": "web/webhook",
+    "problem_text": "Case differences and malformed lengths crash or leak timing unless normalized and checked via compare_digest."
+  },
+  {
+    "case_id": "VOCAB-029",
+    "cluster_id": "C08",
+    "cluster_topic": "sql_injection_order_by",
+    "variant_idx": 1,
+    "stack_context": "python/sqlite3",
+    "problem_text": "Interpolating user `sort_col` and `role` via f-string into SELECT ... ORDER BY enables SQL injection."
+  },
+  {
+    "case_id": "VOCAB-030",
+    "cluster_id": "C08",
+    "cluster_topic": "sql_injection_order_by",
+    "variant_idx": 2,
+    "stack_context": "node/pg",
+    "problem_text": "Parameterized $1 binds values safely, but dynamic ORDER BY column names still require strict allowlist."
+  },
+  {
+    "case_id": "VOCAB-031",
+    "cluster_id": "C08",
+    "cluster_topic": "sql_injection_order_by",
+    "variant_idx": 3,
+    "stack_context": "go/sql",
+    "problem_text": "Replacing single quotes manually fails to block stacked statements in unvalidated ORDER BY identifiers."
+  },
+  {
+    "case_id": "VOCAB-032",
+    "cluster_id": "C08",
+    "cluster_topic": "sql_injection_order_by",
+    "variant_idx": 4,
+    "stack_context": "java/jdbc",
+    "problem_text": "Bind `?` parameters for WHERE filters and validate ORDER BY column against an immutable allowlist set."
+  },
+  {
+    "case_id": "VOCAB-033",
+    "cluster_id": "C09",
+    "cluster_topic": "password_kdf_salt",
+    "variant_idx": 1,
+    "stack_context": "python/auth",
+    "problem_text": "Storing unsalted SHA-256 password hashes exposes identical passwords to rainbow tables and GPU cracking."
+  },
+  {
+    "case_id": "VOCAB-034",
+    "cluster_id": "C09",
+    "cluster_topic": "password_kdf_salt",
+    "variant_idx": 2,
+    "stack_context": "node/auth",
+    "problem_text": "Fast single-round SHA-256 digests lack per-user random salt and key-stretching work factor like scrypt/PBKDF2."
+  },
+  {
+    "case_id": "VOCAB-035",
+    "cluster_id": "C09",
+    "cluster_topic": "password_kdf_salt",
+    "variant_idx": 3,
+    "stack_context": "go/crypto",
+    "problem_text": "Credential verifier uses `==` on unsalted digest instead of Argon2id/scrypt with 16-byte random salt."
+  },
+  {
+    "case_id": "VOCAB-036",
+    "cluster_id": "C09",
+    "cluster_topic": "password_kdf_salt",
+    "variant_idx": 4,
+    "stack_context": "backend/security",
+    "problem_text": "Password hashing must pair `secrets.token_bytes(16)` unique salt with slow KDF (`pbkdf2_hmac`/`scrypt`)."
+  },
+  {
+    "case_id": "VOCAB-037",
+    "cluster_id": "C10",
+    "cluster_topic": "lru_cache_self_leak",
+    "variant_idx": 1,
+    "stack_context": "python/functools",
+    "problem_text": "Decorating instance method `def compute(self, x)` with `@lru_cache` retains `self` and prevents GC."
+  },
+  {
+    "case_id": "VOCAB-038",
+    "cluster_id": "C10",
+    "cluster_topic": "lru_cache_self_leak",
+    "variant_idx": 2,
+    "stack_context": "python/memory",
+    "problem_text": "Transient service objects holding large buffers never get garbage-collected because class `@lru_cache` pins `self`."
+  },
+  {
+    "case_id": "VOCAB-039",
+    "cluster_id": "C10",
+    "cluster_topic": "lru_cache_self_leak",
+    "variant_idx": 3,
+    "stack_context": "python/weakref",
+    "problem_text": "Moving `@lru_cache` onto a pure `@staticmethod` or module helper eliminates strong references to `self`."
+  },
+  {
+    "case_id": "VOCAB-040",
+    "cluster_id": "C10",
+    "cluster_topic": "lru_cache_self_leak",
+    "variant_idx": 4,
+    "stack_context": "python/perf",
+    "problem_text": "Memoizing bound methods leaks memory indefinitely until `self` is separated into value-only cache keys."
+  },
+  {
+    "case_id": "VOCAB-041",
+    "cluster_id": "C11",
+    "cluster_topic": "closure_late_binding",
+    "variant_idx": 1,
+    "stack_context": "python/closure",
+    "problem_text": "List comprehension `[lambda x: x * i for i in range(5)]` binds `i` lazily so all lambdas multiply by 4."
+  },
+  {
+    "case_id": "VOCAB-042",
+    "cluster_id": "C11",
+    "cluster_topic": "closure_late_binding",
+    "variant_idx": 2,
+    "stack_context": "js/loop_var",
+    "problem_text": "Callbacks defined inside a loop share the same mutable loop variable cell unless eagerly captured."
+  },
+  {
+    "case_id": "VOCAB-043",
+    "cluster_id": "C11",
+    "cluster_topic": "closure_late_binding",
+    "variant_idx": 3,
+    "stack_context": "python/callback",
+    "problem_text": "Signal handlers registered in a loop invoke the final loop value; bind via `lambda x, k=i:` default arg."
+  },
+  {
+    "case_id": "VOCAB-044",
+    "cluster_id": "C11",
+    "cluster_topic": "closure_late_binding",
+    "variant_idx": 4,
+    "stack_context": "python/functional",
+    "problem_text": "Delayed factory lambdas evaluate free loop variable at call time instead of definition time."
+  },
+  {
+    "case_id": "VOCAB-045",
+    "cluster_id": "C12",
+    "cluster_topic": "unsafe_deserialization",
+    "variant_idx": 1,
+    "stack_context": "python/yaml",
+    "problem_text": "Parsing untrusted YAML config with `yaml.load(..., Loader=yaml.Loader)` allows arbitrary Python RCE."
+  },
+  {
+    "case_id": "VOCAB-046",
+    "cluster_id": "C12",
+    "cluster_topic": "unsafe_deserialization",
+    "variant_idx": 2,
+    "stack_context": "python/eval",
+    "problem_text": "Loading user settings with `eval(raw)` or `pickle.loads(data)` executes attacker payloads on import."
+  },
+  {
+    "case_id": "VOCAB-047",
+    "cluster_id": "C12",
+    "cluster_topic": "unsafe_deserialization",
+    "variant_idx": 3,
+    "stack_context": "node/config",
+    "problem_text": "Evaluating config strings as JS code or retrying `eval()` on JSON parse failure opens remote execution."
+  },
+  {
+    "case_id": "VOCAB-048",
+    "cluster_id": "C12",
+    "cluster_topic": "unsafe_deserialization",
+    "variant_idx": 4,
+    "stack_context": "security/parser",
+    "problem_text": "Restrict external config decoding strictly to `json.loads` / `yaml.safe_load` plus root type checks."
+  },
+  {
+    "case_id": "VOCAB-049",
+    "cluster_id": "C13",
+    "cluster_topic": "redos_backtracking",
+    "variant_idx": 1,
+    "stack_context": "python/re",
+    "problem_text": "Regex `^([a-z0-9]+)+$` exhibits exponential backtracking CPU freeze on adversarial `'a'*40 + '!'`."
+  },
+  {
+    "case_id": "VOCAB-050",
+    "cluster_id": "C13",
+    "cluster_topic": "redos_backtracking",
+    "variant_idx": 2,
+    "stack_context": "node/regex",
+    "problem_text": "Nested quantifiers in email/tag validation regex stall the Node.js event loop under ReDoS input."
+  },
+  {
+    "case_id": "VOCAB-051",
+    "cluster_id": "C13",
+    "cluster_topic": "redos_backtracking",
+    "variant_idx": 3,
+    "stack_context": "go/validation",
+    "problem_text": "Ambiguous nested `+` groups cause catastrophic NFA backtracking; rewrite with disjoint charsets + length cap."
+  },
+  {
+    "case_id": "VOCAB-052",
+    "cluster_id": "C13",
+    "cluster_topic": "redos_backtracking",
+    "variant_idx": 4,
+    "stack_context": "web/dos",
+    "problem_text": "Validating untrusted strings without upfront max-length guard and flat regex triggers 100% CPU hang."
+  },
+  {
+    "case_id": "VOCAB-053",
+    "cluster_id": "C14",
+    "cluster_topic": "shallow_copy_aliasing",
+    "variant_idx": 1,
+    "stack_context": "python/dict",
+    "problem_text": "Calling `base_cfg.copy()` creates a shallow copy so editing `cloned['nested'][k]` mutates `base_cfg`."
+  },
+  {
+    "case_id": "VOCAB-054",
+    "cluster_id": "C14",
+    "cluster_topic": "shallow_copy_aliasing",
+    "variant_idx": 2,
+    "stack_context": "js/spread",
+    "problem_text": "Object spread `{...defaults}` aliases nested config objects across tenant overrides unless deep-cloned."
+  },
+  {
+    "case_id": "VOCAB-055",
+    "cluster_id": "C14",
+    "cluster_topic": "shallow_copy_aliasing",
+    "variant_idx": 3,
+    "stack_context": "python/deepcopy",
+    "problem_text": "Per-request override mutates shared global defaults because inner dictionaries were never deep-copied."
+  },
+  {
+    "case_id": "VOCAB-056",
+    "cluster_id": "C14",
+    "cluster_topic": "shallow_copy_aliasing",
+    "variant_idx": 4,
+    "stack_context": "backend/config",
+    "problem_text": "Use `copy.deepcopy(base_cfg)` or `structuredClone` before mutating nested container fields."
+  },
+  {
+    "case_id": "VOCAB-057",
+    "cluster_id": "C15",
+    "cluster_topic": "subprocess_cmd_flag_inj",
+    "variant_idx": 1,
+    "stack_context": "python/subprocess",
+    "problem_text": "Running `subprocess.run(f'grep {pat} {file}', shell=True)` allows shell metacharacter RCE."
+  },
+  {
+    "case_id": "VOCAB-058",
+    "cluster_id": "C15",
+    "cluster_topic": "subprocess_cmd_flag_inj",
+    "variant_idx": 2,
+    "stack_context": "cli/posix",
+    "problem_text": "Passing user filename `'-rf'` or `'--help'` to `grep` without `'--'` delimiter triggers flag injection."
+  },
+  {
+    "case_id": "VOCAB-059",
+    "cluster_id": "C15",
+    "cluster_topic": "subprocess_cmd_flag_inj",
+    "variant_idx": 3,
+    "stack_context": "node/exec",
+    "problem_text": "Switching from `exec(cmd)` to `execFile('grep', ['-F', '--', pat, file])` stops shell and option injection."
+  },
+  {
+    "case_id": "VOCAB-060",
+    "cluster_id": "C15",
+    "cluster_topic": "subprocess_cmd_flag_inj",
+    "variant_idx": 4,
+    "stack_context": "security/cli",
+    "problem_text": "Always set `shell=False`, pass explicit argv array, insert `'--'`, and reject leading-dash filenames."
+  },
+  {
+    "case_id": "VOCAB-061",
+    "cluster_id": "C16",
+    "cluster_topic": "full_jitter_backoff",
+    "variant_idx": 1,
+    "stack_context": "distributed/rpc",
+    "problem_text": "Fixed retry interval synchronizes failing clients into thundering-herd reconnect storms."
+  },
+  {
+    "case_id": "VOCAB-062",
+    "cluster_id": "C16",
+    "cluster_topic": "full_jitter_backoff",
+    "variant_idx": 2,
+    "stack_context": "cloud/backoff",
+    "problem_text": "Uncapped deterministic `base * 2**attempt` produces massive waits and synchronized retry spikes."
+  },
+  {
+    "case_id": "VOCAB-063",
+    "cluster_id": "C16",
+    "cluster_topic": "full_jitter_backoff",
+    "variant_idx": 3,
+    "stack_context": "queue/worker",
+    "problem_text": "Use capped exponential backoff with full jitter sampled uniformly over `[0, min(cap, base * 2**attempt)]`."
+  },
+  {
+    "case_id": "VOCAB-064",
+    "cluster_id": "C16",
+    "cluster_topic": "full_jitter_backoff",
+    "variant_idx": 4,
+    "stack_context": "microservice/net",
+    "problem_text": "Clients recovering from outage hammer database simultaneously unless random jitter desynchronizes retries."
+  },
+  {
+    "case_id": "VOCAB-065",
+    "cluster_id": "C17",
+    "cluster_topic": "ssrf_redirect_rebinding",
+    "variant_idx": 1,
+    "stack_context": "python/requests",
+    "problem_text": "Checking SSRF hostname before `requests.get(url, allow_redirects=True)` is bypassed by HTTP 302 to `169.254.169.254`."
+  },
+  {
+    "case_id": "VOCAB-066",
+    "cluster_id": "C17",
+    "cluster_topic": "ssrf_redirect_rebinding",
+    "variant_idx": 2,
+    "stack_context": "security/ssrf",
+    "problem_text": "IPv4-mapped IPv6 `::ffff:127.0.0.1` and decimal IP forms slip past naive `127.0.0.1` string filters."
+  },
+  {
+    "case_id": "VOCAB-067",
+    "cluster_id": "C17",
+    "cluster_topic": "ssrf_redirect_rebinding",
+    "variant_idx": 3,
+    "stack_context": "web/fetcher",
+    "problem_text": "Disable blind auto-redirects and validate resolved IP `is_global` on every hop and socket connect."
+  },
+  {
+    "case_id": "VOCAB-068",
+    "cluster_id": "C17",
+    "cluster_topic": "ssrf_redirect_rebinding",
+    "variant_idx": 4,
+    "stack_context": "cloud/metadata",
+    "problem_text": "DNS rebinding flips public domain to `169.254.169.254` between validation and TCP connection."
+  },
+  {
+    "case_id": "VOCAB-069",
+    "cluster_id": "C18",
+    "cluster_topic": "jwt_alg_none_confusion",
+    "variant_idx": 1,
+    "stack_context": "auth/jwt",
+    "problem_text": "Trusting unverified JWT header `alg` field allows `alg: none` unsigned admin token forgery."
+  },
+  {
+    "case_id": "VOCAB-070",
+    "cluster_id": "C18",
+    "cluster_topic": "jwt_alg_none_confusion",
+    "variant_idx": 2,
+    "stack_context": "node/jsonwebtoken",
+    "problem_text": "RS256 public key reused as HS256 HMAC secret when server fails to pin `algorithms: ['RS256']`."
+  },
+  {
+    "case_id": "VOCAB-071",
+    "cluster_id": "C18",
+    "cluster_topic": "jwt_alg_none_confusion",
+    "variant_idx": 3,
+    "stack_context": "python/pyjwt",
+    "problem_text": "Always pass an explicit hardcoded algorithm allowlist to `jwt.decode`, never reading token header `alg`."
+  },
+  {
+    "case_id": "VOCAB-072",
+    "cluster_id": "C18",
+    "cluster_topic": "jwt_alg_none_confusion",
+    "variant_idx": 4,
+    "stack_context": "security/oauth",
+    "problem_text": "Token verification skips signature validation when header specifies `alg: none` or inline `jwk`."
+  },
+  {
+    "case_id": "VOCAB-073",
+    "cluster_id": "C19",
+    "cluster_topic": "weak_prng_tokens",
+    "variant_idx": 1,
+    "stack_context": "python/secrets",
+    "problem_text": "Password reset tokens generated with `random.choices` / `random.Random(time.time())` are predictable."
+  },
+  {
+    "case_id": "VOCAB-074",
+    "cluster_id": "C19",
+    "cluster_topic": "weak_prng_tokens",
+    "variant_idx": 2,
+    "stack_context": "js/math_random",
+    "problem_text": "Using `Math.random()` for session IDs or CSRF nonces allows attackers to predict future tokens."
+  },
+  {
+    "case_id": "VOCAB-075",
+    "cluster_id": "C19",
+    "cluster_topic": "weak_prng_tokens",
+    "variant_idx": 3,
+    "stack_context": "auth/otp",
+    "problem_text": "Replace Mersenne Twister PRNG with OS CSPRNG (`secrets.token_urlsafe` or `crypto.randomBytes`)."
+  },
+  {
+    "case_id": "VOCAB-076",
+    "cluster_id": "C19",
+    "cluster_topic": "weak_prng_tokens",
+    "variant_idx": 4,
+    "stack_context": "security/nonce",
+    "problem_text": "Predictable time-seeded reset codes allow account takeover within seconds of generation."
+  },
+  {
+    "case_id": "VOCAB-077",
+    "cluster_id": "C20",
+    "cluster_topic": "open_redirect_double_slash",
+    "variant_idx": 1,
+    "stack_context": "web/oauth",
+    "problem_text": "Validating post-login `next` redirect with `next.startswith('/')` still allows `//evil.com` redirect."
+  },
+  {
+    "case_id": "VOCAB-078",
+    "cluster_id": "C20",
+    "cluster_topic": "open_redirect_double_slash",
+    "variant_idx": 2,
+    "stack_context": "python/urlparse",
+    "problem_text": "Browsers normalize `/\\evil.com` or `//evil.com` to external host; verify `urlsplit` has empty scheme/netloc."
+  },
+  {
+    "case_id": "VOCAB-079",
+    "cluster_id": "C20",
+    "cluster_topic": "open_redirect_double_slash",
+    "variant_idx": 3,
+    "stack_context": "express/redirect",
+    "problem_text": "Open redirect filter misses protocol-relative URLs starting with `//` or control chars."
+  },
+  {
+    "case_id": "VOCAB-080",
+    "cluster_id": "C20",
+    "cluster_topic": "open_redirect_double_slash",
+    "variant_idx": 4,
+    "stack_context": "auth/callback",
+    "problem_text": "Enforce single leading `/` and empty `scheme`/`netloc` via `urlsplit` before redirecting."
+  },
+  {
+    "case_id": "VOCAB-081",
+    "cluster_id": "C21",
+    "cluster_topic": "toctou_symlink_race",
+    "variant_idx": 1,
+    "stack_context": "fs/linux",
+    "problem_text": "Checking `os.path.exists(p)` or `islink(p)` before `open(p, 'w')` permits TOCTOU symlink swap in `/tmp`."
+  },
+  {
+    "case_id": "VOCAB-082",
+    "cluster_id": "C21",
+    "cluster_topic": "toctou_symlink_race",
+    "variant_idx": 2,
+    "stack_context": "c/posix",
+    "problem_text": "Race window between `stat()` check and `open()` lets local attacker redirect privileged write to `/etc/passwd`."
+  },
+  {
+    "case_id": "VOCAB-083",
+    "cluster_id": "C21",
+    "cluster_topic": "toctou_symlink_race",
+    "variant_idx": 3,
+    "stack_context": "python/os_open",
+    "problem_text": "Use atomic `os.open(path, os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW)` instead of check-then-open."
+  },
+  {
+    "case_id": "VOCAB-084",
+    "cluster_id": "C21",
+    "cluster_topic": "toctou_symlink_race",
+    "variant_idx": 4,
+    "stack_context": "security/fs",
+    "problem_text": "Predictable `/tmp/worker.tmp` paths without `O_EXCL`/`O_NOFOLLOW` or `tempfile` are vulnerable to symlink races."
+  },
+  {
+    "case_id": "VOCAB-085",
+    "cluster_id": "C22",
+    "cluster_topic": "python_regex_dollar_newline",
+    "variant_idx": 1,
+    "stack_context": "python/re",
+    "problem_text": "Python regex `r'^[a-z0-9_]+$'` matches `'admin\\n'` because `$` matches before a trailing newline."
+  },
+  {
+    "case_id": "VOCAB-086",
+    "cluster_id": "C22",
+    "cluster_topic": "python_regex_dollar_newline",
+    "variant_idx": 2,
+    "stack_context": "validation/input",
+    "problem_text": "Username validation passes strings ending with `\\n` unless rewritten with `re.fullmatch` or `\\A...\\Z`."
+  },
+  {
+    "case_id": "VOCAB-087",
+    "cluster_id": "C22",
+    "cluster_topic": "python_regex_dollar_newline",
+    "variant_idx": 3,
+    "stack_context": "security/header",
+    "problem_text": "Single-line hostname check using `^...$` lets trailing newline slip into downstream templates."
+  },
+  {
+    "case_id": "VOCAB-088",
+    "cluster_id": "C22",
+    "cluster_topic": "python_regex_dollar_newline",
+    "variant_idx": 4,
+    "stack_context": "python/regex_fix",
+    "problem_text": "Replace `re.match('^...$', s)` with `re.fullmatch('...', s)` or `\\A...\\Z` anchors."
+  },
+  {
+    "case_id": "VOCAB-089",
+    "cluster_id": "C23",
+    "cluster_topic": "xxe_entity_expansion",
+    "variant_idx": 1,
+    "stack_context": "xml/lxml",
+    "problem_text": "Parsing untrusted SVG/XML with `resolve_entities=True` exposes `/etc/passwd` via XXE external entities."
+  },
+  {
+    "case_id": "VOCAB-090",
+    "cluster_id": "C23",
+    "cluster_topic": "xxe_entity_expansion",
+    "variant_idx": 2,
+    "stack_context": "python/xml",
+    "problem_text": "Billion-laughs nested entity expansion exhausts server RAM unless DTD and entity resolution are disabled."
+  },
+  {
+    "case_id": "VOCAB-091",
+    "cluster_id": "C23",
+    "cluster_topic": "xxe_entity_expansion",
+    "variant_idx": 3,
+    "stack_context": "java/xxe",
+    "problem_text": "Default XML document builder fetches external DTD URLs causing SSRF and local file disclosure."
+  },
+  {
+    "case_id": "VOCAB-092",
+    "cluster_id": "C23",
+    "cluster_topic": "xxe_entity_expansion",
+    "variant_idx": 4,
+    "stack_context": "security/xml",
+    "problem_text": "Reject `<!DOCTYPE`/`<!ENTITY` or use `defusedxml` on all untrusted XML/SVG uploads."
+  },
+  {
+    "case_id": "VOCAB-093",
+    "cluster_id": "C24",
+    "cluster_topic": "csv_formula_injection",
+    "variant_idx": 1,
+    "stack_context": "export/csv",
+    "problem_text": "Writing raw user text starting with `=`, `+`, `-`, `@` to CSV triggers Excel DDE formula execution."
+  },
+  {
+    "case_id": "VOCAB-094",
+    "cluster_id": "C24",
+    "cluster_topic": "csv_formula_injection",
+    "variant_idx": 2,
+    "stack_context": "python/csv",
+    "problem_text": "Admin report export allows `=cmd|'/C calc'!A0` unless leading formula chars are prefixed with apostrophe."
+  },
+  {
+    "case_id": "VOCAB-095",
+    "cluster_id": "C24",
+    "cluster_topic": "csv_formula_injection",
+    "variant_idx": 3,
+    "stack_context": "web/spreadsheet",
+    "problem_text": "Prefix cells beginning with `[=+-@\\t\\r]` with `'` before serializing CSV/XLSX downloads."
+  },
+  {
+    "case_id": "VOCAB-096",
+    "cluster_id": "C24",
+    "cluster_topic": "csv_formula_injection",
+    "variant_idx": 4,
+    "stack_context": "security/export",
+    "problem_text": "Unescaped `@SUM` or `+1+1` user comments execute formulas when opened in desktop spreadsheets."
+  },
+  {
+    "case_id": "VOCAB-097",
+    "cluster_id": "C25",
+    "cluster_topic": "cors_origin_reflection",
+    "variant_idx": 1,
+    "stack_context": "web/cors",
+    "problem_text": "Reflecting arbitrary `Origin` header with `Access-Control-Allow-Credentials: true` leaks authenticated JSON."
+  },
+  {
+    "case_id": "VOCAB-098",
+    "cluster_id": "C25",
+    "cluster_topic": "cors_origin_reflection",
+    "variant_idx": 2,
+    "stack_context": "node/cors",
+    "problem_text": "Substring check `'app.com' in origin` is bypassed by `https://app.com.evil.test` with credentials enabled."
+  },
+  {
+    "case_id": "VOCAB-099",
+    "cluster_id": "C25",
+    "cluster_topic": "cors_origin_reflection",
+    "variant_idx": 3,
+    "stack_context": "api/security",
+    "problem_text": "Compare request `Origin` against an exact trusted set and include `Vary: Origin` header."
+  },
+  {
+    "case_id": "VOCAB-100",
+    "cluster_id": "C25",
+    "cluster_topic": "cors_origin_reflection",
+    "variant_idx": 4,
+    "stack_context": "browser/auth",
+    "problem_text": "Misconfigured CORS echoing request Origin lets malicious pages read user cookies and tokens."
+  },
+  {
+    "case_id": "VOCAB-101",
+    "cluster_id": "C26",
+    "cluster_topic": "http_header_crlf",
+    "variant_idx": 1,
+    "stack_context": "http/headers",
+    "problem_text": "Embedding unvalidated user filename with `\\r\\n` into `Content-Disposition` splits HTTP responses."
+  },
+  {
+    "case_id": "VOCAB-102",
+    "cluster_id": "C26",
+    "cluster_topic": "http_header_crlf",
+    "variant_idx": 2,
+    "stack_context": "python/web",
+    "problem_text": "CR/LF characters inside `Location` redirect value allow injecting arbitrary `Set-Cookie` headers."
+  },
+  {
+    "case_id": "VOCAB-103",
+    "cluster_id": "C26",
+    "cluster_topic": "http_header_crlf",
+    "variant_idx": 3,
+    "stack_context": "security/crlf",
+    "problem_text": "Reject `\\r`, `\\n`, `\\x00`, and quotes in any dynamic value placed into HTTP headers."
+  },
+  {
+    "case_id": "VOCAB-104",
+    "cluster_id": "C26",
+    "cluster_topic": "http_header_crlf",
+    "variant_idx": 4,
+    "stack_context": "proxy/http",
+    "problem_text": "Response splitting vulnerability triggered when query parameter containing `%0d%0a` reaches header writer."
+  },
+  {
+    "case_id": "VOCAB-105",
+    "cluster_id": "C27",
+    "cluster_topic": "webhook_replay_window",
+    "variant_idx": 1,
+    "stack_context": "security/webhook",
+    "problem_text": "Verifying only payload body HMAC allows attackers to replay captured valid webhooks forever."
+  },
+  {
+    "case_id": "VOCAB-106",
+    "cluster_id": "C27",
+    "cluster_topic": "webhook_replay_window",
+    "variant_idx": 2,
+    "stack_context": "stripe/auth",
+    "problem_text": "Bind signed timestamp `ts` and `event_id` into HMAC input, reject `|now - ts| > 300`, and deduplicate nonces."
+  },
+  {
+    "case_id": "VOCAB-107",
+    "cluster_id": "C27",
+    "cluster_topic": "webhook_replay_window",
+    "variant_idx": 3,
+    "stack_context": "api/replay",
+    "problem_text": "Missing freshness window and seen-ID cache permits repeated credit replay of signed webhook deliveries."
+  },
+  {
+    "case_id": "VOCAB-108",
+    "cluster_id": "C27",
+    "cluster_topic": "webhook_replay_window",
+    "variant_idx": 4,
+    "stack_context": "crypto/replay",
+    "problem_text": "Enforce +-5min timestamp tolerance and store seen delivery IDs in a bounded TTL set."
+  },
+  {
+    "case_id": "VOCAB-109",
+    "cluster_id": "C28",
+    "cluster_topic": "connection_pool_leak",
+    "variant_idx": 1,
+    "stack_context": "db/pool",
+    "problem_text": "Exception thrown between `pool.acquire()` and `pool.release()` exhausts DB connection pool slots."
+  },
+  {
+    "case_id": "VOCAB-110",
+    "cluster_id": "C28",
+    "cluster_topic": "connection_pool_leak",
+    "variant_idx": 2,
+    "stack_context": "python/sql",
+    "problem_text": "Missing `try/finally` or `with` context manager leaks connections on query timeout or constraint error."
+  },
+  {
+    "case_id": "VOCAB-111",
+    "cluster_id": "C28",
+    "cluster_topic": "connection_pool_leak",
+    "variant_idx": 3,
+    "stack_context": "go/db",
+    "problem_text": "Forgetting `defer rows.Close()` / `defer conn.Release()` hangs service once max pool size is reached."
+  },
+  {
+    "case_id": "VOCAB-112",
+    "cluster_id": "C28",
+    "cluster_topic": "connection_pool_leak",
+    "variant_idx": 4,
+    "stack_context": "reliability/db",
+    "problem_text": "Wrap every acquired pool resource in `try ... finally: pool.release(conn)` while propagating errors."
+  },
+  {
+    "case_id": "VOCAB-113",
+    "cluster_id": "C29",
+    "cluster_topic": "async_lock_reentry",
+    "variant_idx": 1,
+    "stack_context": "python/asyncio",
+    "problem_text": "Holding non-reentrant `asyncio.Lock` while awaiting a callback that calls `read()` causes instant deadlock."
+  },
+  {
+    "case_id": "VOCAB-114",
+    "cluster_id": "C29",
+    "cluster_topic": "async_lock_reentry",
+    "variant_idx": 2,
+    "stack_context": "concurrency/async",
+    "problem_text": "Snapshot state under `async with lock:`, exit lock scope, and only then `await callback(snap)`."
+  },
+  {
+    "case_id": "VOCAB-115",
+    "cluster_id": "C29",
+    "cluster_topic": "async_lock_reentry",
+    "variant_idx": 3,
+    "stack_context": "rust/tokio_mutex",
+    "problem_text": "Holding `tokio::sync::Mutex` guard across an `.await` re-acquiring the same mutex deadlocks task."
+  },
+  {
+    "case_id": "VOCAB-116",
+    "cluster_id": "C29",
+    "cluster_topic": "async_lock_reentry",
+    "variant_idx": 4,
+    "stack_context": "async/deadlock",
+    "problem_text": "Avoid nested acquisition of non-reentrant async locks across awaited hooks."
+  },
+  {
+    "case_id": "VOCAB-117",
+    "cluster_id": "C30",
+    "cluster_topic": "prototype_pollution_merge",
+    "variant_idx": 1,
+    "stack_context": "js/object",
+    "problem_text": "Recursive JSON merge copying `__proto__` or `constructor` pollutes `Object.prototype` across Node.js."
+  },
+  {
+    "case_id": "VOCAB-118",
+    "cluster_id": "C30",
+    "cluster_topic": "prototype_pollution_merge",
+    "variant_idx": 2,
+    "stack_context": "python/merge",
+    "problem_text": "Deep-merging untrusted JSON dicts must filter `__proto__`, `constructor`, and `prototype` keys at all depths."
+  },
+  {
+    "case_id": "VOCAB-119",
+    "cluster_id": "C30",
+    "cluster_topic": "prototype_pollution_merge",
+    "variant_idx": 3,
+    "stack_context": "security/json",
+    "problem_text": "Prototype pollution lets attackers inject `isAdmin: true` onto every newly created JS object."
+  },
+  {
+    "case_id": "VOCAB-120",
+    "cluster_id": "C30",
+    "cluster_topic": "prototype_pollution_merge",
+    "variant_idx": 4,
+    "stack_context": "node/patch",
+    "problem_text": "Skip `__proto__`/`constructor`/`prototype` keys and clone targets during recursive patch merges."
+  }
+]

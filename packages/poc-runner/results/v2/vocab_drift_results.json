@@ -1,0 +1,142 @@
+{
+  "n_models": 8,
+  "models_included": [
+    {
+      "key": "claude_sonnet_55",
+      "family": "anthropic"
+    },
+    {
+      "key": "deepseek_v41",
+      "family": "deepseek"
+    },
+    {
+      "key": "gemini_4_neon",
+      "family": "google"
+    },
+    {
+      "key": "openai_codex",
+      "family": "openai"
+    },
+    {
+      "key": "qwen25_7b",
+      "family": "qwen"
+    },
+    {
+      "key": "phi35_mini",
+      "family": "phi_msft"
+    },
+    {
+      "key": "granite_8b",
+      "family": "ibm_granite"
+    },
+    {
+      "key": "deepseek_6_7b",
+      "family": "deepseek"
+    }
+  ],
+  "exact_raw_sparse": {
+    "recall_at_1": 0.425,
+    "recall_at_5": 0.45,
+    "mrr": 0.4421,
+    "mean_index_bytes": 98.0,
+    "mean_query_us": 258.1,
+    "unique_keys_total": 1943
+  },
+  "subword_normalized_sparse": {
+    "recall_at_1": 0.7333,
+    "recall_at_5": 0.8667,
+    "mrr": 0.7916,
+    "mean_index_bytes": 138.8,
+    "mean_query_us": 434.4,
+    "unique_keys_total": 965
+  },
+  "heldout_cooccurrence_synonym": {
+    "recall_at_1": 0.675,
+    "recall_at_5": 0.8083,
+    "mrr": 0.7336,
+    "folds": [
+      {
+        "r1": 0.6166666666666667,
+        "r5": 0.7166666666666667,
+        "mrr": 0.6680595500131958,
+        "n": 60
+      },
+      {
+        "r1": 0.7333333333333333,
+        "r5": 0.9,
+        "mrr": 0.799109977324263,
+        "n": 60
+      }
+    ]
+  },
+  "synonym_plugin_curve": {
+    "k_5": {
+      "recall_at_1": 0.7417,
+      "recall_at_5": 0.8667,
+      "mrr": 0.8008,
+      "mean_index_bytes": 145.9,
+      "mean_query_us": 442.1,
+      "unique_keys_total": 970
+    },
+    "k_10": {
+      "recall_at_1": 0.7583,
+      "recall_at_5": 0.8583,
+      "mrr": 0.8079,
+      "mean_index_bytes": 151.7,
+      "mean_query_us": 457.0,
+      "unique_keys_total": 975
+    },
+    "k_15": {
+      "recall_at_1": 0.775,
+      "recall_at_5": 0.875,
+      "mrr": 0.8255,
+      "mean_index_bytes": 156.3,
+      "mean_query_us": 473.4,
+      "unique_keys_total": 980
+    },
+    "k_20": {
+      "recall_at_1": 0.7667,
+      "recall_at_5": 0.8833,
+      "mrr": 0.8272,
+      "mean_index_bytes": 161.1,
+      "mean_query_us": 459.8,
+      "unique_keys_total": 985
+    },
+    "k_25": {
+      "recall_at_1": 0.8,
+      "recall_at_5": 0.9083,
+      "mrr": 0.8503,
+      "mean_index_bytes": 164.8,
+      "mean_query_us": 469.5,
+      "unique_keys_total": 990
+    },
+    "k_30": {
+      "recall_at_1": 0.825,
+      "recall_at_5": 0.9167,
+      "mrr": 0.8675,
+      "mean_index_bytes": 169.7,
+      "mean_query_us": 464.2,
+      "unique_keys_total": 995
+    }
+  },
+  "dense_embedding_baseline": {
+    "dense_facet_keys_only": {
+      "encoder_id": "BAAI/bge-base-en-v1.5",
+      "dim": 768,
+      "recall_at_1": 0.8167,
+      "recall_at_5": 0.8917,
+      "mrr": 0.8549,
+      "mean_index_bytes": 3072,
+      "mean_query_us": 28.2
+    },
+    "dense_full_problem_text": {
+      "encoder_id": "BAAI/bge-base-en-v1.5",
+      "dim": 768,
+      "recall_at_1": 0.9333,
+      "recall_at_5": 1.0,
+      "mrr": 0.9607,
+      "mean_index_bytes": 3072,
+      "mean_query_us": 15.2
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@humanwire/kernel-core",
+  "version": "0.3.0",
+  "description": "HumanWire Universe v0.3 zero-dependency frozen kernel: genesis laws, Ed25519/X25519/AES-256-GCM/BLAKE2b crypto, Draft 2020-12 Schema validator, surrogate sanitizer, and O(1) customs gate with Look-at-Me attention_pointer fast path.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./genesis": "./genesis.constants.js",
+    "./crypto": "./crypto.ed25519.js",
+    "./schema": "./schema-validator.js",
+    "./sanitizer": "./sanitizer.surrogate.js",
+    "./customs": "./customs.gate.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {},
+  "author": "YUKE · DeepLeap <dangiakodi@gmail.com>",
+  "license": "Apache-2.0"
+}

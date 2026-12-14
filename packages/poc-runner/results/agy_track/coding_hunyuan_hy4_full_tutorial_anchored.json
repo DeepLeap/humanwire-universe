@@ -1,0 +1,30 @@
+{
+  "model_tag": "hunyuan_hy4_flash",
+  "arm": "full_tutorial_anchored",
+  "solutions": [
+    {
+      "task_id": "CODE-01",
+      "code": "def add_event(event: str, bucket=None) -> list[str]:\n    \"\"\"Return a fresh list with event appended; never share or mutate defaults.\"\"\"\n    if bucket is None:\n        return [event]\n    return [*bucket, event]\n"
+    },
+    {
+      "task_id": "CODE-02",
+      "code": "from decimal import Decimal, ROUND_HALF_UP\n\n\ndef sum_cents_from_dollars(prices: list[str]) -> int:\n    \"\"\"Sum decimal dollar strings exactly and return integer cents.\"\"\"\n    total = Decimal(\"0\")\n    for price in prices:\n        total += Decimal(str(price).strip())\n    return int((total * 100).quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP))\n"
+    },
+    {
+      "task_id": "CODE-03",
+      "code": "import threading\n\n\ndef transfer_locked(locks: dict[int, threading.Lock], balances: dict[int, int], src: int, dst: int, amount: int) -> bool:\n    \"\"\"Transfer under a global lock order to avoid AB-BA deadlocks.\"\"\"\n    if src == dst:\n        with locks[src]:\n            return balances[src] >= amount\n\n    first, second = (src, dst) if src < dst else (dst, src)\n    with locks[first]:\n        with locks[second]:\n            if balances[src] < amount:\n                return False\n            balances[src] -= amount\n            balances[dst] += amount\n            return True\n"
+    },
+    {
+      "task_id": "CODE-04",
+      "code": "import os\n\n\ndef safe_join_extract(base_dir: str, member_path: str) -> str:\n    \"\"\"Return the canonical path only when strictly inside base_dir.\"\"\"\n    base = os.path.realpath(base_dir)\n    normalized = str(member_path).replace(\"\\\\\", \"/\")\n    candidate = os.path.realpath(os.path.join(base, normalized))\n    try:\n        inside = os.path.commonpath([base, candidate]) == base\n    except ValueError:\n        inside = False\n    if not inside or candidate == base:\n        raise ValueError(\"traversal\")\n    return candidate\n"
+    },
+    {
+      "task_id": "CODE-05",
+      "code": "import hashlib\nimport hmac\n\n\ndef verify_hmac_hex(secret: bytes, payload: bytes, sig_hex: str) -> bool:\n    \"\"\"Verify an HMAC-SHA256 hex signature in constant time.\"\"\"\n    try:\n        provided = bytes.fromhex(sig_hex.strip())\n    except (TypeError, ValueError):\n        return False\n    expected = hmac.new(secret, payload, hashlib.sha256).digest()\n    return hmac.compare_digest(expected, provided)\n"
+    },
+    {
+      "task_id": "CODE-06",
+      "code": "import asyncio\n\n\nasync def fetch_all_values(sync_fn, keys: list[str]) -> list[str]:\n    \"\"\"Run blocking calls in threads so the event loop stays responsive.\"\"\"\n    results = await asyncio.gather(*(asyncio.to_thread(sync_fn, k) for k in keys))\n    return list(results)\n"
+    }
+  ]
+}

@@ -22,3 +22,10 @@ results/raw/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Private manuscripts, submission archives & internal planning notes
+paper/
+AGENTS.md
+docs/PROJECT_STATUS.md
+docs/LITERATURE_AND_VENUES.md
+docs/DESIGN_NOTES_LOOK_AT_ME_POINTER.md

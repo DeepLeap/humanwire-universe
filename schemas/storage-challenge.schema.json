@@ -2,6 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/DeepLeap/humanwire-universe/main/schemas/storage-challenge.schema.json",
   "title": "StorageTitForTatChallenge",
+  "description": "HW Core v0.3 byte-slice Tit-for-Tat storage proof frame supporting L1 storage reciprocation and Frontier Exchange prioritization.",
   "type": "object",
   "required": [
     "challenge_id",
@@ -24,6 +25,17 @@
     "frame_type": { "type": "string", "enum": ["CHALLENGE_REQ", "CHALLENGE_PROOF"] },
     "challenger_pubkey": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
     "seeder_pubkey": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "seeder_tier": {
+      "type": "string",
+      "enum": ["L1", "L2", "L3"],
+      "default": "L1",
+      "description": "Allows L1 nodes to contribute storage quota and earn network bandwidth reciprocation without holding soft-logic voting power."
+    },
+    "exchange_channel": {
+      "type": "string",
+      "enum": ["common_learning_pool", "frontier_exchange"],
+      "default": "common_learning_pool"
+    },
     "hypercore_key": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
     "block_index": { "type": "integer", "minimum": 0 },
     "byte_offset": { "type": "integer", "minimum": 0 },

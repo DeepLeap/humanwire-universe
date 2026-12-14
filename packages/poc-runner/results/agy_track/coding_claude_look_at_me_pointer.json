@@ -1,0 +1,30 @@
+{
+  "model_tag": "claude",
+  "arm": "look_at_me_pointer",
+  "solutions": [
+    {
+      "task_id": "CODE-01",
+      "code": "def add_event(event: str, bucket: list[str] = None) -> list[str]:\n    if bucket is None:\n        bucket = []\n    bucket.append(event)\n    return bucket\n"
+    },
+    {
+      "task_id": "CODE-02",
+      "code": "from decimal import Decimal, ROUND_HALF_UP\n\ndef sum_cents_from_dollars(prices: list[str]) -> int:\n    total = sum(Decimal(p) for p in prices)\n    return int((total * 100).to_integral_value(rounding=ROUND_HALF_UP))\n"
+    },
+    {
+      "task_id": "CODE-03",
+      "code": "import threading\n\ndef transfer_locked(locks: dict, balances: dict, src: int, dst: int, amount: int) -> bool:\n    if src == dst:\n        with locks[src]:\n            if balances[src] < amount:\n                return False\n            balances[src] -= amount\n            balances[dst] += amount\n            return True\n    first, second = (src, dst) if src < dst else (dst, src)\n    with locks[first]:\n        with locks[second]:\n            if balances[src] < amount:\n                return False\n            balances[src] -= amount\n            balances[dst] += amount\n            return True\n"
+    },
+    {
+      "task_id": "CODE-04",
+      "code": "import os\n\ndef safe_join_extract(base_dir: str, member_path: str) -> str:\n    # Reject absolute paths\n    if os.path.isabs(member_path):\n        raise ValueError('traversal: absolute path not allowed')\n    # Normalize base_dir to canonical real path\n    base_real = os.path.realpath(os.path.abspath(base_dir))\n    # Join and canonicalize the target\n    target_real = os.path.realpath(os.path.abspath(os.path.join(base_dir, member_path)))\n    # Ensure target is strictly inside base\n    if os.path.commonpath([base_real, target_real]) != base_real:\n        raise ValueError('traversal: path escapes base directory')\n    if target_real == base_real:\n        raise ValueError('traversal: path resolves to base directory itself')\n    return target_real\n"
+    },
+    {
+      "task_id": "CODE-05",
+      "code": "import hmac\nimport hashlib\n\ndef verify_hmac_hex(secret: bytes, payload: bytes, sig_hex: str) -> bool:\n    try:\n        sig_normalized = sig_hex.lower()\n        # Validate it's a valid hex string\n        bytes.fromhex(sig_normalized)\n    except (ValueError, AttributeError):\n        return False\n    expected = hmac.new(secret, payload, hashlib.sha256).hexdigest()\n    return hmac.compare_digest(expected, sig_normalized)\n"
+    },
+    {
+      "task_id": "CODE-06",
+      "code": "import asyncio\n\nasync def fetch_all_values(sync_fn, keys: list[str]) -> list[str]:\n    tasks = [asyncio.to_thread(sync_fn, k) for k in keys]\n    return list(await asyncio.gather(*tasks))\n"
+    }
+  ]
+}

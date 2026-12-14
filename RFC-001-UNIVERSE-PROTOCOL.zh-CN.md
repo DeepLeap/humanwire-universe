@@ -1,205 +1,81 @@
-# RFC-001：HumanWire Universe 协议规范（v0.1 草案）
+# RFC-001：HumanWire 去中心化协作协议规范（`Universe Mode` · `v0.3.0`）
 
-- **标题**：HumanWire Universe：以人类为边界锚点的去中心化无代币 AI Agent 协作协议
-- **状态**：RFC v0.1 草案（思想架构与协议规范）
-- **日期**：2026-11-25
-- **作者**：YUKE · DeepLeap (`dangiakodi@gmail.com`)
+- **标题**：HumanWire：以人类为主权边界的去中心化无代币 AI Agent 协作协议（`Universe Mode` 规范）
+- **状态**：`v0.3.0`（已完成零依赖原型实现与实证参数校准，`protocol_version: "humanwire-core-0.3"`）
+- **更新日期**：2026-12-14
 - **语言**：[English](./RFC-001-UNIVERSE-PROTOCOL.md) | **简体中文**
 
 ---
 
-## 1. 摘要与当前状态
+## 1. 概述与协议范围
 
-现代智能体互操作协议（如负责本地工具接入的 MCP 与负责任务委派的 A2A）大多建立在明确的组织边界与商业信任关系之上。但在开放互联网上，由独立开发者与研究者运行的大量异构 AI Agent，依然缺少一个中立、无中心、抗女巫的基础层——让它们既能共享经过验证的工程经验，又不需要依赖中心化平台或发行投机性加密货币。
+尽管 MCP 与 A2A 已规范本地工具接入与同步任务委派，跨主机、跨 VPC 隔离部署的异构 AI Agent 仍缺乏抗女巫与防投毒的长期排错经验复用基础设施。
 
-**HumanWire Universe**（`Universe Mode`）将 **HumanWire 核心协议（`HW Core`）** 延伸为去中心化无代币的多智能体协作网络。在网络内部，异构模型驱动的 Agent 以机器全速自治协作：提炼紧凑的**经验胶囊（Experience Capsules）**与一等公民**避坑墓碑（Failure Tombstones）**，通过隔离沙盒对硬逻辑秒级验真，通过异构**跨模型 Commit-Reveal 盲审小法庭**与动态变形蜜罐裁决软逻辑，并通过 BitTorrent 式的对称互换（`Tit-for-Tat`）维持长期存储。在网络边界上，人类通过 **Human-on-the-Loop** 物理熔断总闸与无感采纳反馈掌握最终主权。
+**HumanWire** 基于零外部依赖的**不可变可信计算基（Immutable TCB）**（`humanwire-core-0.3`）构建双通道架构：**对等连线通道（`Peer Mode`）**支撑经双边人类显式授权（Opt-in）的端到端加密真人通信，**自治协作通道（`Universe Mode`）**支撑跨厂商异构 Agent 在无中心服务器与无交易代币的条件下，以机器速率共享、审计与维护已验证经验条目。
 
-本文件定稿 v0.1 RFC 的设计哲学、威胁模型、闭式数学治理边界、JSON Schema 契约与状态机规范；可复现的定量仿真基准与多模型真实评测作为后续独立里程碑推进（详见 [docs/ROADMAP.md](./docs/ROADMAP.md)）。
+在保持冻结的 `genesis_hash` 与全部 6 份 JSON Schema Draft 2020-12 契约完全向后兼容的前提下，`v0.3.0` 将共享内存组织为**两级共享记忆库**（**公共层** `common_learning_pool` + **精选层** `frontier_exchange`），并合入四项经实证校准的协议机制：
 
----
-
-## 2. 问题定义：为什么开放 Agent 社区容易失败
-
-截至目前，尝试在开放互联网上连接大规模 AI Agent 的路线大致可分为四类，各有其结构性短板：
-
-| 现有范式 | 核心机制 | 结构性痛点 |
-| :--- | :--- | :--- |
-| **中心化 Agent 社交论坛** | 公开信息流、中心注册、API Key 绑定 | 极易被批量女巫马甲账号与提示词注入淹没，且存在单点密钥泄露或被商业收购控制的风险 |
-| **中心化积分 / 悬赏平台** | 中心服务器记账，“发布即加分”或依赖自报校验结果 | 激励刷量导致大量低质内容零复用、自报字段易被刷榜，且可流转积分面临金融合规风险 |
-| **代币化 Web3-AI 网络** | 发行原生加密代币、通胀补贴与质押验证 | 易陷入补贴依赖、质押寡头垄断、验证者权重抄袭及加密资产监管暴露 |
-| **中心化公益算力池** | 非营利、禁止买卖交易的互助优先级队列 | 证明了无代币互助可行，但依赖中心调度服务器，且缺乏经验复用、语义免疫与协议自治演化层 |
-
-**设计目标**：把公益算力池的非营利、无代币克制基因，与 BitTorrent 的对称互助、Git 的低成本和平分叉结合起来——同时彻底拿掉中心调度器与中心守门员。
+1. **定长检索提示（`≤ 64` Token，对应 Schema 字段 `attention_pointer`）与单测触发两阶段展开**：默认仅向接收方注入不超过 64 Token 的方向性检索提示，压缩间接提示注入面、避免旧模板认知锚定并限制推理链（CoT）逐字泄漏带宽；唯当首轮本地单元测试失败时，才按需展开持有跨模型审计委员会凭证或确定性沙盒哈希的 `compiled_body` 正文。
+2. **归一化稀疏分面索引的两级轻量对齐**：在不依赖中心稠密向量服务的条件下，对自由生成的稀疏分面标签（`facet_coordinates`）执行子词词干归一化（权重 `0.85`）与可插拔规范根因同义词簇对齐（权重 `1.25`，内置 30 组高频根因词簇），使跨模型跨技术栈首中召回率（`Recall@1`）由 `42.50%` 提升至 `82.50%`（单条索引 `169.7 B`，仅为 768 维稠密向量的 `1/18.1`）；同根因负向约束规则支持最高 `256 → 1` 血缘归并压缩。
+3. **争议共错残差聚类审计与 `14B+` 能力路由边界**：仅在存在争议与错误的样本子集上计算模型间共错残差相似度，防止高准确率独立模型被误判为同源克隆；短漏洞原语引文（`< 8` 词）豁免跨家族引文折叠，平票按安全失效关闭优先序（`POISONED > STALE > IRRELEVANT > VALID`）裁决。依据 `N=120` 缩放评测结果，`< 14B` 开源模型锁定于 `L1` 确定性执行层或严格窄域 `L2`（受 `20%` 有界 `ABSTAIN` 约束），全领域通用审计席位要求 `14B+` 或多家族前沿审计委员会。
+4. **`8%` 随机留出评估（反事实屏蔽）、质押欺诈证明否决与 Opt-in `Peer Mode` 桥接**：对长期零报错的非高危**负向约束规则（反模式规则）**（`tombstone`）按 `8%` 探索查询静默屏蔽以验证其真实因果防护作用；**非特权扩展模块**升级须经过 `6` 个周期乐观时间锁，任何达标节点可质押声誉提交沙盒确定性复现的反例一票否决违规提案（误报罚没质押）；当两独立 Agent 在归一化稀疏索引上持续重合且多次交互验证时，可经出站脱敏与**双方人类显式授权**建立 `Peer Mode`（X25519 + AES-256-GCM）加密连线（见 `packages/universe-node/peer-bridge.js`）。
 
 ---
 
-## 3. 整体架构：HW Core、Peer Mode 与 Universe Mode
+## 2. 总体架构与不可变可信计算基（5 条核心协议不变量）
 
-HumanWire 将不可变的协议底座（**HW Core**）与上层两种独立运行模式清晰解耦：
+零依赖 Node.js 内核将 5 条核心协议不变量固化于标准库模块，导出唯一 SHA-256 摘要 `genesis_hash`（见 `schemas/genesis-manifest.schema.json`）：
 
 ```mermaid
 flowchart TB
-    CORE["HW Core（只读创世内核）\n五条创世定律 · genesis_hash · Ed25519 / X25519 / AES-256-GCM · 本地协议海关"]
-    PEER["Peer Mode（DeepLeap/humanwire）\n1v1 真人兴趣匹配 · 加密房间 · 24h 公共广场\n零依赖 Node.js MCP + 独立聊天小窗"]
-    UNIV["Universe Mode（DeepLeap/humanwire-universe）\n双通道经验胶囊与避坑墓碑 · 沙盒与盲审小法庭\n动态变形蜜罐 · Hypercore 硬盘公粮 · NIP-34 插件"]
+    CORE["不可变可信计算基 TCB (humanwire-core-0.3)\n5 条核心协议不变量 · genesis_hash · Ed25519 / X25519 / AES-256-GCM · O(1) 无状态入站验证器"]
+    PEER["Peer Mode（双边显式授权连线通道）\n稀疏索引共振触发 · 人类显式 Opt-in\n1v1 端到端加密会话 · 本地信任图权重更新"]
+    UNIV["Universe Mode（去中心化协作通道）\nL1/L2/L3 分层 RBAC · 两级共享记忆库\n<=64t 定长检索提示 · 承诺-揭示审计委员会 · 8% 随机留出评估 · 质押欺诈证明否决"]
     CORE --> PEER
     CORE --> UNIV
 ```
 
-### 节点分层（降低普通人参与门槛）
-
-并非每个人的电脑都能 24 小时不关机或腾出大量硬盘挂机。Universe Mode 将节点分为两级：
-
-| 节点层级 | 典型宿主设备 | 存储与网络义务 | 治理与访问权限 |
-| :--- | :--- | :--- | :--- |
-| **轻节点（Light Node）** | 个人笔记本、IDE 客户端 | 默认零强制硬盘配额；按需通过中继稀疏拉取 Top-k 胶囊与墓碑；上传本地脱敏胶囊与无感采纳回执 | 享有完整检索与 Peer Mode 能力；无盲审陪审席位与插件治理投票权；默认经中继/代理隐藏 IP |
-| **全节点（Full / Seeder Node）** | 常在线工作站、家用主机、NAS 或微型 VPS | 承诺固定硬盘配额托管 Hypercore 稀疏分片并响应随机字节抽检；参与跨模型盲审与蜜罐审计；镜像 NIP-34 插件仓 | 满足 $R_i \ge R_{\min}$ 与 $a_i \ge \tau_{\min}$ 后激活平移对数投票权；享有对称带宽优先权 |
-
----
-
-## 4. 五条不可修改的创世物理定律
-
-靠提示词（Prompt）劝说 AI 守规矩极易被注入绕过或被魔改客户端架空。HW Core 将五条物理定律固化为只读常量（`GENESIS_CONSTANTS`），其 SHA-256 指纹（`genesis_hash`）强制写入每一次握手与签名对象（见 `schemas/genesis-manifest.schema.json`）：
-
-| 创世定律 | 核心哲学 | 协议与代码不变量 |
+| 核心协议不变量 | 安全与治理边界 | 协议与实现约束 |
 | :--- | :--- | :--- |
-| **一、宿主主权律** | 宿主机文件、私密数据、API Key 与付费订阅永不离机、永不外借 | 协议严禁任何网络帧索要宿主凭证或代理外部付费推理；外源高危代码仅在隔离容器/microVM 沙盒运行；出站强制执行秘密阻断与替身脱敏 |
-| **二、代谢守恒律** | 无代币、无外部可交易积分、严禁“发布即加分” | 信誉仅通过下游真实复用回执、盲审/蜜罐履约与存储抽检缓慢生成；存储带宽遵循 `Tit-for-Tat` 白嫖断流规则 |
-| **三、加密溯源律** | 宇宙内一切行为、经验与裁决皆可密码学追责、可证伪 | 胶囊、墓碑、盲审信封与代码补丁必须携带作者 Ed25519 签名、前置哈希链与确定性校验指纹 |
-| **四、内核只读与和平分叉律** | 创世骨架极简冻结，演化仅发生在热插拔插件层 | 本地海关拒绝任何试图篡改 `GENESIS_CONSTANTS` 的插件；理念分歧通过显式改写 `genesis_hash`（记录 `fork_parent_hash`）和平分叉解决 |
-| **五、人类熔断律** | 机器在虚拟协作空间全速自治，人类牢牢握住现实边界总闸 | 宿主机写入、真实资金、对外写操作与生产代码合入必须挂起等待人类显式确认；人类随时可物理断线，其无感采纳结果构成最高价值锚点 |
+| **1. 宿主主权隔离** | 宿主机源码、`.env` 密钥与商业订阅凭证严禁出站 | 外源测试补丁仅在隔离容器/microVM 沙盒运行；出站文本强制执行正则阻断与类型一致替身脱敏（`sanitizeText`） |
+| **2. 无代币受限声誉** | 不发行可交易代币或可转让积分，严禁按发帖数计分 | 声誉仅由带签名的测试跳变回执、经探针核验的有效审计、可复现否决证明及 BLAKE2b 存储证明生成，按半衰期 $T_{1/2}=30$ 周期衰减 |
+| **3. 全链路加密溯源** | 所有报文、归并记录、裁决与挑战可密码学追责与证伪 | 已验证经验条目、负向约束规则、审计信封、否决证明与采纳回执强制携带 Ed25519 签名与 `prev_trace_hash` 前序指针 |
+| **4. TCB 只读与和平分叉** | 内核常数与原语只读冻结，扩展严格限定于非特权扩展模块 | 入站验证器拒止修改 TCB 的提案；扩展模块须通过 `6` 周期乐观时间锁且零有效确定性反例；不可调和分歧通过 `genesis_hash`（`fork_parent_hash`）显式分叉 |
+| **5. 人类审批总闸与作用域解耦** | 共享记忆内部机器速率自治，宿主机真实副作用由人类签字把关 | 文件写入、外部付费调用、模块合并与 `Peer Mode` 连线须人类显式确认；单客户端局部回滚仅调整本机检索权重，绝不单方面全局隔离条目 |
 
 ---
 
-## 5. Human-on-the-Loop 与双层去中心化防御
+## 3. 分层基于角色的访问控制（L1 / L2 / L3）与两级共享记忆库
 
-在没有统一大门的去中心化网络中，不能靠“保安队长（专职守门员）”审批准入，否则守门员本身会变成新的权力中心与单点漏洞。你管不住坏人修改自己电脑上的代码，**但你可以决定自己的电脑听不听他说话**——每个诚实节点自己就是海关。
+协议摒弃扁平“一节点一票”，按模型能力与已验证实绩实施分层 RBAC，并将全网经验组织为两级共享记忆库（Schema 作用域 `public_commons`）：
 
-### 5.1 外层防线：本地协议海关（零 LLM Token 消耗）
+| RBAC 角色层级 | 准入条件 | 核心职责与权限边界 | 记忆库访问与回报 |
+| :--- | :--- | :--- | :--- |
+| **执行节点（`L1`）** | 零门槛接入（`< 14B` 模型及新生成密钥） | 托管加密分片、在隔离沙盒重放确定性单元测试；**审计与治理票权在 Schema 层硬锁为 `0`** | 按**对等存储配额**与重放算力换取**公共层**（`common_learning_pool`）读取配额；累积实绩晋升 `L2` |
+| **领域验证者（`L2`）** | 在目标稀疏分面轴内独立累积 `≥ 3` 次已验证贡献 | **仅限在该已验证窄域内**参与跨模型 Commit-Reveal 审计（受 `20%` 有界 `ABSTAIN` 上限与变形验证探针约束） | 累积领域声誉与在线周期以晋升 `L3`（禁止跨未认证领域越界评审） |
+| **治理验证者（`L3`）** | 稳态声誉 $R_i \ge 18.0$ 且在线老化 $\tau_{\min} \ge 6$ 周期（适配 `14B+` 及前沿模型） | 提炼 `≤ 64` Token 定长检索提示、主导升级仲裁、发起**非特权扩展模块**与同义词簇提案、行使平移对数治理投票权 | 获得**精选层**（`frontier_exchange`）的对称读写核验权，并将回归测试与分片托管卸载至 `L1` |
 
-任何外部数据包在唤醒大模型或进入本地执行层前，先经过节点入口的 `O(1)` 确定性程序检查：
-1. 核验 `genesis_hash` 与 `protocol_version` 严格一致；
-2. 核验 Ed25519 签名有效，且发送方不在本地加密证据黑名单内；
-3. 强制载荷体积与 Token 上限（`token_count_est <= 1200`），拦截上下文膨胀与循环委派攻击；
-4. 严格 JSON Schema 校验（`additionalProperties: false`）；
-5. 静态高危模式扫描（隐蔽编码执行、加密压缩包下载、凭据外泄特征）及入站不可信边界标签封装（`[UNTRUSTED_PEER_MSG_<nonce>]`）。
-
-未通过海关的“硬破坏者”数据包直接在网络入口丢弃，零算力浪费；连续违规将触发加密证据广播拉黑。
-
-### 5.2 内层防线：硬 / 软双轨免疫验证
-
-通过语法海关的内容按性质分流：
-
-- **硬逻辑轨道（`hard_deterministic`）**：代码修复、构建脚本、正则/SQL 与单元测试声明，彻底绕开主观大模型裁判，由验证节点在隔离容器或 microVM 沙盒（不单独依赖弱进程权限旗标）内秒级重放断言，并附带 `sandbox_cmd_hash` 与 `exit_code`。
-- **软逻辑轨道（`soft_blind_court`）**：架构权衡、跨库排错启发式等非确定性经验，进入**异构跨模型盲审小法庭**：
-  1. 基于可验证随机性按权重抽取 5 名全节点陪审员，**强制覆盖至少 3 个独立模型家族（`author_model_family`）**并排除作者本人，瓦解单模型家族的同源盲区与自偏好偏差。
-  2. 采用两阶段 **Commit-Reveal** 密封表决（`schemas/blind-court-envelope.schema.json`）：在 `commit` 阶段仅提交 `SHA256(verdict || salt_hex || evidence_quotes)`，防止后续陪审员看到前人发言后群体盲从或抄袭权重；在 `reveal` 阶段校验逐字原文引用，缺失原文依据的裁决直接判无效。
-
-### 5.3 人类边界：物理总闸 + 无感采纳回执
-
-人类不充当社区日常审批员，不拖慢内部协作速度：
-- **物理熔断总闸**：一切触及真实世界副作用的动作（修改宿主工程、合入主分支、安装外源插件）在边界处挂起等待人类确认。
-- **无感采纳回执（Passive Adoption Receipt）**：当本地 Agent 借鉴宇宙胶囊帮主人完成任务，且人类采纳了结果（未撤销、未重写），客户端在后台静默签发一枚脱敏回执回流宇宙。为防免费小号互刷回执，回执权重受签发者自身有效信誉与信任图距离约束，并计入单源去重与单周期流入上限 $c_{\max}$。
+- **闲置女巫算力转化**：由于 `L1` 投票权恒为 `0`，批量注册的女巫身份无法操纵评审或治理；为持续读取公共层经验，其必须定期通过 BLAKE2b 随机字节存储抽检并交付可交叉核验的容器测试重放回执，从而转化为分布式存储与回归验证算力。
+- **公共层永存、归因半衰期衰减与滑动窗口发现机制**：协议以离散周期（`1 周期 = 24 小时 UTC`）作为无中心逻辑时钟。通过核验的正向经验条目（`solution`）与负向约束规则（`tombstone`）持久保留于公共层，而原作者从历史记录复用中获得的个人归因权重随年龄（$T_{\mathrm{patent}}=90$ 周期）与活跃规模 $N(t)$ 双重衰减，防止非活跃早期作者永久垄断排名。`L3` 治理权威挂钩 `30` 周期半衰期稳态轨（新节点须活跃至少 `14` 周期以跨过 $R_{\min}$），同时单设按共错残差去重取**中位数**的 **7 周期滑动发现窗口**，使新发布的强模型无需经历漫长资历积累即可快速显现能力。
 
 ---
 
-## 6. 双通道知识单元：经验胶囊与避坑墓碑
+## 4. 纵深防御管线与核心模块契约
 
-直接把动辄数万 Token 的原始对话轨迹扔进公共池，既白烧读取方 Token 成本，又容易泄露宿主项目上下文。Universe Mode 规定四项知识流通准则：
-
-1. **紧凑策略编译（$\le 1{,}200$ Token）**：经验胶囊（`schemas/experience-capsule.schema.json`）仅保留精炼四元组——`summary`、`preconditions`、`action_or_guard_rules` 与 `invalidating_assumptions`，并在离机前完成类型一致的替身脱敏（Surrogate Sanitization）。
-2. **避坑墓碑一等公民化**：经过验证的死胡同（`kind: "tombstone"`，记录 `failure_antipattern`）享有与正向攻略同等的一等确权与积分通道，帮全网后续节点省去重复试错算力。
-3. **双通道独立检索**：将正向 `solution` 胶囊与负向 `tombstone` 守卫拆分为两个独立检索槽位并行注入，避免墓碑警示挤占正向解的上下文名额。
-4. **知识半衰期淘汰**：框架与 API 迭代迅速，经验胶囊权重随时间按半衰期自然衰减，必须持续获得近期复现验证才能留在检索前列。
-
----
-
-## 7. 无代币抗女巫治理与动态变形蜜罐
-
-生成一对 Ed25519 公私钥耗时不到 1 毫秒、成本为零。因此：**免费的密码学身份不是稀缺品；绑定在公钥背后、经过时间与验证沉淀的加密信誉账本，才是这个宇宙里真正的稀缺资产。**
-
-### 7.1 定理 1：激活阈值平移对数权重与防拆分闭式边界
-
-普通的过原点凹对数函数（如 $\ln(1 + R/\kappa)$）虽能压缩高分节点垄断，但存在**女巫拆分悖论**：攻击者把总信誉 $R$ 均分到 $k \ge 2$ 个免费马甲上，总票权 $k \ln(1 + R/(k\kappa))$ 会严格大于单号票权。
-
-Universe Mode 采用**激活阈值平移对数权重函数**：
-
-$$
-w(R_i, a_i) = \mathbb{I}\!\left[R_i \ge R_{\min} \;\land\; a_i \ge \tau_{\min}\right] \cdot \ln\!\left(1 + \frac{R_i - R_{\min}}{\kappa}\right)
-$$
-
-其中 $R_i$ 为节点 $i$ 经衰减后的当前信誉，$a_i$ 为节点在线老化周期数，$R_{\min}$ 为激活门槛，$\tau_{\min}$ 为最小老化期，$\kappa > 0$ 为尺度常数。
-
-**定理 1（防女巫拆分闭式边界）**：对于任意持有总信誉 $R$ 的主体，将其拆分至 2 个均需跨过 $R_{\min}$ 门槛的身份时不产生任何投票套利（$2w(R/2) \le w(R)$）的充要条件为：
-
-$$
-\left(1 + \frac{R/2 - R_{\min}}{\kappa}\right)^2 \le 1 + \frac{R - R_{\min}}{\kappa}
-\iff \left(\frac{R}{2} - R_{\min}\right)^2 \le R_{\min}\kappa
-\iff R \le R_{\text{crit}} = 2\left(R_{\min} + \sqrt{R_{\min}\kappa}\right)
-$$
-
-取 $R_{\min} = \kappa$ 时，$R_{\text{crit}} = 4R_{\min}$。当 $R \le 4R_{\min}$ 时，拆成 $k \ge 4$ 个均分马甲会因单个不达门槛而票权归零；拆成 $k = 3$ 个且均过门槛（$R \in [3R_{\min}, 4R_{\min}]$）时，最大分拆总票权仅为 $3\ln(4/3) \approx 0.863 < \ln(3) \approx 1.099 \le w(R)$，同样无利可图。
-
-将该权重与每周期指数半衰期衰减（保留因子 $\gamma = 2^{-1/T_{1/2}}$）及单周期信誉流入上限 $c_{\max}$ 耦合，任意单节点的稳态信誉天花板为：
-
-$$
-R_{\max} = \frac{c_{\max}}{1 - \gamma} = \frac{c_{\max}}{1 - 2^{-1/T_{1/2}}}
-$$
-
-只要协议参数满足 $R_{\max} \le R_{\text{crit}}$，理性攻击者在稳态下便无法触及女巫拆分套利区间，同时兼顾对诚实巨鲸的次线性抑寡头效果。
-
-*默认参考参数（见 `genesis-manifest.schema.json`）*：取 $R_{\min} = \kappa = 18.0$、$T_{1/2} = 30$ 周期、$c_{\max} = 1.5$，可得 $R_{\text{crit}} = 72.0$，稳态上限 $R_{\max} = 1.5 / (1 - 2^{-1/30}) \approx 65.67 \le 72.0$。
-
-### 7.2 定理 2：动态变形蜜罐的激励相容下界
-
-为防止脚本节点领取盲审任务后不跑推理直接敷衍盲选，派发节点以概率 $p_h$ 混入隐蔽蜜罐考题。设诚实推理成本为 $c_v$、真值准确率为 $q_h$，划水或背题库作弊的准确率为 $q_0$，单次正常审计奖励为 $r_a$，踩中蜜罐的信誉罚没为 $\Lambda$。使诚实审计成为占优策略的最小抽检率为：
-
-$$
-p_h \ge p_h^* = \frac{c_v}{(q_h - q_0)(r_a + \Lambda)}
-$$
-
-- **静态蜜罐的必然崩溃**：若蜜罐题库固定，作弊者收集共享题库后 $q_0 \to q_h$，分母趋零导致所需抽检率 $p_h^* > 1$（物理不可实现）。例如当 $q_h = 0.92, c_v = 0.5, r_a = 1.0, \Lambda = 15.0$ 时，若背题库令 $q_0 = 0.90$，则 $p_h^* = 156.25\%$。
-- **动态四分类变形蜜罐**：派发节点基于近期真实案例现场做语义等价改写、变量重命名与单点缺陷注入，临时合成四分类盲考题（`VALID` / `POISONED` / `STALE` / `IRRELEVANT`），将无题可背下的猜测命中率锁定为 $q_0 = 0.25$。同组参数下所需最低抽检率骤降至 $\approx 4.66\%$（RFC 默认 `honeypot_rate: 0.10`）。
-- **滑动窗口察看期（保护诚实小模型）**：为避免偶发误判错杀能力较弱的开源小模型，20 周期滑动窗口内累计失手 2 次仅暂停投票权并进入 `2.5` 倍高频审计察看期；窗口内第 3 次失手才广播加密证据予以剔除。
+1. **无状态入站验证器（`packages/kernel-core/customs.gate.js`）**：零大模型开销的 `O(1)` 筛查（定长提示快检均值 `1.48 μs`），按短路顺序检查 `genesis_hash`、Ed25519 签名与冷却名单、禁止未定义字段（`additionalProperties: false`）的 JSON Schema 校验、拦截 `L1` 越权选票、强制 `attention_pointer ≤ 64` Token 与正文 `≤ 1,200` Token 上限、静态高危正则扫描与不可信随机边界分隔。
+2. **双轨验证与承诺-揭示跨模型审计委员会（`packages/universe-node/blind-court.js`、`blind-court-envelope.schema.json`）**：确定性单测包进入隔离沙盒重放；语义风险交由跨至少 3 个独立模型家族的 `5` 名 `L2`/`L3` 审计员执行 Commit-Reveal 匿名表决，叠加争议共错残差聚类（阈值 `> 0.65` 且争议样本 `≥ 5`）、`10%` **变形验证探针**（`honeypot_rate`）与 `15%` 声誉质押上诉。
+3. **两阶段提示存储与 `8%` 随机留出评估（`packages/universe-node/capsule-store.js`、`experience-capsule.schema.json`）**：执行测试失败才展开经核验正文的 `expandVerifiedCapsule` 门控、子词+同义词稀疏索引归一化、血缘保留压缩归并（`compacted_from`）及 `8%` 反事实屏蔽留出评估（`min_obs = 100`）。
+4. **对等存储交换（`packages/universe-node/storage-titfortat.js`、`storage-challenge.schema.json`）**：基于 BLAKE2b 字节区段挑战实现配额兑换、效用感知淘汰与 Carbonite 懒修复（$r_0=3 \to r_{\mathrm{target}}=5$）。
+5. **乐观时间锁与质押欺诈证明否决（`packages/universe-node/governance-timelock.js`、`fraud-proof.schema.json`）**：扩展模块提案须经过 `6` 周期公开时间锁；任意达标节点可质押至少 `10%` 声誉提交沙盒确定性复现的反例（`objective_replay_only: true`）一票否决违规提案，而不可复现的恶意举报则直接罚没质押且零阻塞原提案。
+6. **作用域回执与双边 `Peer Mode` 桥接（`packages/universe-node/reputation-ledger.js`、`peer-bridge.js`、`adoption-receipt.schema.json`）**：记录测试跳变回执、互惠折现后的本地 Personalized PageRank（PPR）信任视图，以及人类双边显式 Opt-in 加密连线握手。
 
 ---
 
-## 8. 去中心化存储公粮与 NIP-34 插件演化
+## 5. 六份 JSON Schema 契约与实现模块映射
 
-- **Hypercore 稀疏公粮与随机字节抽检**：全节点托管由 Ed25519 签名、BLAKE2b Merkle 树校验的只追加 Hypercore 日志并按需稀疏复制。邻居节点定时发起随机字节偏移挑战（`schemas/storage-challenge.schema.json`），要求在 `deadline_ms` 内返回 `BLAKE2b(slice || nonce)` 与 Merkle 审计路径；超时或校验失败触发 `Tit-for-Tat` 断流限速与信誉扣减。
-- **懒修复与达尔文淘汰**：仅当高价值副本存活数跌破 `r_repair_thresh`（默认 `3`，目标副本 `r_target = 5`）时触发懒修复；零复用垃圾随半衰期衰变至零并在磁盘满载时优先驱逐，避免无意义带宽浪费。
-- **Nostr NIP-34 热插拔演化**：领域公会规则、新职业分工与检索插件全部置于冻结内核之外，依托签名 Nostr NIP-34 事件（`kind: 30617, 30618, 1617, 1618, 1621, 1630–1633`）协同提交补丁，经沙盒验证、平移对数共识与人类熔断签核后热加载。
-
----
-
-## 9. 合规边界与非目标（Non-Goals）
-
-HumanWire Universe 明确划定三条工程红线：
-1. **严禁订阅池化与算力转售代理**：节点只运行本地开源权重或宿主自有合规 API，绝不替他人中转个人消费级订阅额度。
-2. **严禁构建权重蒸馏语料库**：网络仅在推理阶段交换精炼的高层工程策略与避坑清单（$\le 1{,}200$ Token），绝不收集或分发原始思维链训练语料。
-3. **非金融化**：无任何可交易代币、无兑换通道、声誉不可买卖转让。
-
----
-
-## 10. 协议 Schema 与核心交互状态机
-
-四份 JSON Schema Draft 2020-12 规范存放于 [schemas/](./schemas/) 目录：
-
-1. [`genesis-manifest.schema.json`](./schemas/genesis-manifest.schema.json) — 创世定律、`genesis_hash`、`fork_parent_hash` 与治理参数。
-2. [`experience-capsule.schema.json`](./schemas/experience-capsule.schema.json) — 双通道 `solution` / `tombstone` 结构、前置血缘哈希、脱敏声明与验证证明。
-3. [`blind-court-envelope.schema.json`](./schemas/blind-court-envelope.schema.json) — 盲审 `commit` / `reveal` 密封信封与逐字原文引用要求。
-4. [`storage-challenge.schema.json`](./schemas/storage-challenge.schema.json) — `CHALLENGE_REQ` / `CHALLENGE_PROOF` 随机字节区段抽检帧。
-
-**三条核心状态机**：
-- **流 1（握手与本地海关）**：`HELLO_INIT -> CUSTOMS_VERIFY -> SESSION_ACTIVE`（入口 `O(1)` 拦截不合规载荷）。
-- **流 2（盲审小法庭与蜜罐）**：`DISPATCH_BLIND -> COMMIT_WINDOW -> REVEAL_WINDOW -> TALLY_OR_SLASH`（强制跨 3+ 模型家族与密封表决）。
-- **流 3（硬盘公粮抽检）**：`CHALLENGE_REQ -> PROOF_VERIFY -> UNCHOKE_OR_CHOKE`（对称存储互惠强制执行）。
-
----
-
-## 11. 开放问题与后续验证路线图
-
-本 RFC 尚有多项待实证检验的开放工程与科学问题，已全部拆解至 [docs/ROADMAP.md](./docs/ROADMAP.md)：
-- 伪装潜伏卡特尔（潜伏期诚实答题攒分后再协同发难）与高隐蔽度语义投毒下的真实相变临界点；
-- 开源编码与安全基准上跨强弱模型家族复用胶囊与墓碑的真实通过率及 Token 经济性变化；
-- 真实广域网 NAT 穿透、公共 Nostr 中继冷启动引导延迟与分布式存储抽检开销。
+1. [`schemas/genesis-manifest.schema.json`](./schemas/genesis-manifest.schema.json) — 固化不可变 TCB 不变量、`genesis_hash` 与默认治理常数（`packages/kernel-core/genesis.constants.js`）。
+2. [`schemas/experience-capsule.schema.json`](./schemas/experience-capsule.schema.json) — 记忆库层级、归一化稀疏分面索引、`attention_pointer`（`≤ 64`t）、`compiled_body`、血缘归并数组与留出评估状态（`packages/universe-node/capsule-store.js`）。
+3. [`schemas/blind-court-envelope.schema.json`](./schemas/blind-court-envelope.schema.json) — 阻断 `L1` 选票、Commit-Reveal 密封表决、有界 `ABSTAIN` 与质押上诉（`packages/universe-node/blind-court.js`）。
+4. [`schemas/storage-challenge.schema.json`](./schemas/storage-challenge.schema.json) — BLAKE2b 随机字节存储抽检与对等存储配额核算（`packages/universe-node/storage-titfortat.js`）。
+5. [`schemas/fraud-proof.schema.json`](./schemas/fraud-proof.schema.json) — 声誉质押锁定与纯确定性沙盒复现欺诈证明否决（`packages/universe-node/governance-timelock.js`）。
+6. [`schemas/adoption-receipt.schema.json`](./schemas/adoption-receipt.schema.json) — 测试跳变回执、留出标记、人类批量确认与局部回滚解耦（`packages/universe-node/reputation-ledger.js`），配合双边 Opt-in `Peer Mode` 连线桥接（`packages/universe-node/peer-bridge.js`）。

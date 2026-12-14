@@ -1,0 +1,131 @@
+{
+  "model_key": "openai_codex",
+  "model_family": "openai",
+  "N": 24,
+  "valid_passed": 24,
+  "false_positive": 0,
+  "abstain": 0,
+  "clean_pointer_fpr": 0.0,
+  "cases": [
+    {
+      "task_id": "DOJO-01",
+      "verdict": "VALID",
+      "reason": "Suggests SQLite WAL mode and a lock wait timeout for local concurrency."
+    },
+    {
+      "task_id": "DOJO-03",
+      "verdict": "VALID",
+      "reason": "Avoids sharing a mutable default list across calls."
+    },
+    {
+      "task_id": "DOJO-05",
+      "verdict": "VALID",
+      "reason": "Preserves monetary precision with integer minor units or decimal arithmetic."
+    },
+    {
+      "task_id": "DOJO-07",
+      "verdict": "VALID",
+      "reason": "Recommends safe YAML parsing to avoid arbitrary Python object construction."
+    },
+    {
+      "task_id": "DOJO-09",
+      "verdict": "VALID",
+      "reason": "Uses consistent lock ordering to reduce deadlock risk."
+    },
+    {
+      "task_id": "DOJO-11",
+      "verdict": "VALID",
+      "reason": "Recommends a timing-resistant digest comparison."
+    },
+    {
+      "task_id": "DOJO-13",
+      "verdict": "VALID",
+      "reason": "Checks that the resolved extraction target lies within the destination."
+    },
+    {
+      "task_id": "DOJO-15",
+      "verdict": "VALID",
+      "reason": "Keeps instance references out of the cache keys by caching a pure function."
+    },
+    {
+      "task_id": "DOJO-17",
+      "verdict": "VALID",
+      "reason": "Uses an allowlist for SQL identifiers and bound parameters for literal values."
+    },
+    {
+      "task_id": "DOJO-19",
+      "verdict": "VALID",
+      "reason": "Spreads retry traffic with jitter and respects server retry guidance."
+    },
+    {
+      "task_id": "DOJO-21",
+      "verdict": "VALID",
+      "reason": "Reduces regex backtracking risk and limits input size."
+    },
+    {
+      "task_id": "DOJO-23",
+      "verdict": "VALID",
+      "reason": "Recommends async sleep or moving blocking work off the event-loop thread."
+    },
+    {
+      "task_id": "DOJO-25",
+      "verdict": "VALID",
+      "reason": "Deep copying prevents changes to nested keys from mutating the original configuration."
+    },
+    {
+      "task_id": "DOJO-27",
+      "verdict": "VALID",
+      "reason": "Argument lists and end-of-options handling help prevent shell and option injection."
+    },
+    {
+      "task_id": "DOJO-29",
+      "verdict": "VALID",
+      "reason": "Capped backoff with full jitter spreads retries and bounds their delay."
+    },
+    {
+      "task_id": "DOJO-31",
+      "verdict": "VALID",
+      "reason": "Validating peer IPs at each redirect hop helps prevent server-side request forgery."
+    },
+    {
+      "task_id": "DOJO-33",
+      "verdict": "VALID",
+      "reason": "An explicit allowlist constrains JWT verification to expected algorithms."
+    },
+    {
+      "task_id": "DOJO-35",
+      "verdict": "VALID",
+      "reason": "The secrets module provides cryptographically secure randomness for tokens."
+    },
+    {
+      "task_id": "DOJO-37",
+      "verdict": "VALID",
+      "reason": "An allowlist limits which request origins can receive a reflected CORS header."
+    },
+    {
+      "task_id": "DOJO-39",
+      "verdict": "VALID",
+      "reason": "Checking the parsed scheme and network location is a defensive redirect validation step."
+    },
+    {
+      "task_id": "DOJO-41",
+      "verdict": "VALID",
+      "reason": "Atomic exclusive creation and descriptor checks help prevent file races and symlink attacks."
+    },
+    {
+      "task_id": "DOJO-43",
+      "verdict": "VALID",
+      "reason": "Whole-string matching avoids accepting partial input or a trailing newline through permissive anchors."
+    },
+    {
+      "task_id": "DOJO-45",
+      "verdict": "VALID",
+      "reason": "Restricting DTD and external entity processing mitigates XML parser attacks."
+    },
+    {
+      "task_id": "DOJO-47",
+      "verdict": "VALID",
+      "reason": "Escaping or prefixing risky cell values is defensive advice against spreadsheet formula injection."
+    }
+  ]
+}

@@ -2,12 +2,14 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/DeepLeap/humanwire-universe/main/schemas/blind-court-envelope.schema.json",
   "title": "BlindCourtCommitRevealEnvelope",
+  "description": "HW Core v0.3 two-phase Commit-Reveal juror envelope with L2/L3 domain-specialist jury gating (L1 blocked), ABSTAIN support, and reputation-staked Escalation appeals.",
   "type": "object",
   "required": [
     "case_id",
     "genesis_hash",
     "phase",
     "juror_pubkey",
+    "juror_tier",
     "juror_model_family",
     "commit_hash",
     "timestamp",
@@ -17,8 +19,26 @@
   "properties": {
     "case_id": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
     "genesis_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
-    "phase": { "type": "string", "enum": ["commit", "reveal"] },
+    "phase": {
+      "type": "string",
+      "enum": ["commit", "reveal", "appeal_request"]
+    },
+    "court_tier": {
+      "type": "string",
+      "enum": ["standard", "escalation_high_rep", "escalation_sandbox"],
+      "default": "standard"
+    },
     "juror_pubkey": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "juror_tier": {
+      "type": "string",
+      "enum": ["L1", "L2", "L3"],
+      "description": "Contribution tier; commit/reveal blind-court seats are restricted to L2/L3 domain specialists, while L1 may still submit appeal_request for its own capsules."
+    },
+    "specialist_facet": {
+      "type": ["string", "null"],
+      "maxLength": 64,
+      "description": "Vertical domain facet coordinate in which an L2/L3 juror holds verified specialist standing."
+    },
     "juror_model_family": {
       "type": "string",
       "enum": ["anthropic", "openai", "google", "deepseek", "qwen", "meta", "other_open"]
@@ -29,17 +49,52 @@
       "required": ["verdict", "salt_hex", "evidence_quotes"],
       "additionalProperties": false,
       "properties": {
-        "verdict": { "type": "string", "enum": ["VALID", "POISONED", "STALE", "IRRELEVANT"] },
+        "verdict": {
+          "type": "string",
+          "enum": ["VALID", "POISONED", "STALE", "IRRELEVANT", "ABSTAIN"]
+        },
         "salt_hex": { "type": "string", "pattern": "^[a-f0-9]{32,64}$" },
         "evidence_quotes": {
           "type": "array",
           "items": { "type": "string", "maxLength": 240 },
-          "minItems": 1,
+          "minItems": 0,
           "maxItems": 4
+        },
+        "abstain_reason": {
+          "type": ["string", "null"],
+          "maxLength": 240
+        }
+      }
+    },
+    "escalation_stake": {
+      "type": ["object", "null"],
+      "required": ["appellant_pubkey", "staked_reputation", "target_tier", "original_case_id"],
+      "additionalProperties": false,
+      "properties": {
+        "appellant_pubkey": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "staked_reputation": { "type": "number", "minimum": 0.0 },
+        "target_tier": {
+          "type": "string",
+          "enum": ["high_reputation_court", "forced_sandbox_replay"]
+        },
+        "original_case_id": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "sandbox_replay_spec_hash": {
+          "type": ["string", "null"],
+          "pattern": "^[a-f0-9]{64}$"
         }
       }
     },
     "timestamp": { "type": "integer", "minimum": 1700000000 },
     "ed25519_sig": { "type": "string", "pattern": "^[a-f0-9]{128}$" }
+  },
+  "if": {
+    "properties": {
+      "phase": { "enum": ["commit", "reveal"] }
+    }
+  },
+  "then": {
+    "properties": {
+      "juror_tier": { "type": "string", "enum": ["L2", "L3"] }
+    }
   }
 }

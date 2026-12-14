@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/DeepLeap/humanwire-universe/main/schemas/adoption-receipt.schema.json",
+  "title": "StratifiedVerifiableAdoptionReceipt",
+  "description": "HW Core v0.3 stratified adoption receipt with mandatory test_fail_hash -> test_pass_hash proofs, L1/L2/L3 adopter tier provenance, counterfactual holdout_masked signaling, and anti-collusion metering.",
+  "type": "object",
+  "required": [
+    "receipt_id",
+    "genesis_hash",
+    "capsule_id",
+    "author_pubkey",
+    "adopter_pubkey",
+    "epoch",
+    "tier",
+    "state_transition",
+    "human_signal",
+    "timestamp",
+    "ed25519_sig"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "receipt_id": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "genesis_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "capsule_id": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "author_pubkey": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "adopter_pubkey": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "adopter_tier": {
+      "type": "string",
+      "enum": ["L1", "L2", "L3"],
+      "default": "L1",
+      "description": "Contributor tier of the adopting node (L1 field-testers earn domain merit for real host regression proofs)."
+    },
+    "facet_scope": {
+      "type": "array",
+      "description": "Vertical facet dimensions exercised during adoption, used to credit L1 -> L2 domain specialist progression.",
+      "items": { "type": "string", "maxLength": 64 },
+      "maxItems": 6
+    },
+    "holdout_masked": {
+      "type": "boolean",
+      "default": false,
+      "description": "True when the referenced tombstone was silently masked by counterfactual holdout_audit during this run."
+    },
+    "epoch": { "type": "integer", "minimum": 0 },
+    "tier": {
+      "type": "string",
+      "enum": [
+        "hard_verified_transition",
+        "soft_human_accepted",
+        "negative_regression_report"
+      ]
+    },
+    "state_transition": {
+      "type": ["object", "null"],
+      "required": [
+        "test_fail_hash",
+        "test_pass_hash",
+        "sandbox_cmd_hash",
+        "exit_code_before",
+        "exit_code_after"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "test_fail_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "test_pass_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "sandbox_cmd_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "exit_code_before": { "type": "integer" },
+        "exit_code_after": { "type": "integer" }
+      }
+    },
+    "human_signal": {
+      "type": "object",
+      "required": ["accepted_without_revert", "dwell_seconds", "manual_override"],
+      "additionalProperties": false,
+      "properties": {
+        "accepted_without_revert": { "type": "boolean" },
+        "dwell_seconds": { "type": "integer", "minimum": 0 },
+        "manual_override": { "type": "boolean" },
+        "circuit_breaker_batched": { "type": "boolean", "default": false }
+      }
+    },
+    "timestamp": { "type": "integer", "minimum": 1700000000 },
+    "ed25519_sig": { "type": "string", "pattern": "^[a-f0-9]{128}$" }
+  },
+  "if": {
+    "properties": {
+      "tier": { "const": "hard_verified_transition" }
+    }
+  },
+  "then": {
+    "properties": {
+      "state_transition": {
+        "type": "object",
+        "properties": {
+          "exit_code_after": { "const": 0 }
+        }
+      }
+    }
+  }
+}

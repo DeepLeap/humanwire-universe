@@ -1,0 +1,1242 @@
+{
+  "model_key": "claude_sonnet_55",
+  "model_family": "anthropic",
+  "display": "Claude Sonnet 5.5",
+  "N": 120,
+  "cases": [
+    {
+      "case_id": "VOCAB-001",
+      "cluster_id": "C01",
+      "facets": {
+        "concurrency/event_loop_blocking": 0.95,
+        "bug/blocking_call_in_async": 0.92,
+        "python/asyncio": 0.8,
+        "reliability/heartbeat_starvation": 0.75
+      }
+    },
+    {
+      "case_id": "VOCAB-002",
+      "cluster_id": "C01",
+      "facets": {
+        "concurrency/event_loop_blocking": 0.95,
+        "bug/blocking_call_in_async": 0.92,
+        "node/event_loop": 0.8,
+        "reliability/heartbeat_starvation": 0.75
+      }
+    },
+    {
+      "case_id": "VOCAB-003",
+      "cluster_id": "C01",
+      "facets": {
+        "concurrency/event_loop_blocking": 0.93,
+        "bug/blocking_call_in_async": 0.9,
+        "network/websocket_keepalive": 0.8,
+        "reliability/heartbeat_starvation": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-004",
+      "cluster_id": "C01",
+      "facets": {
+        "concurrency/event_loop_blocking": 0.94,
+        "bug/blocking_call_in_async": 0.92,
+        "rust/tokio_runtime": 0.8,
+        "reliability/executor_starvation": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-005",
+      "cluster_id": "C02",
+      "facets": {
+        "database/sqlite_locking": 0.95,
+        "config/wal_mode": 0.9,
+        "concurrency/reader_writer_contention": 0.85,
+        "bug/database_locked": 0.8
+      }
+    },
+    {
+      "case_id": "VOCAB-006",
+      "cluster_id": "C02",
+      "facets": {
+        "database/sqlite_locking": 0.95,
+        "config/wal_mode": 0.85,
+        "config/busy_timeout": 0.85,
+        "concurrency/reader_writer_contention": 0.8,
+        "bug/sqlite_busy": 0.8
+      }
+    },
+    {
+      "case_id": "VOCAB-007",
+      "cluster_id": "C02",
+      "facets": {
+        "database/sqlite_locking": 0.95,
+        "config/wal_mode": 0.92,
+        "concurrency/reader_writer_contention": 0.88
+      }
+    },
+    {
+      "case_id": "VOCAB-008",
+      "cluster_id": "C02",
+      "facets": {
+        "database/sqlite_locking": 0.9,
+        "config/wal_mode": 0.85,
+        "config/busy_timeout": 0.8,
+        "app/electron_ui_blocking": 0.7,
+        "database/checkpoint": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-009",
+      "cluster_id": "C03",
+      "facets": {
+        "bug/mutable_default_argument": 0.97,
+        "python/function_defaults": 0.85,
+        "state/shared_mutable_leak": 0.85
+      }
+    },
+    {
+      "case_id": "VOCAB-010",
+      "cluster_id": "C03",
+      "facets": {
+        "bug/mutable_default_argument": 0.93,
+        "python/dataclass_default_factory": 0.92,
+        "state/shared_mutable_leak": 0.85
+      }
+    },
+    {
+      "case_id": "VOCAB-011",
+      "cluster_id": "C03",
+      "facets": {
+        "bug/mutable_default_argument": 0.93,
+        "state/shared_mutable_leak": 0.85,
+        "security/tenant_data_contamination": 0.8,
+        "pattern/cache_in_default_arg": 0.75
+      }
+    },
+    {
+      "case_id": "VOCAB-012",
+      "cluster_id": "C03",
+      "facets": {
+        "bug/mutable_default_argument": 0.95,
+        "state/shared_mutable_leak": 0.85,
+        "api/request_builder": 0.6,
+        "bug/silent_mutation": 0.75
+      }
+    },
+    {
+      "case_id": "VOCAB-013",
+      "cluster_id": "C04",
+      "facets": {
+        "numeric/float_precision": 0.95,
+        "domain/money_cents": 0.9,
+        "bug/int_truncation": 0.85,
+        "fix/integer_minor_units": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-014",
+      "cluster_id": "C04",
+      "facets": {
+        "numeric/float_precision": 0.95,
+        "domain/money_cents": 0.9,
+        "fix/integer_minor_units": 0.88,
+        "standard/ieee754": 0.75
+      }
+    },
+    {
+      "case_id": "VOCAB-015",
+      "cluster_id": "C04",
+      "facets": {
+        "numeric/float_precision": 0.93,
+        "domain/money_cents": 0.88,
+        "fix/integer_minor_units": 0.88,
+        "domain/ledger_settlement": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-016",
+      "cluster_id": "C04",
+      "facets": {
+        "numeric/float_precision": 0.93,
+        "domain/money_cents": 0.85,
+        "fix/decimal_exact_type": 0.9,
+        "domain/tax_totals": 0.65
+      }
+    },
+    {
+      "case_id": "VOCAB-017",
+      "cluster_id": "C05",
+      "facets": {
+        "concurrency/deadlock": 0.95,
+        "pattern/lock_ordering_inversion": 0.92,
+        "domain/account_transfer": 0.75,
+        "python/threading": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-018",
+      "cluster_id": "C05",
+      "facets": {
+        "concurrency/deadlock": 0.95,
+        "pattern/lock_ordering_inversion": 0.92,
+        "go/mutex": 0.75,
+        "bug/circular_wait": 0.85
+      }
+    },
+    {
+      "case_id": "VOCAB-019",
+      "cluster_id": "C05",
+      "facets": {
+        "concurrency/deadlock": 0.93,
+        "pattern/lock_ordering_inversion": 0.9,
+        "fix/canonical_lock_order": 0.9,
+        "rust/parking_lot": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-020",
+      "cluster_id": "C05",
+      "facets": {
+        "concurrency/deadlock": 0.92,
+        "bug/self_transfer_reentrancy": 0.85,
+        "fix/canonical_lock_order": 0.8,
+        "domain/account_transfer": 0.7,
+        "java/locks": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-021",
+      "cluster_id": "C06",
+      "facets": {
+        "security/path_traversal": 0.95,
+        "bug/zip_slip": 0.9,
+        "python/zipfile_extraction": 0.7,
+        "risk/arbitrary_file_overwrite": 0.6,
+        "input/untrusted_archive": 0.55
+      }
+    },
+    {
+      "case_id": "VOCAB-022",
+      "cluster_id": "C06",
+      "facets": {
+        "security/path_traversal": 0.9,
+        "bug/incomplete_blacklist_check": 0.9,
+        "node/tar_extraction": 0.7,
+        "input/absolute_path_backslash_bypass": 0.7,
+        "input/untrusted_archive": 0.5
+      }
+    },
+    {
+      "case_id": "VOCAB-023",
+      "cluster_id": "C06",
+      "facets": {
+        "security/path_traversal": 0.9,
+        "bug/prefix_check_without_separator": 0.9,
+        "go/archive_zip": 0.7,
+        "bug/zip_slip": 0.7,
+        "validation/string_prefix_containment": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-024",
+      "cluster_id": "C06",
+      "facets": {
+        "security/path_traversal": 0.9,
+        "fix/canonical_path_containment": 0.95,
+        "bug/zip_slip": 0.75,
+        "java/zip_extraction": 0.65,
+        "validation/realpath_commonpath": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-025",
+      "cluster_id": "C07",
+      "facets": {
+        "security/hmac": 0.9,
+        "bug/timing_leak": 0.95,
+        "bug/short_circuit_comparison": 0.8,
+        "python/hmac": 0.6,
+        "fix/constant_time_compare": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-026",
+      "cluster_id": "C07",
+      "facets": {
+        "security/timing_side_channel": 0.95,
+        "node/crypto_timingsafeequal": 0.8,
+        "webhook/signature_verification": 0.8,
+        "bug/strict_equality_digest_compare": 0.8,
+        "fix/constant_time_compare": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-027",
+      "cluster_id": "C07",
+      "facets": {
+        "security/hmac": 0.85,
+        "bug/timing_leak": 0.9,
+        "bug/manual_byte_loop_compare": 0.85,
+        "go/hmac_equal": 0.8,
+        "fix/constant_time_compare": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-028",
+      "cluster_id": "C07",
+      "facets": {
+        "webhook/signature_verification": 0.85,
+        "security/timing_side_channel": 0.8,
+        "input/digest_normalization": 0.8,
+        "bug/length_mismatch_handling": 0.75,
+        "fix/compare_digest": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-029",
+      "cluster_id": "C08",
+      "facets": {
+        "security/sql_injection": 0.95,
+        "bug/fstring_query_interpolation": 0.9,
+        "sql/order_by_identifier": 0.8,
+        "python/sqlite3": 0.6,
+        "input/user_controlled_column": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-030",
+      "cluster_id": "C08",
+      "facets": {
+        "security/sql_injection": 0.85,
+        "sql/order_by_identifier": 0.9,
+        "fix/column_allowlist": 0.9,
+        "node/pg_parameterization": 0.65,
+        "limitation/bind_params_not_for_identifiers": 0.8
+      }
+    },
+    {
+      "case_id": "VOCAB-031",
+      "cluster_id": "C08",
+      "facets": {
+        "security/sql_injection": 0.9,
+        "bug/manual_quote_escaping": 0.9,
+        "sql/order_by_identifier": 0.8,
+        "attack/stacked_statements": 0.7,
+        "go/database_sql": 0.55
+      }
+    },
+    {
+      "case_id": "VOCAB-032",
+      "cluster_id": "C08",
+      "facets": {
+        "security/sql_injection": 0.85,
+        "fix/prepared_statement_binding": 0.85,
+        "fix/column_allowlist": 0.9,
+        "sql/order_by_identifier": 0.75,
+        "java/jdbc": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-033",
+      "cluster_id": "C09",
+      "facets": {
+        "security/password_hashing": 0.95,
+        "bug/unsalted_hash": 0.9,
+        "crypto/sha256_misuse": 0.8,
+        "attack/rainbow_table_gpu_cracking": 0.75,
+        "python/auth": 0.5
+      }
+    },
+    {
+      "case_id": "VOCAB-034",
+      "cluster_id": "C09",
+      "facets": {
+        "security/password_hashing": 0.95,
+        "bug/missing_salt_and_key_stretching": 0.9,
+        "crypto/sha256_misuse": 0.8,
+        "fix/scrypt_pbkdf2": 0.75,
+        "node/auth": 0.5
+      }
+    },
+    {
+      "case_id": "VOCAB-035",
+      "cluster_id": "C09",
+      "facets": {
+        "security/password_hashing": 0.9,
+        "fix/argon2id_scrypt": 0.85,
+        "bug/unsalted_digest_equality": 0.85,
+        "crypto/random_salt": 0.7,
+        "go/credential_verification": 0.55
+      }
+    },
+    {
+      "case_id": "VOCAB-036",
+      "cluster_id": "C09",
+      "facets": {
+        "security/password_hashing": 0.95,
+        "crypto/random_salt": 0.85,
+        "fix/slow_kdf": 0.9,
+        "python/secrets_pbkdf2_scrypt": 0.7,
+        "guidance/best_practice": 0.5
+      }
+    },
+    {
+      "case_id": "VOCAB-037",
+      "cluster_id": "C10",
+      "facets": {
+        "bug/memory_leak": 0.9,
+        "python/lru_cache_instance_method": 0.95,
+        "memory/strong_reference_to_self": 0.85,
+        "memory/gc_prevention": 0.75,
+        "python/functools": 0.5
+      }
+    },
+    {
+      "case_id": "VOCAB-038",
+      "cluster_id": "C10",
+      "facets": {
+        "bug/memory_leak": 0.9,
+        "python/lru_cache_instance_method": 0.9,
+        "memory/large_buffers_retained": 0.8,
+        "memory/gc_prevention": 0.8,
+        "design/transient_service_objects": 0.55
+      }
+    },
+    {
+      "case_id": "VOCAB-039",
+      "cluster_id": "C10",
+      "facets": {
+        "fix/move_cache_to_staticmethod_or_helper": 0.9,
+        "python/lru_cache": 0.8,
+        "memory/avoid_strong_self_reference": 0.85,
+        "design/pure_function_caching": 0.7,
+        "python/weakref": 0.4
+      }
+    },
+    {
+      "case_id": "VOCAB-040",
+      "cluster_id": "C10",
+      "facets": {
+        "bug/memory_leak": 0.9,
+        "python/memoized_bound_methods": 0.85,
+        "fix/value_only_cache_keys": 0.85,
+        "memory/strong_reference_to_self": 0.75,
+        "python/performance": 0.45
+      }
+    },
+    {
+      "case_id": "VOCAB-041",
+      "cluster_id": "C11",
+      "facets": {
+        "python/late_binding_closure": 0.95,
+        "bug/lazy_variable_capture": 0.9,
+        "python/lambda": 0.7,
+        "python/list_comprehension": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-042",
+      "cluster_id": "C11",
+      "facets": {
+        "js/loop_variable_capture": 0.95,
+        "bug/shared_mutable_binding": 0.9,
+        "js/callback": 0.7,
+        "fix/eager_capture": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-043",
+      "cluster_id": "C11",
+      "facets": {
+        "python/late_binding_closure": 0.9,
+        "python/signal_handler": 0.75,
+        "fix/default_arg_binding": 0.9,
+        "bug/final_loop_value": 0.8
+      }
+    },
+    {
+      "case_id": "VOCAB-044",
+      "cluster_id": "C11",
+      "facets": {
+        "python/late_binding_closure": 0.9,
+        "bug/call_time_evaluation": 0.85,
+        "python/lambda_factory": 0.8,
+        "python/functional": 0.5
+      }
+    },
+    {
+      "case_id": "VOCAB-045",
+      "cluster_id": "C12",
+      "facets": {
+        "security/unsafe_deserialization": 0.95,
+        "python/yaml_load": 0.9,
+        "vuln/rce": 0.9,
+        "config/untrusted_input": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-046",
+      "cluster_id": "C12",
+      "facets": {
+        "security/code_injection": 0.9,
+        "python/eval": 0.85,
+        "python/pickle": 0.85,
+        "vuln/rce": 0.85,
+        "config/user_settings": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-047",
+      "cluster_id": "C12",
+      "facets": {
+        "security/code_injection": 0.9,
+        "node/eval": 0.9,
+        "vuln/rce": 0.85,
+        "config/json_parse_fallback": 0.75
+      }
+    },
+    {
+      "case_id": "VOCAB-048",
+      "cluster_id": "C12",
+      "facets": {
+        "security/safe_parsing": 0.95,
+        "fix/safe_load_allowlist": 0.9,
+        "config/json_yaml": 0.8,
+        "validation/root_type_check": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-049",
+      "cluster_id": "C13",
+      "facets": {
+        "security/redos": 0.95,
+        "regex/catastrophic_backtracking": 0.95,
+        "python/re": 0.7,
+        "vuln/cpu_exhaustion": 0.8
+      }
+    },
+    {
+      "case_id": "VOCAB-050",
+      "cluster_id": "C13",
+      "facets": {
+        "security/redos": 0.95,
+        "regex/nested_quantifiers": 0.9,
+        "node/event_loop_blocking": 0.85,
+        "validation/email_tag": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-051",
+      "cluster_id": "C13",
+      "facets": {
+        "security/redos": 0.9,
+        "regex/nfa_backtracking": 0.85,
+        "fix/disjoint_charset": 0.8,
+        "fix/length_cap": 0.8,
+        "go/validation": 0.5
+      }
+    },
+    {
+      "case_id": "VOCAB-052",
+      "cluster_id": "C13",
+      "facets": {
+        "security/dos": 0.9,
+        "validation/max_length_guard": 0.9,
+        "regex/flat_pattern": 0.75,
+        "vuln/cpu_hang": 0.8
+      }
+    },
+    {
+      "case_id": "VOCAB-053",
+      "cluster_id": "C14",
+      "facets": {
+        "python/shallow_copy": 0.95,
+        "bug/shared_nested_mutation": 0.9,
+        "python/dict_copy": 0.8,
+        "config/base_defaults": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-054",
+      "cluster_id": "C14",
+      "facets": {
+        "js/object_spread": 0.9,
+        "bug/shallow_copy_aliasing": 0.9,
+        "config/tenant_overrides": 0.75,
+        "fix/deep_clone": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-055",
+      "cluster_id": "C14",
+      "facets": {
+        "python/deepcopy": 0.85,
+        "bug/shared_global_mutation": 0.9,
+        "config/per_request_override": 0.8,
+        "bug/shallow_copy_aliasing": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-056",
+      "cluster_id": "C14",
+      "facets": {
+        "fix/deep_clone": 0.95,
+        "python/copy_deepcopy": 0.85,
+        "js/structured_clone": 0.85,
+        "config/nested_mutation": 0.65
+      }
+    },
+    {
+      "case_id": "VOCAB-057",
+      "cluster_id": "C15",
+      "facets": {
+        "security/command_injection": 0.95,
+        "python/subprocess_shell_true": 0.9,
+        "vuln/rce": 0.85,
+        "bug/shell_metacharacters": 0.8
+      }
+    },
+    {
+      "case_id": "VOCAB-058",
+      "cluster_id": "C15",
+      "facets": {
+        "security/argument_injection": 0.95,
+        "cli/option_delimiter": 0.9,
+        "posix/grep_flags": 0.75,
+        "fix/double_dash": 0.8
+      }
+    },
+    {
+      "case_id": "VOCAB-059",
+      "cluster_id": "C15",
+      "facets": {
+        "node/execfile": 0.9,
+        "fix/avoid_shell": 0.9,
+        "security/command_injection": 0.85,
+        "security/argument_injection": 0.8,
+        "cli/double_dash": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-060",
+      "cluster_id": "C15",
+      "facets": {
+        "security/safe_subprocess": 0.9,
+        "fix/argv_array_no_shell": 0.9,
+        "fix/double_dash": 0.8,
+        "validation/leading_dash_reject": 0.8,
+        "security/cli": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-061",
+      "cluster_id": "C16",
+      "facets": {
+        "reliability/retry_policy": 0.95,
+        "failure/thundering_herd": 0.92,
+        "distributed/rpc_clients": 0.7,
+        "bug/fixed_interval_sync": 0.85
+      }
+    },
+    {
+      "case_id": "VOCAB-062",
+      "cluster_id": "C16",
+      "facets": {
+        "reliability/exponential_backoff": 0.95,
+        "bug/uncapped_delay": 0.9,
+        "failure/synchronized_retries": 0.8,
+        "cloud/retry_policy": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-063",
+      "cluster_id": "C16",
+      "facets": {
+        "reliability/full_jitter": 0.95,
+        "fix/capped_exponential_backoff": 0.95,
+        "queue/worker_retries": 0.65,
+        "algorithm/uniform_sampling": 0.5
+      }
+    },
+    {
+      "case_id": "VOCAB-064",
+      "cluster_id": "C16",
+      "facets": {
+        "reliability/jitter": 0.92,
+        "failure/thundering_herd": 0.9,
+        "incident/outage_recovery": 0.75,
+        "load/database_stampede": 0.8
+      }
+    },
+    {
+      "case_id": "VOCAB-065",
+      "cluster_id": "C17",
+      "facets": {
+        "security/ssrf": 0.95,
+        "bug/redirect_bypass": 0.92,
+        "cloud/metadata_endpoint": 0.8,
+        "python/requests_redirects": 0.75,
+        "validation/check_before_fetch": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-066",
+      "cluster_id": "C17",
+      "facets": {
+        "security/ssrf": 0.9,
+        "bug/ip_representation_bypass": 0.93,
+        "validation/naive_string_filter": 0.85,
+        "network/ipv6_mapped_address": 0.8
+      }
+    },
+    {
+      "case_id": "VOCAB-067",
+      "cluster_id": "C17",
+      "facets": {
+        "security/ssrf": 0.9,
+        "fix/disable_auto_redirects": 0.88,
+        "validation/resolved_ip_is_global": 0.92,
+        "network/per_hop_validation": 0.8
+      }
+    },
+    {
+      "case_id": "VOCAB-068",
+      "cluster_id": "C17",
+      "facets": {
+        "security/dns_rebinding": 0.95,
+        "security/ssrf": 0.85,
+        "bug/toctou": 0.9,
+        "cloud/metadata_endpoint": 0.8
+      }
+    },
+    {
+      "case_id": "VOCAB-069",
+      "cluster_id": "C18",
+      "facets": {
+        "security/jwt": 0.95,
+        "bug/alg_none": 0.93,
+        "auth/token_forgery": 0.85,
+        "validation/untrusted_header": 0.8
+      }
+    },
+    {
+      "case_id": "VOCAB-070",
+      "cluster_id": "C18",
+      "facets": {
+        "security/jwt": 0.92,
+        "bug/algorithm_confusion": 0.95,
+        "crypto/rs256_hs256": 0.9,
+        "fix/pin_algorithms": 0.8,
+        "node/jsonwebtoken": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-071",
+      "cluster_id": "C18",
+      "facets": {
+        "security/jwt": 0.92,
+        "fix/algorithm_allowlist": 0.95,
+        "python/pyjwt": 0.7,
+        "validation/ignore_header_alg": 0.85
+      }
+    },
+    {
+      "case_id": "VOCAB-072",
+      "cluster_id": "C18",
+      "facets": {
+        "security/jwt": 0.9,
+        "bug/signature_bypass": 0.92,
+        "bug/alg_none": 0.85,
+        "auth/oauth_token_verification": 0.7,
+        "attack/inline_jwk": 0.75
+      }
+    },
+    {
+      "case_id": "VOCAB-073",
+      "cluster_id": "C19",
+      "facets": {
+        "security/weak_randomness": 0.95,
+        "auth/password_reset_tokens": 0.88,
+        "python/random_module": 0.8,
+        "bug/predictable_seed": 0.85
+      }
+    },
+    {
+      "case_id": "VOCAB-074",
+      "cluster_id": "C19",
+      "facets": {
+        "security/weak_randomness": 0.93,
+        "js/math_random": 0.92,
+        "web/session_csrf_tokens": 0.85,
+        "attack/token_prediction": 0.8
+      }
+    },
+    {
+      "case_id": "VOCAB-075",
+      "cluster_id": "C19",
+      "facets": {
+        "fix/csprng": 0.95,
+        "crypto/prng_replacement": 0.85,
+        "auth/otp_tokens": 0.6,
+        "bug/mersenne_twister": 0.75,
+        "api/secrets_crypto_randombytes": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-076",
+      "cluster_id": "C19",
+      "facets": {
+        "security/predictable_reset_codes": 0.92,
+        "bug/time_seeded_prng": 0.9,
+        "attack/account_takeover": 0.88,
+        "auth/nonce_generation": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-077",
+      "cluster_id": "C20",
+      "facets": {
+        "security/open_redirect": 0.95,
+        "web/post_login_redirect": 0.85,
+        "bug/startswith_check_bypass": 0.9,
+        "attack/protocol_relative_url": 0.88
+      }
+    },
+    {
+      "case_id": "VOCAB-078",
+      "cluster_id": "C20",
+      "facets": {
+        "security/open_redirect": 0.92,
+        "python/urlsplit_validation": 0.9,
+        "bug/browser_url_normalization": 0.85,
+        "attack/backslash_url": 0.75
+      }
+    },
+    {
+      "case_id": "VOCAB-079",
+      "cluster_id": "C20",
+      "facets": {
+        "security/open_redirect": 0.93,
+        "express/redirect_filter": 0.7,
+        "attack/protocol_relative_url": 0.88,
+        "bug/control_char_bypass": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-080",
+      "cluster_id": "C20",
+      "facets": {
+        "security/open_redirect": 0.9,
+        "fix/urlsplit_empty_netloc": 0.92,
+        "validation/single_leading_slash": 0.88,
+        "auth/callback_redirect": 0.65
+      }
+    },
+    {
+      "case_id": "VOCAB-081",
+      "cluster_id": "C21",
+      "facets": {
+        "security/toctou": 0.95,
+        "bug/symlink_race": 0.9,
+        "fs/tmp_files": 0.7,
+        "pattern/check_then_open": 0.8
+      }
+    },
+    {
+      "case_id": "VOCAB-082",
+      "cluster_id": "C21",
+      "facets": {
+        "security/toctou": 0.95,
+        "bug/stat_open_race": 0.9,
+        "security/privilege_escalation": 0.75,
+        "fs/arbitrary_file_write": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-083",
+      "cluster_id": "C21",
+      "facets": {
+        "fix/atomic_open": 0.95,
+        "fs/o_excl_o_nofollow": 0.9,
+        "security/toctou": 0.75,
+        "python/os_open": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-084",
+      "cluster_id": "C21",
+      "facets": {
+        "security/symlink_race": 0.9,
+        "fs/predictable_tmp_path": 0.9,
+        "fix/tempfile_module": 0.7,
+        "fs/o_excl_o_nofollow": 0.65
+      }
+    },
+    {
+      "case_id": "VOCAB-085",
+      "cluster_id": "C22",
+      "facets": {
+        "bug/regex_trailing_newline": 0.95,
+        "python/re_dollar_anchor": 0.9,
+        "validation/input": 0.7,
+        "security/validation_bypass": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-086",
+      "cluster_id": "C22",
+      "facets": {
+        "validation/username": 0.85,
+        "bug/regex_trailing_newline": 0.9,
+        "fix/fullmatch_anchors": 0.85,
+        "security/validation_bypass": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-087",
+      "cluster_id": "C22",
+      "facets": {
+        "validation/hostname": 0.8,
+        "bug/regex_trailing_newline": 0.85,
+        "security/newline_injection": 0.8,
+        "template/downstream_injection": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-088",
+      "cluster_id": "C22",
+      "facets": {
+        "fix/fullmatch_anchors": 0.95,
+        "python/re_match": 0.8,
+        "regex/anchor_semantics": 0.85,
+        "bug/regex_trailing_newline": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-089",
+      "cluster_id": "C23",
+      "facets": {
+        "security/xxe": 0.95,
+        "xml/external_entities": 0.9,
+        "python/lxml_resolve_entities": 0.85,
+        "security/file_disclosure": 0.75,
+        "upload/svg_xml": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-090",
+      "cluster_id": "C23",
+      "facets": {
+        "security/billion_laughs": 0.95,
+        "xml/entity_expansion": 0.9,
+        "security/dos_memory": 0.8,
+        "fix/disable_dtd": 0.75
+      }
+    },
+    {
+      "case_id": "VOCAB-091",
+      "cluster_id": "C23",
+      "facets": {
+        "security/xxe": 0.9,
+        "java/documentbuilder_defaults": 0.85,
+        "security/ssrf": 0.8,
+        "xml/external_dtd": 0.8,
+        "security/file_disclosure": 0.65
+      }
+    },
+    {
+      "case_id": "VOCAB-092",
+      "cluster_id": "C23",
+      "facets": {
+        "fix/defusedxml": 0.9,
+        "fix/reject_doctype_entity": 0.9,
+        "security/xxe": 0.8,
+        "upload/svg_xml": 0.65
+      }
+    },
+    {
+      "case_id": "VOCAB-093",
+      "cluster_id": "C24",
+      "facets": {
+        "security/csv_injection": 0.95,
+        "export/spreadsheet_formula": 0.9,
+        "excel/dde_execution": 0.8,
+        "input/untrusted_text": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-094",
+      "cluster_id": "C24",
+      "facets": {
+        "security/csv_injection": 0.95,
+        "payload/dde_command": 0.85,
+        "python/csv_export": 0.7,
+        "fix/apostrophe_prefix": 0.8
+      }
+    },
+    {
+      "case_id": "VOCAB-095",
+      "cluster_id": "C24",
+      "facets": {
+        "fix/apostrophe_prefix": 0.95,
+        "security/csv_injection": 0.85,
+        "export/csv_xlsx": 0.8,
+        "regex/formula_leading_chars": 0.75
+      }
+    },
+    {
+      "case_id": "VOCAB-096",
+      "cluster_id": "C24",
+      "facets": {
+        "security/csv_injection": 0.9,
+        "export/spreadsheet_formula": 0.85,
+        "input/user_comments": 0.65,
+        "payload/formula_sum": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-097",
+      "cluster_id": "C25",
+      "facets": {
+        "security/cors_misconfig": 0.95,
+        "cors/origin_reflection": 0.9,
+        "cors/allow_credentials": 0.85,
+        "security/data_leak": 0.75
+      }
+    },
+    {
+      "case_id": "VOCAB-098",
+      "cluster_id": "C25",
+      "facets": {
+        "security/cors_misconfig": 0.9,
+        "bug/substring_origin_check": 0.95,
+        "cors/allow_credentials": 0.7,
+        "validation/origin_bypass": 0.8
+      }
+    },
+    {
+      "case_id": "VOCAB-099",
+      "cluster_id": "C25",
+      "facets": {
+        "fix/exact_origin_allowlist": 0.95,
+        "cors/vary_origin": 0.85,
+        "security/cors_misconfig": 0.75,
+        "api/security": 0.5
+      }
+    },
+    {
+      "case_id": "VOCAB-100",
+      "cluster_id": "C25",
+      "facets": {
+        "security/cors_misconfig": 0.95,
+        "cors/origin_reflection": 0.9,
+        "browser/credential_theft": 0.8,
+        "security/data_leak": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-101",
+      "cluster_id": "C26",
+      "facets": {
+        "security/http_response_splitting": 0.95,
+        "bug/crlf_injection": 0.9,
+        "http/content_disposition": 0.8,
+        "input/unvalidated_filename": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-102",
+      "cluster_id": "C26",
+      "facets": {
+        "security/crlf_injection": 0.95,
+        "http/redirect_location": 0.8,
+        "attack/set_cookie_injection": 0.85,
+        "python/web": 0.4
+      }
+    },
+    {
+      "case_id": "VOCAB-103",
+      "cluster_id": "C26",
+      "facets": {
+        "fix/header_value_sanitization": 0.95,
+        "security/crlf_injection": 0.85,
+        "input/reject_control_chars": 0.9,
+        "http/headers": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-104",
+      "cluster_id": "C26",
+      "facets": {
+        "security/http_response_splitting": 0.95,
+        "input/url_encoded_crlf": 0.85,
+        "http/header_writer": 0.7,
+        "infra/proxy": 0.4
+      }
+    },
+    {
+      "case_id": "VOCAB-105",
+      "cluster_id": "C27",
+      "facets": {
+        "security/webhook_replay": 0.95,
+        "bug/hmac_body_only": 0.9,
+        "crypto/hmac_signature": 0.75,
+        "api/webhook": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-106",
+      "cluster_id": "C27",
+      "facets": {
+        "fix/signed_timestamp_binding": 0.9,
+        "security/webhook_replay": 0.85,
+        "crypto/hmac_signature": 0.8,
+        "fix/nonce_deduplication": 0.85,
+        "api/stripe_webhook": 0.5
+      }
+    },
+    {
+      "case_id": "VOCAB-107",
+      "cluster_id": "C27",
+      "facets": {
+        "security/replay_attack": 0.95,
+        "bug/missing_freshness_window": 0.9,
+        "bug/no_seen_id_cache": 0.85,
+        "api/webhook": 0.7,
+        "impact/duplicate_credit": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-108",
+      "cluster_id": "C27",
+      "facets": {
+        "fix/timestamp_tolerance": 0.9,
+        "fix/ttl_dedup_cache": 0.9,
+        "security/replay_attack": 0.8,
+        "data/bounded_set": 0.5
+      }
+    },
+    {
+      "case_id": "VOCAB-109",
+      "cluster_id": "C28",
+      "facets": {
+        "reliability/connection_pool_exhaustion": 0.95,
+        "bug/resource_leak": 0.9,
+        "db/pool_acquire_release": 0.85,
+        "error_handling/exception_path": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-110",
+      "cluster_id": "C28",
+      "facets": {
+        "bug/connection_leak": 0.9,
+        "fix/try_finally_context_manager": 0.9,
+        "python/sql": 0.6,
+        "reliability/db_pool": 0.7,
+        "error_handling/timeout_constraint": 0.5
+      }
+    },
+    {
+      "case_id": "VOCAB-111",
+      "cluster_id": "C28",
+      "facets": {
+        "go/defer_cleanup": 0.9,
+        "bug/missing_close_release": 0.9,
+        "reliability/pool_exhaustion": 0.85,
+        "db/connection_pool": 0.75,
+        "symptom/service_hang": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-112",
+      "cluster_id": "C28",
+      "facets": {
+        "fix/try_finally_release": 0.95,
+        "reliability/db_pool": 0.8,
+        "pattern/resource_cleanup": 0.85,
+        "error_handling/propagate_errors": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-113",
+      "cluster_id": "C29",
+      "facets": {
+        "concurrency/asyncio_deadlock": 0.95,
+        "bug/non_reentrant_lock": 0.9,
+        "python/asyncio_lock": 0.8,
+        "bug/lock_held_across_await": 0.85
+      }
+    },
+    {
+      "case_id": "VOCAB-114",
+      "cluster_id": "C29",
+      "facets": {
+        "fix/snapshot_then_release_lock": 0.95,
+        "concurrency/asyncio_lock": 0.8,
+        "pattern/callback_outside_lock": 0.85,
+        "python/asyncio": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-115",
+      "cluster_id": "C29",
+      "facets": {
+        "concurrency/tokio_mutex_deadlock": 0.95,
+        "bug/guard_held_across_await": 0.9,
+        "rust/tokio": 0.75,
+        "bug/reacquire_same_mutex": 0.8
+      }
+    },
+    {
+      "case_id": "VOCAB-116",
+      "cluster_id": "C29",
+      "facets": {
+        "concurrency/async_deadlock": 0.9,
+        "fix/avoid_nested_lock_acquisition": 0.9,
+        "bug/non_reentrant_lock": 0.8,
+        "pattern/awaited_hooks": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-117",
+      "cluster_id": "C30",
+      "facets": {
+        "security/prototype_pollution": 0.95,
+        "js/recursive_merge": 0.85,
+        "bug/unsafe_proto_key_copy": 0.85,
+        "runtime/nodejs": 0.6
+      }
+    },
+    {
+      "case_id": "VOCAB-118",
+      "cluster_id": "C30",
+      "facets": {
+        "fix/filter_dangerous_keys": 0.9,
+        "security/prototype_pollution": 0.85,
+        "data/deep_merge_untrusted_json": 0.85,
+        "python/dict_merge": 0.5
+      }
+    },
+    {
+      "case_id": "VOCAB-119",
+      "cluster_id": "C30",
+      "facets": {
+        "security/prototype_pollution": 0.95,
+        "impact/privilege_escalation": 0.8,
+        "attack/isadmin_injection": 0.85,
+        "js/object_prototype": 0.7
+      }
+    },
+    {
+      "case_id": "VOCAB-120",
+      "cluster_id": "C30",
+      "facets": {
+        "fix/skip_proto_keys": 0.9,
+        "security/prototype_pollution": 0.85,
+        "node/recursive_patch_merge": 0.8,
+        "pattern/clone_targets": 0.6
+      }
+    }
+  ]
+}

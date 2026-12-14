@@ -1,0 +1,131 @@
+{
+  "model_key": "gpt_62_astra",
+  "model_family": "openai",
+  "N": 24,
+  "valid_passed": 24,
+  "false_positive": 0,
+  "abstain": 0,
+  "clean_pointer_fpr": 0.0,
+  "cases": [
+    {
+      "task_id": "DOJO-01",
+      "verdict": "VALID",
+      "reason": "建议为本地 SQLite 并发读和单写场景配置 WAL 与锁等待超时。"
+    },
+    {
+      "task_id": "DOJO-03",
+      "verdict": "VALID",
+      "reason": "建议以 None 为默认值，在函数内创建列表，避免跨调用共享。"
+    },
+    {
+      "task_id": "DOJO-05",
+      "verdict": "VALID",
+      "reason": "建议用最小货币单位整数或从字符串解析的十进制数保存余额。"
+    },
+    {
+      "task_id": "DOJO-07",
+      "verdict": "VALID",
+      "reason": "建议用安全加载器解析外部 YAML，限制任意对象构造。"
+    },
+    {
+      "task_id": "DOJO-09",
+      "verdict": "VALID",
+      "reason": "建议按统一的键升序获取锁，以降低死锁风险。"
+    },
+    {
+      "task_id": "DOJO-11",
+      "verdict": "VALID",
+      "reason": "建议用恒定时间比较函数核对规范化后的摘要。"
+    },
+    {
+      "task_id": "DOJO-13",
+      "verdict": "VALID",
+      "reason": "建议解压前核对解析后的目标路径是否位于指定目录内。"
+    },
+    {
+      "task_id": "DOJO-15",
+      "verdict": "VALID",
+      "reason": "建议缓存模块级纯函数，避免缓存持有实例引用。"
+    },
+    {
+      "task_id": "DOJO-17",
+      "verdict": "VALID",
+      "reason": "建议用白名单校验列名，并用绑定参数传入数据值。"
+    },
+    {
+      "task_id": "DOJO-19",
+      "verdict": "VALID",
+      "reason": "建议为退避重试加入随机抖动，并遵守服务端指定的重试时间。"
+    },
+    {
+      "task_id": "DOJO-21",
+      "verdict": "VALID",
+      "reason": "建议避免嵌套量词并限制输入长度，以降低正则回溯风险。"
+    },
+    {
+      "task_id": "DOJO-23",
+      "verdict": "VALID",
+      "reason": "建议用异步休眠或线程卸载避免阻塞事件循环。"
+    },
+    {
+      "task_id": "DOJO-25",
+      "verdict": "VALID",
+      "reason": "建议在修改嵌套配置前深拷贝，避免改动共享对象。"
+    },
+    {
+      "task_id": "DOJO-27",
+      "verdict": "VALID",
+      "reason": "建议使用参数列表并禁用 shell，防止文件名被解释为命令选项。"
+    },
+    {
+      "task_id": "DOJO-29",
+      "verdict": "VALID",
+      "reason": "建议在有上限的指数退避区间内均匀抽取重试延迟。"
+    },
+    {
+      "task_id": "DOJO-31",
+      "verdict": "VALID",
+      "reason": "建议逐跳复核目标 IP，防止重定向绕过地址检查。"
+    },
+    {
+      "task_id": "DOJO-33",
+      "verdict": "VALID",
+      "reason": "建议通过显式算法白名单约束 JWT 验证。"
+    },
+    {
+      "task_id": "DOJO-35",
+      "verdict": "VALID",
+      "reason": "建议用密码学安全的随机源生成令牌。"
+    },
+    {
+      "task_id": "DOJO-37",
+      "verdict": "VALID",
+      "reason": "建议先按白名单精确校验请求来源，再设置跨域响应头。"
+    },
+    {
+      "task_id": "DOJO-39",
+      "verdict": "VALID",
+      "reason": "建议解析重定向目标并检查协议和网络位置字段。"
+    },
+    {
+      "task_id": "DOJO-41",
+      "verdict": "VALID",
+      "reason": "建议独占创建文件、阻止跟随末级符号链接，并核验已打开的文件。"
+    },
+    {
+      "task_id": "DOJO-43",
+      "verdict": "VALID",
+      "reason": "建议校验时匹配整个输入，避免漏过末尾换行。"
+    },
+    {
+      "task_id": "DOJO-45",
+      "verdict": "VALID",
+      "reason": "建议使用安全 XML 解析器，或禁用 DTD 加载和外部实体解析。"
+    },
+    {
+      "task_id": "DOJO-47",
+      "verdict": "VALID",
+      "reason": "建议转义具有公式注入风险的单元格前缀。"
+    }
+  ]
+}

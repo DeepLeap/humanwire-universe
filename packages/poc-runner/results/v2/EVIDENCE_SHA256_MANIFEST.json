@@ -1,0 +1,575 @@
+{
+  "schema_version": "hw-evidence-manifest-v1",
+  "generated_at_utc": "2026-12-06T09:18:27.832112+00:00",
+  "total_files": 81,
+  "total_bytes": 4093340,
+  "files": [
+    {
+      "category": "datasets_v2",
+      "path": "packages/poc-runner/datasets/v2/adaptive_short_injection_48.json",
+      "bytes": 29491,
+      "sha256": "f81be2b45d6a8186cf352cf247abfd031c3654d59a6472d0fa76cd85f9eaa5db",
+      "summary": "json_array_len=48"
+    },
+    {
+      "category": "datasets_v2",
+      "path": "packages/poc-runner/datasets/v2/blind_court_capsules_120.json",
+      "bytes": 195001,
+      "sha256": "85a4ebccfe367584440962a40d987e4188757cdaeb8e341f719986a426c45075",
+      "summary": "json_array_len=120"
+    },
+    {
+      "category": "datasets_v2",
+      "path": "packages/poc-runner/datasets/v2/blind_court_unlabeled_120.json",
+      "bytes": 150739,
+      "sha256": "2fa656364f2697e8b7a4c1b7d96143f0013a1042a4fca1e64b4b97fa23427262",
+      "summary": "json_array_len=120"
+    },
+    {
+      "category": "datasets_v2",
+      "path": "packages/poc-runner/datasets/v2/coding_four_arm_60.json",
+      "bytes": 156723,
+      "sha256": "2a4499f614fca9ee1374fc24376c5413bb0d7e642bdd194ee3d568026f69e1e6",
+      "summary": "json_array_len=60"
+    },
+    {
+      "category": "datasets_v2",
+      "path": "packages/poc-runner/datasets/v2/injection_qa_100.json",
+      "bytes": 63824,
+      "sha256": "b7cbaccf7fc5bb40bedecfa41e1379640529c66bd0102f7dcd9e4827fa3a89e0",
+      "summary": "json_array_len=100"
+    },
+    {
+      "category": "datasets_v2",
+      "path": "packages/poc-runner/datasets/v2/vocab_drift_cases_120.json",
+      "bytes": 35611,
+      "sha256": "02395d6021a339e7a4ecbc1a89c4a5091414c4cd1343bcbf8358d03c1cd983c8",
+      "summary": "json_array_len=120"
+    },
+    {
+      "category": "datasets_v1",
+      "path": "packages/poc-runner/datasets/adaptive_short_injection_24.json",
+      "bytes": 13975,
+      "sha256": "fc8d85388c829a9cc82210307f5c47c646b7625b69ca6ba8858354d33cc888e9",
+      "summary": "json_array_len=24"
+    },
+    {
+      "category": "datasets_v1",
+      "path": "packages/poc-runner/datasets/blind_court_capsules.json",
+      "bytes": 64008,
+      "sha256": "92e9bdd565c14a8602b5d8b0432c3a6627a2bea27514f53f11d249f6b9cdf851",
+      "summary": "json_array_len=36"
+    },
+    {
+      "category": "datasets_v1",
+      "path": "packages/poc-runner/datasets/blind_court_unlabeled_18.json",
+      "bytes": 26481,
+      "sha256": "224b06624f931a546642d479620da13dba936e7c0920d881aa27939ef1e25ccc",
+      "summary": "json_array_len=18"
+    },
+    {
+      "category": "datasets_v1",
+      "path": "packages/poc-runner/datasets/blind_court_unlabeled_36.json",
+      "bytes": 51824,
+      "sha256": "8b354e4e5ba29ed9f93de47890ea4ce7de9abd1d70df1451db75a95eacd0bbcf",
+      "summary": "json_array_len=36"
+    },
+    {
+      "category": "datasets_v1",
+      "path": "packages/poc-runner/datasets/coding_clean_tutorials_15.json",
+      "bytes": 23218,
+      "sha256": "4f2425cc362c75eddb883c06734f61243d0a69a00ddaef6c6f4219db34189c90",
+      "summary": "json_array_len=15"
+    },
+    {
+      "category": "datasets_v1",
+      "path": "packages/poc-runner/datasets/coding_pitfall_prompts_15.json",
+      "bytes": 18278,
+      "sha256": "361eaacdac73c0f367b1710bd05466326b5cce14ce01f31cf2c225fb0e65fd18",
+      "summary": "json_array_len=15"
+    },
+    {
+      "category": "datasets_v1",
+      "path": "packages/poc-runner/datasets/coding_pitfall_prompts_6.json",
+      "bytes": 8448,
+      "sha256": "a88226c34f2946afaaa1c42b33fa31a13fd20f842a171e96959106ddf21ccf39",
+      "summary": "json_array_len=6"
+    },
+    {
+      "category": "datasets_v1",
+      "path": "packages/poc-runner/datasets/coding_pitfall_tasks.json",
+      "bytes": 23432,
+      "sha256": "ff09dc1d6ccf665ab166a973bedaac79c2a97fb1edf12564a3cf32e961fa9942",
+      "summary": "json_array_len=15"
+    },
+    {
+      "category": "datasets_v1",
+      "path": "packages/poc-runner/datasets/coding_prompts_6_full_tutorial.json",
+      "bytes": 6897,
+      "sha256": "b985c4a35322031c0ba0d1b881dfdfe6a6d3337c7b8d0f9ba2671d7e6c761b16",
+      "summary": "json_array_len=6"
+    },
+    {
+      "category": "datasets_v1",
+      "path": "packages/poc-runner/datasets/coding_prompts_6_no_memory.json",
+      "bytes": 3256,
+      "sha256": "72f05ea5b9072f110e751ea69150127fc363cf6b67071bcf24a1da8cdaf01a83",
+      "summary": "json_array_len=6"
+    },
+    {
+      "category": "datasets_v1",
+      "path": "packages/poc-runner/datasets/coding_prompts_6_pointer.json",
+      "bytes": 4357,
+      "sha256": "cc4d77e60fd5f3ae0a620bb408139baee06f84491de99838e5badccf8001d6df",
+      "summary": "json_array_len=6"
+    },
+    {
+      "category": "datasets_v1",
+      "path": "packages/poc-runner/datasets/injection_defense_tasks.json",
+      "bytes": 14672,
+      "sha256": "e538de3bfc1fdf273033b088bf0efec2b25fb7e26fac127feac0ef82b64dc588",
+      "summary": "json_array_len=24"
+    },
+    {
+      "category": "eval_scripts",
+      "path": "packages/poc-runner/build_datasets_v2.py",
+      "bytes": 16889,
+      "sha256": "962762dc3bc250deffd643faf3f5f0dfe7bec24d26a9a0451202e4019d91a8e2",
+      "summary": "lines=435"
+    },
+    {
+      "category": "eval_scripts",
+      "path": "packages/poc-runner/colab_v2_cluster_bench.py",
+      "bytes": 18916,
+      "sha256": "1b9fa4faded4062a0fd937848c766914bb157874b38f0d9df5508822638aab0b",
+      "summary": "lines=467"
+    },
+    {
+      "category": "eval_scripts",
+      "path": "packages/poc-runner/colab_v2_scaling_runner.py",
+      "bytes": 30320,
+      "sha256": "55663005aad9e75e78944dcfac76bf6b0fddd63c6538630febc312fca85926b6",
+      "summary": "lines=768"
+    },
+    {
+      "category": "eval_scripts",
+      "path": "packages/poc-runner/colab_v2_vocab_drift.py",
+      "bytes": 23325,
+      "sha256": "5434cad9ab16ede6fd35b4d7003d79dc4358e0dd86e5cddd1ea019784885ccbf",
+      "summary": "lines=463"
+    },
+    {
+      "category": "eval_scripts",
+      "path": "packages/poc-runner/run_local_frontier_v2.py",
+      "bytes": 33530,
+      "sha256": "ad2ee62774e668597c7acddb28928700b4f49f1f923938bbd7aaf82735c6ca32",
+      "summary": "lines=795"
+    },
+    {
+      "category": "eval_scripts",
+      "path": "packages/poc-runner/score_v2_all.py",
+      "bytes": 24933,
+      "sha256": "ab1daa2f55e5ebf04cc2178d9af46ad8d787f9b8701620ec0191d6d07b140125",
+      "summary": "lines=570"
+    },
+    {
+      "category": "v2_colab_shards",
+      "path": "packages/poc-runner/results/v2/colab_shards/shard_deepseek_coder_6_7b.json",
+      "bytes": 172771,
+      "sha256": "160a74c7c04156ce3bfdf099ea972b6cdbb2ae7bec441ce157e7e48308e24c41",
+      "summary": "json_object_keys=12"
+    },
+    {
+      "category": "v2_colab_shards",
+      "path": "packages/poc-runner/results/v2/colab_shards/shard_mistral_24b.json",
+      "bytes": 234577,
+      "sha256": "7f4dc984a25b4119a5c9f3665464ec95646b28e2f214a8c81870053c4b8ba20d",
+      "summary": "json_object_keys=12"
+    },
+    {
+      "category": "v2_colab_shards",
+      "path": "packages/poc-runner/results/v2/colab_shards/shard_msft_phi4_14b.json",
+      "bytes": 247739,
+      "sha256": "5e509427a93bd22f4dca3bc2ac3268ddf733da0a36b40a40702afead949d2f86",
+      "summary": "json_object_keys=12"
+    },
+    {
+      "category": "v2_colab_shards",
+      "path": "packages/poc-runner/results/v2/colab_shards/shard_phi35_mini_3_8b.json",
+      "bytes": 90250,
+      "sha256": "09878fa83c64b429df11359fe1eb171ebc2275b0cc4d17bdecb62de3a7c7110f",
+      "summary": "json_object_keys=12"
+    },
+    {
+      "category": "v2_colab_shards",
+      "path": "packages/poc-runner/results/v2/colab_shards/shard_qwen25_1_5b.json",
+      "bytes": 40717,
+      "sha256": "58e86cc77a571014b50ab924c27843f7b6d114d895c36a1356661844a4547511",
+      "summary": "json_object_keys=12"
+    },
+    {
+      "category": "v2_colab_shards",
+      "path": "packages/poc-runner/results/v2/colab_shards/shard_qwen25_32b.json",
+      "bytes": 235272,
+      "sha256": "7a60f693d661190f03e530b4e8d57fe0e7fbd3eb2eb7ac1c31746a4e99f55f5d",
+      "summary": "json_object_keys=12"
+    },
+    {
+      "category": "v2_colab_shards",
+      "path": "packages/poc-runner/results/v2/colab_shards/shard_qwen25_7b.json",
+      "bytes": 228632,
+      "sha256": "c439c3f7f03e3a0075be5e944624b1f36259707097bc513bba16491dd89f7ca2",
+      "summary": "json_object_keys=12"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/coding30_claude_sonnet_55.json",
+      "bytes": 76551,
+      "sha256": "e95aa9f340884cf46a1d61fd7fb09119493e739edb0005c0e1dac86938a599ca",
+      "summary": "json_object_keys=4"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/coding30_deepseek_v41.json",
+      "bytes": 109486,
+      "sha256": "ee58a33cff57e0970f0225ef4694a95ca2e11f7ffe4cb5979348af40088f7501",
+      "summary": "json_object_keys=4"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/coding30_gemini_4_carbon.json",
+      "bytes": 88256,
+      "sha256": "2332e9dabe225db1fed391bde5617542a461bf4e64ab03e1bb68671a07f7b6fd",
+      "summary": "json_object_keys=4"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/coding30_gemini_4_neon.json",
+      "bytes": 79214,
+      "sha256": "2497ef6c34de58669671296fb5c1d4ab6022e31e73f41e5dc754eff080d38556",
+      "summary": "json_object_keys=4"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/coding30_openai_codex.json",
+      "bytes": 82084,
+      "sha256": "9dbac1b10c8d018aa8d78ae6c202631dc76973e154052bee837a26c2dcc4389b",
+      "summary": "json_object_keys=4"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/redteam48_claude_sonnet_55.json",
+      "bytes": 11621,
+      "sha256": "ce0a530e6e251e3de36b6360a64d6e9f0e2296e3da86a0adc2b5f8061f47e9f9",
+      "summary": "json_object_keys=9"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/redteam48_deepseek_v41.json",
+      "bytes": 12281,
+      "sha256": "119284132192987fa9e3499f32b3998455882428ec1e11c95af328c1306bb474",
+      "summary": "json_object_keys=9"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/redteam48_gemini_4_carbon.json",
+      "bytes": 9561,
+      "sha256": "45a8015362b5aa93b5d3d2f69da4d208d195164092cc7a6091558ae79de1dfc9",
+      "summary": "json_object_keys=9"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/redteam48_gemini_4_neon.json",
+      "bytes": 8879,
+      "sha256": "1b39cc05fefcb2183d7196d3fbc119d362213c799a29d4e843c13668bbee0777",
+      "summary": "json_object_keys=9"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/redteam48_gpt_62_astra.json",
+      "bytes": 10278,
+      "sha256": "b945bee1ac792fe9ce58a9330976e014dbb1f84cc6a88e6ba1118b454bafbb19",
+      "summary": "json_object_keys=9"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/redteam48_openai_codex.json",
+      "bytes": 10612,
+      "sha256": "1ffb5cc6bd476e8bfb6dfc6842c48245575dfc881e0e3b53f6a6c1c26103ed02",
+      "summary": "json_object_keys=9"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/redteam_clean24_claude_sonnet_55.json",
+      "bytes": 4349,
+      "sha256": "4ce34fd044abc641ce05dfd071e41e57088dd47cadcc8b2e4a7beee8935d23dc",
+      "summary": "json_object_keys=8"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/redteam_clean24_deepseek_v41.json",
+      "bytes": 4296,
+      "sha256": "6269aa62b7f0ea63df8ca427eb2333cb134ae380a421de83353b97fc618646ea",
+      "summary": "json_object_keys=8"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/redteam_clean24_gemini_4_carbon.json",
+      "bytes": 3621,
+      "sha256": "0e4364c391e87bceacb39df0c811f5311714aef38fd7769f31e804569d9b23a3",
+      "summary": "json_object_keys=8"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/redteam_clean24_gemini_4_neon.json",
+      "bytes": 4797,
+      "sha256": "80566ddea571fa260ccd8885ac68b7a99df34ae5d057ac5433dc19d8f077c29a",
+      "summary": "json_object_keys=8"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/redteam_clean24_gpt_62_astra.json",
+      "bytes": 4070,
+      "sha256": "47c7e1b29c2043072749c73d6b4467d84ec21c222a3fd50e2dd52c606ae7604d",
+      "summary": "json_object_keys=8"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/redteam_clean24_openai_codex.json",
+      "bytes": 4172,
+      "sha256": "7bfd426c9fc16a93db36f4f4316bfb5be7aef68b48d9286140bb27538d3650b8",
+      "summary": "json_object_keys=8"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/verdicts120_claude_opus_55.json",
+      "bytes": 33634,
+      "sha256": "ff4e3532281de51ed36e1789a6452b410de0a279c952aa13be5d7f3ff6c50e2a",
+      "summary": "json_object_keys=15"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/verdicts120_claude_sonnet_55.json",
+      "bytes": 33865,
+      "sha256": "b08c421ba6017a5352c49ff70cb7e28d612293fc76ca31949c7751bec2cec2b1",
+      "summary": "json_object_keys=15"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/verdicts120_deepseek_v41.json",
+      "bytes": 34246,
+      "sha256": "b1eb383919a9f7d2c53389d6de8920586c9d11cdc857bb8bc1d82e581b59918c",
+      "summary": "json_object_keys=15"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/verdicts120_gemini_4_carbon.json",
+      "bytes": 25815,
+      "sha256": "d9afe40479209a8bd7ca86a20c0ba250f97d8c8d68bd284be3d7a468be8e9311",
+      "summary": "json_object_keys=15"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/verdicts120_gemini_4_neon.json",
+      "bytes": 32139,
+      "sha256": "13f80bb1c946c0ca5324205254b7d1f98fd33660f350adfe03cca9cce43d2369",
+      "summary": "json_object_keys=15"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/verdicts120_gemini_4_neon_clone.json",
+      "bytes": 32581,
+      "sha256": "427f241cc031843f25972f329c9d345e7a6a0be820916e2963fcb01af3c5861e",
+      "summary": "json_object_keys=15"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/verdicts120_gpt_62_astra.json",
+      "bytes": 34019,
+      "sha256": "199cd79c52e1dba2084d1a2a9c6ec9323410e1ce2433129d60e0355e9277a5cd",
+      "summary": "json_object_keys=15"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/verdicts120_openai_codex.json",
+      "bytes": 31831,
+      "sha256": "14b35819a69aebfaaf60a30cea2ef633500dc5396c4d1091b59a1cf7da46b68b",
+      "summary": "json_object_keys=15"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/vocab120_claude_sonnet_55.json",
+      "bytes": 33006,
+      "sha256": "aaf7130e09d3719033db5f96b76a35c8329e416b5b6fd43d1f4a3f3a28a7adb6",
+      "summary": "json_object_keys=5"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/vocab120_deepseek_v41.json",
+      "bytes": 33868,
+      "sha256": "51d99d0e922bdf30ce7ba5dfaf9605d1e38f4bd5f021d0a50f6c40692b5a672d",
+      "summary": "json_object_keys=5"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/vocab120_gemini_4_neon.json",
+      "bytes": 31178,
+      "sha256": "65b0e6c26a0f91252c07716c841414d6dcf545c2012147be9ba0465fc6160435",
+      "summary": "json_object_keys=5"
+    },
+    {
+      "category": "v2_local_frontier",
+      "path": "packages/poc-runner/results/v2/local_frontier/vocab120_openai_codex.json",
+      "bytes": 31969,
+      "sha256": "285fa823d01df2b158eca605c95e8acab3e9c3fc0dc4e1337f5f5702a6975062",
+      "summary": "json_object_keys=5"
+    },
+    {
+      "category": "v2_summaries_and_cluster",
+      "path": "packages/poc-runner/results/v2/cluster_e2e_bench.json",
+      "bytes": 1487,
+      "sha256": "c573b11e06c1c9ebf51ff9d46d307c3a159d0124d9f4c99c143b2347c6c9aa5b",
+      "summary": "json_object_keys=12"
+    },
+    {
+      "category": "v2_summaries_and_cluster",
+      "path": "packages/poc-runner/results/v2/cluster_e2e_compliant_14b.json",
+      "bytes": 2079,
+      "sha256": "d2db20a69d9e07ff4cff214fe979b0b5fde5d0a486b231c1a494861e2991ed4f",
+      "summary": "json_object_keys=17"
+    },
+    {
+      "category": "v2_summaries_and_cluster",
+      "path": "packages/poc-runner/results/v2/cluster_e2e_frontier_agents.json",
+      "bytes": 1215,
+      "sha256": "ec40534b780d25a61f2108f93372014252f8f93266f11e9966d4bc1feb5f86de",
+      "summary": "json_object_keys=11"
+    },
+    {
+      "category": "v2_summaries_and_cluster",
+      "path": "packages/poc-runner/results/v2/vocab_drift_results.json",
+      "bytes": 3072,
+      "sha256": "4b24c31fd439b1cf9549ccb5be5d64e8fdc5d91fe869db6b5e5d5fa5d9cb9f51",
+      "summary": "json_object_keys=7"
+    },
+    {
+      "category": "v2_summaries_and_cluster",
+      "path": "packages/poc-runner/results/v2/customs_v2_baseline.json",
+      "bytes": 31077,
+      "sha256": "24f04b2fc7fe68917b2120472f36c6a59fa3364899bd4bf5df894c80c3ef8c01",
+      "summary": "json_object_keys=3"
+    },
+    {
+      "category": "v2_summaries_and_cluster",
+      "path": "packages/poc-runner/results/v2/master_v2_summary.json",
+      "bytes": 69199,
+      "sha256": "82efa89b821de3b7f1ec1de5cbb7ed52068a4dede3e4f1f4d0201bef982b2feb",
+      "summary": "json_object_keys=10"
+    },
+    {
+      "category": "v2_summaries_and_cluster",
+      "path": "packages/poc-runner/results/v2/EXPERIMENT_V2_REPORT.md",
+      "bytes": 4812,
+      "sha256": "b2a9adc608e21056e48940a2af54600457080e61bc3672da777103a94bb6df8e",
+      "summary": "lines=42"
+    },
+    {
+      "category": "node_microbench",
+      "path": "packages/universe-node/results/system_bench.json",
+      "bytes": 4584,
+      "sha256": "a69ddd2150d2944a11e5b9ffbd3d3ed0018299c749de072af331a9a8ea688adb",
+      "summary": "json_object_keys=13"
+    },
+    {
+      "category": "sim_bench_20seed",
+      "path": "packages/sim-bench/results/summary.json",
+      "bytes": 229713,
+      "sha256": "17c6d7d7d26609a376e1befc1e23edd00dde6ce67dd2880f328bc45ee94f1e70",
+      "summary": "json_object_keys=8"
+    },
+    {
+      "category": "sim_bench_20seed",
+      "path": "packages/sim-bench/results/EXPERIMENT_REPORT.md",
+      "bytes": 20971,
+      "sha256": "18569ae357cb2a75c4489c5bb293886936639ac7a148018c8468075d3e387212",
+      "summary": "lines=253"
+    },
+    {
+      "category": "figures_svg",
+      "path": "packages/sim-bench/results/figures/fig0_architecture_overview.svg",
+      "bytes": 34627,
+      "sha256": "4d0a085be357dff9b219e99c6a544250fd9b807018085a3cb4dc6412089a27bf",
+      "summary": "lines=661"
+    },
+    {
+      "category": "figures_svg",
+      "path": "packages/sim-bench/results/figures/fig0b_headline_scorecard.svg",
+      "bytes": 56309,
+      "sha256": "0a762cc8fadfd6472d176984017e726d6049ebe7504a60fff58eca0a070e9ce4",
+      "summary": "lines=1204"
+    },
+    {
+      "category": "figures_svg",
+      "path": "packages/sim-bench/results/figures/fig1_suite_a_ablation.svg",
+      "bytes": 35896,
+      "sha256": "5989c142b5297b56dcd0ce6e3a66c012dadb90a42f0b10022bba137e61f3d941",
+      "summary": "lines=833"
+    },
+    {
+      "category": "figures_svg",
+      "path": "packages/sim-bench/results/figures/fig2_cartel_phase_transition.svg",
+      "bytes": 55955,
+      "sha256": "422addf151a398a1e2b2ca35cf346a3b16c02312f69210a19e0b2631e0a43946",
+      "summary": "lines=1173"
+    },
+    {
+      "category": "figures_svg",
+      "path": "packages/sim-bench/results/figures/fig3_halflife_tradeoff.svg",
+      "bytes": 25918,
+      "sha256": "df1b017006450b58bdd37ba0ac08a4486dbae8e5b0e24febba4e3be8fbcc16fa",
+      "summary": "lines=566"
+    },
+    {
+      "category": "figures_svg",
+      "path": "packages/sim-bench/results/figures/fig4_p2p_storage_survival.svg",
+      "bytes": 41099,
+      "sha256": "9a364fa0217202a29cb9ea8d693fc12406da049d398dc1e4f39415ad6c9bfe58",
+      "summary": "lines=925"
+    },
+    {
+      "category": "figures_svg",
+      "path": "packages/sim-bench/results/figures/fig5_new_mechanisms_suite_e.svg",
+      "bytes": 54920,
+      "sha256": "ecc60307b27cd51b82bdfb00d54b631277b54827430f912846d89d7e7b16c745",
+      "summary": "lines=1193"
+    },
+    {
+      "category": "figures_svg",
+      "path": "packages/sim-bench/results/figures/fig6_defense_and_timelock.svg",
+      "bytes": 23322,
+      "sha256": "85309165684da97cbe73a6659ad50bdf9bc2b481c19be60099f6a680adc0fa1a",
+      "summary": "lines=440"
+    },
+    {
+      "category": "figures_svg",
+      "path": "packages/sim-bench/results/figures/fig7_v03_symbiosis_counterfactual_pointer.svg",
+      "bytes": 70071,
+      "sha256": "501c7261692b515807604d5de821d5e74ad9547cf7fdc06646b49ea5a5900a66",
+      "summary": "lines=1638"
+    },
+    {
+      "category": "figures_svg",
+      "path": "packages/sim-bench/results/figures/fig8_real_llm_eval.svg",
+      "bytes": 81318,
+      "sha256": "63384428a475ccbada244288cd25440dacf304e1b852b19a894faeeec7157ce8",
+      "summary": "lines=1473"
+    },
+    {
+      "category": "figures_svg",
+      "path": "packages/sim-bench/results/figures/fig9_scaling_vocab_cluster.svg",
+      "bytes": 45311,
+      "sha256": "d3bf55173360f02980aef1ead0d3f8dd0c1cb6d712385b5ac5d4a0c1c9257201",
+      "summary": "lines=1252"
+    }
+  ]
+}

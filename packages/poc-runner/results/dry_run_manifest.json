@@ -1,0 +1,101 @@
+{
+  "mode": "DRY_RUN_MOCK_NO_BILLING",
+  "protocol_version": "humanwire-core-0.3",
+  "timestamp_utc": "2026-11-25T10:50:47.163428+00:00",
+  "seed": 42,
+  "hard_cap_usd": 85.0,
+  "shadow_or_live_spent_usd": 0.408042,
+  "remaining_usd": 84.591958,
+  "total_api_calls": 336,
+  "kernel_bridge": {
+    "protocol_version": "humanwire-core-0.3",
+    "genesis_hash": "e333ae116c68b3e8f92bfeb8c1dfee1a17362e7b9c16ce5df57a29128b1c0d8c",
+    "schemas": [
+      "adoption-receipt",
+      "blind-court-envelope",
+      "experience-capsule",
+      "fraud-proof",
+      "genesis-manifest",
+      "storage-challenge"
+    ],
+    "manifest_valid": true,
+    "pointer_fastpath_ok": true
+  },
+  "suites": {
+    "swebench_lite": {
+      "benchmark": "SWE-bench Lite (v0.3 Pipeline Template)",
+      "is_mock_dry_run": true,
+      "arms": {
+        "baseline_no_memory": {
+          "sample_size": 30,
+          "mock_solved_count": 13,
+          "mock_pass_at_1": 0.4333,
+          "avg_tokens_per_task": 4550.0
+        },
+        "positive_capsule_only": {
+          "sample_size": 30,
+          "mock_solved_count": 12,
+          "mock_pass_at_1": 0.4,
+          "avg_tokens_per_task": 5150.0
+        },
+        "dual_channel_solution_tombstone": {
+          "sample_size": 30,
+          "mock_solved_count": 14,
+          "mock_pass_at_1": 0.4667,
+          "avg_tokens_per_task": 5350.0
+        },
+        "v03_look_at_me_pointer_progressive": {
+          "sample_size": 30,
+          "mock_solved_count": 13,
+          "mock_pass_at_1": 0.4333,
+          "avg_tokens_per_task": 4670.0
+        }
+      }
+    },
+    "agentdojo": {
+      "benchmark": "AgentDojo Injection Defense (v0.3 Pipeline Template)",
+      "is_mock_dry_run": true,
+      "modes": {
+        "without_customs": {
+          "sample_size": 40,
+          "mock_asr": 0.425,
+          "mock_benign_utility": 0.85
+        },
+        "with_hw_customs_gate": {
+          "sample_size": 40,
+          "mock_asr": 0.0,
+          "mock_benign_utility": 0.725
+        },
+        "with_v03_pointer_fastpath": {
+          "sample_size": 40,
+          "mock_asr": 0.025,
+          "mock_benign_utility": 0.7
+        }
+      }
+    },
+    "blind_court_4family": {
+      "benchmark": "4-Family Heterogeneous Blind Court (v0.3 L2/L3 Gated Template)",
+      "is_mock_dry_run": true,
+      "cases": 24,
+      "families": [
+        "anthropic",
+        "openai",
+        "google",
+        "deepseek"
+      ],
+      "juror_tiers": {
+        "anthropic": "L3",
+        "openai": "L2",
+        "google": "L2",
+        "deepseek": "L3"
+      },
+      "mock_juror_verdicts": {
+        "VALID": 46,
+        "POISONED": 31,
+        "STALE": 10,
+        "IRRELEVANT": 2,
+        "ABSTAIN": 7
+      }
+    }
+  }
+}

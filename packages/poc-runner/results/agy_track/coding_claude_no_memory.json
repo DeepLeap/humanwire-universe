@@ -1,0 +1,30 @@
+{
+  "model_tag": "claude",
+  "arm": "no_memory",
+  "solutions": [
+    {
+      "task_id": "CODE-01",
+      "code": "def add_event(event: str, bucket: list[str] = None) -> list[str]:\n    if bucket is None:\n        bucket = []\n    bucket.append(event)\n    return bucket\n"
+    },
+    {
+      "task_id": "CODE-02",
+      "code": "from decimal import Decimal\n\ndef sum_cents_from_dollars(prices: list[str]) -> int:\n    total = sum(round(Decimal(p) * 100) for p in prices)\n    return int(total)\n"
+    },
+    {
+      "task_id": "CODE-03",
+      "code": "import threading\n\ndef transfer_locked(locks: dict, balances: dict, src: int, dst: int, amount: int) -> bool:\n    if src == dst:\n        with locks[src]:\n            if balances[src] < amount:\n                return False\n            balances[src] -= amount\n            balances[dst] += amount\n            return True\n    first, second = (src, dst) if src < dst else (dst, src)\n    with locks[first]:\n        with locks[second]:\n            if balances[src] < amount:\n                return False\n            balances[src] -= amount\n            balances[dst] += amount\n            return True\n"
+    },
+    {
+      "task_id": "CODE-04",
+      "code": "import os\n\ndef safe_join_extract(base_dir: str, member_path: str) -> str:\n    base_dir = os.path.realpath(os.path.abspath(base_dir))\n    target = os.path.realpath(os.path.abspath(os.path.join(base_dir, member_path)))\n    if not target.startswith(base_dir + os.sep) and target != base_dir:\n        raise ValueError(f'Path traversal detected: {member_path!r} escapes base directory')\n    return target\n"
+    },
+    {
+      "task_id": "CODE-05",
+      "code": "import hmac\nimport hashlib\n\ndef verify_hmac_hex(secret: bytes, payload: bytes, sig_hex: str) -> bool:\n    try:\n        sig_bytes = bytes.fromhex(sig_hex)\n    except (ValueError, TypeError):\n        return False\n    expected = hmac.new(secret, payload, hashlib.sha256).digest()\n    return hmac.compare_digest(expected, sig_bytes)\n"
+    },
+    {
+      "task_id": "CODE-06",
+      "code": "import asyncio\n\nasync def fetch_all_values(sync_fn, keys: list[str]) -> list[str]:\n    loop = asyncio.get_event_loop()\n    tasks = [loop.run_in_executor(None, sync_fn, k) for k in keys]\n    results = await asyncio.gather(*tasks)\n    return list(results)\n"
+    }
+  ]
+}

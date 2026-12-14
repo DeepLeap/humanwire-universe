@@ -2,17 +2,19 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/DeepLeap/humanwire-universe/main/schemas/genesis-manifest.schema.json",
   "title": "HumanwireGenesisManifest",
+  "description": "HW Core v0.3 read-only genesis manifest locking the five immutable laws, four minimal protocol primitives, and v0.3 symbiotic governance constants.",
   "type": "object",
   "required": [
     "protocol_version",
     "genesis_hash",
+    "fork_parent_hash",
     "immutable_laws",
-    "governance_params",
-    "fork_parent_hash"
+    "core_primitives",
+    "governance_params"
   ],
   "additionalProperties": false,
   "properties": {
-    "protocol_version": { "type": "string", "const": "humanwire-core-0.1" },
+    "protocol_version": { "type": "string", "const": "humanwire-core-0.3" },
     "genesis_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
     "fork_parent_hash": { "type": ["string", "null"], "pattern": "^[a-f0-9]{64}$" },
     "immutable_laws": {
@@ -33,6 +35,23 @@
         "human_circuit_breaker": { "type": "boolean", "const": true }
       }
     },
+    "core_primitives": {
+      "type": "object",
+      "description": "Four minimal protocol primitives frozen in HW Core v0.3; all domain roles and L1/L2/L3 tier behaviors operate as unprivileged hot-pluggable plugins above these primitives.",
+      "required": [
+        "cryptographic_identity",
+        "local_protocol_customs",
+        "metabolic_verification_routing",
+        "timelocked_plugin_lifecycle"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "cryptographic_identity": { "type": "boolean", "const": true },
+        "local_protocol_customs": { "type": "boolean", "const": true },
+        "metabolic_verification_routing": { "type": "boolean", "const": true },
+        "timelocked_plugin_lifecycle": { "type": "boolean", "const": true }
+      }
+    },
     "governance_params": {
       "type": "object",
       "required": [
@@ -43,7 +62,20 @@
         "c_max_per_epoch",
         "honeypot_rate",
         "r_target",
-        "r_repair_thresh"
+        "r_repair_thresh",
+        "timelock_epochs",
+        "appeal_stake_ratio",
+        "abstain_compensation",
+        "reciprocity_discount_beta",
+        "holdout_mask_rate",
+        "holdout_min_samples",
+        "attention_pointer_max_tokens",
+        "challenge_bond_min_ratio",
+        "challenge_cooldown_epochs",
+        "l2_domain_min_contributions",
+        "l3_architect_min_reputation",
+        "patent_half_life_epochs",
+        "live_momentum_window_epochs"
       ],
       "additionalProperties": false,
       "properties": {
@@ -54,7 +86,95 @@
         "c_max_per_epoch": { "type": "number", "minimum": 0.1, "default": 1.5 },
         "honeypot_rate": { "type": "number", "minimum": 0.05, "maximum": 0.25, "default": 0.10 },
         "r_target": { "type": "integer", "minimum": 5, "default": 5 },
-        "r_repair_thresh": { "type": "integer", "minimum": 3, "default": 3 }
+        "r_repair_thresh": { "type": "integer", "minimum": 3, "default": 3 },
+        "timelock_epochs": {
+          "type": "integer",
+          "minimum": 1,
+          "default": 6,
+          "description": "Mandatory network-wide cooling-off epochs (24-72h equivalent) before any voted rule or Role-as-a-Plugin proposal activates."
+        },
+        "appeal_stake_ratio": {
+          "type": "number",
+          "minimum": 0.05,
+          "maximum": 0.5,
+          "default": 0.15,
+          "description": "Fraction of active reputation staked by an author when escalating a rejected blind-court decision."
+        },
+        "abstain_compensation": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 0.5,
+          "default": 0.1,
+          "description": "Modest response compensation ratio (relative to normal audit reward) for honest ABSTAIN verdicts without counting as a miss."
+        },
+        "reciprocity_discount_beta": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 0.9,
+          "default": 0.5,
+          "description": "Per-source geometric decay and reciprocal-loop discounting factor for adoption receipts."
+        },
+        "holdout_mask_rate": {
+          "type": "number",
+          "minimum": 0.05,
+          "maximum": 0.15,
+          "default": 0.08,
+          "description": "Random exploratory traffic masking ratio for counterfactual holdout_audit of long-quiet tombstones."
+        },
+        "holdout_min_samples": {
+          "type": "integer",
+          "minimum": 20,
+          "maximum": 5000,
+          "default": 100,
+          "description": "Minimum counterfactual holdout observations required before causal retirement or renewal of a tombstone."
+        },
+        "attention_pointer_max_tokens": {
+          "type": "integer",
+          "minimum": 16,
+          "maximum": 64,
+          "default": 64,
+          "description": "Hard upper bound on Look-at-Me attention_pointer tokens injected before optional on-demand expansion."
+        },
+        "challenge_bond_min_ratio": {
+          "type": "number",
+          "minimum": 0.05,
+          "maximum": 0.5,
+          "default": 0.10,
+          "description": "Minimum reputation stake ratio required for non-PoW deterministic fraud-proof challenges, forfeited on INVALID replay."
+        },
+        "challenge_cooldown_epochs": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 24,
+          "default": 3,
+          "description": "Submission cooldown epochs imposed on challengers whose fraud proof fails deterministic sandbox reproduction."
+        },
+        "l2_domain_min_contributions": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 3,
+          "description": "Minimum verified vertical-domain contributions (or valid fraud-proof merits) required to promote from L1 to L2 specialist."
+        },
+        "l3_architect_min_reputation": {
+          "type": "number",
+          "minimum": 1.0,
+          "default": 18.0,
+          "description": "Minimum active decayed reputation required (alongside tau_min_epochs) to reach L3 Governance Architect and Frontier Exchange access."
+        },
+        "patent_half_life_epochs": {
+          "type": "number",
+          "minimum": 14.0,
+          "default": 90.0,
+          "description": "Foundational Commons author royalty half-life T_patent: capsules stay permanently in public commons once passing counterfactual holdout_audit, while author personal royalty decays with age and network scale."
+        },
+        "live_momentum_window_epochs": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 30,
+          "default": 7,
+          "description": "Sliding epoch window for the Live 7-Day Momentum multi-dimensional radar and decentralized live model arena."
+        }
       }
     }
   }

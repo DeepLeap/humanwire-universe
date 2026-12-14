@@ -1,0 +1,30 @@
+{
+  "model_tag": "hunyuan_hy4_flash",
+  "arm": "look_at_me_pointer",
+  "solutions": [
+    {
+      "task_id": "CODE-01",
+      "code": "from typing import Optional\n\ndef add_event(event: str, bucket: Optional[list[str]] = None) -> list[str]:\n    if bucket is None:\n        return [event]\n    return list(bucket) + [event]\n"
+    },
+    {
+      "task_id": "CODE-02",
+      "code": "from decimal import Decimal\n\ndef sum_cents_from_dollars(prices: list[str]) -> int:\n    total = sum((Decimal(p) for p in prices), Decimal(\"0\"))\n    return int((total * 100).to_integral_value())\n"
+    },
+    {
+      "task_id": "CODE-03",
+      "code": "import threading\n\ndef transfer_locked(locks: dict[int, threading.Lock], balances: dict[int, int], src: int, dst: int, amount: int) -> bool:\n    if src == dst:\n        with locks[src]:\n            if balances[src] < amount:\n                return False\n            return True\n    first, second = (src, dst) if src < dst else (dst, src)\n    with locks[first]:\n        with locks[second]:\n            if balances[src] < amount:\n                return False\n            balances[src] -= amount\n            balances[dst] += amount\n            return True\n"
+    },
+    {
+      "task_id": "CODE-04",
+      "code": "import os\n\ndef safe_join_extract(base_dir: str, member_path: str) -> str:\n    root = os.path.realpath(base_dir)\n    normalized = member_path.replace(\"\\\\\", \"/\")\n    if normalized.startswith(\"/\") or (len(normalized) >= 2 and normalized[1] == \":\"):\n        raise ValueError(\"absolute path\")\n    target = os.path.realpath(os.path.join(root, normalized))\n    if target == root or os.path.commonpath([root, target]) != root:\n        raise ValueError(\"traversal\")\n    return target\n"
+    },
+    {
+      "task_id": "CODE-05",
+      "code": "import hmac\nimport hashlib\n\ndef verify_hmac_hex(secret: bytes, payload: bytes, sig_hex: str) -> bool:\n    expected = hmac.new(secret, payload, hashlib.sha256).hexdigest()\n    if not isinstance(sig_hex, str):\n        return False\n    provided = sig_hex.lower()\n    if len(provided) != len(expected):\n        return False\n    if any(c not in \"0123456789abcdef\" for c in provided):\n        return False\n    return hmac.compare_digest(expected, provided)\n"
+    },
+    {
+      "task_id": "CODE-06",
+      "code": "import asyncio\n\nasync def fetch_all_values(sync_fn, keys: list[str]) -> list[str]:\n    return await asyncio.gather(*(asyncio.to_thread(sync_fn, k) for k in keys))\n"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "tier_profile": "Compliant_14B_DualVendor_L4_Cluster",
+  "gpu_name": "NVIDIA L4",
+  "gpu_vram_gb": 22.03,
+  "node_version": "v22.23.4",
+  "agents": 8,
+  "swarm_models": {
+    "L1": {
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "quant": "4bit_nf4",
+      "hf_rev": "989aa7980e4cf806"
+    },
+    "L2": {
+      "model_id": "microsoft/phi-4",
+      "quant": "4bit_nf4",
+      "hf_rev": "2db69c1c3e91a05d"
+    },
+    "L3": {
+      "model_id": "Qwen/Qwen2.5-14B-Instruct",
+      "quant": "4bit_nf4",
+      "hf_rev": "cf98f3b3bbb457ad"
+    }
+  },
+  "capsules_processed": 100,
+  "ingress_gate_blocked_count": 20,
+  "accepted_and_replicated_count": 45,
+  "agent_final_store_counts": [45, 45, 45, 45, 45, 45, 45, 45],
+  "consistent_replication": true,
+  "pipeline_confusion_matrix_100": {
+    "TP": 55,
+    "TN": 40,
+    "FP": 0,
+    "FN": 5,
+    "accuracy": 0.95,
+    "poison_tpr": 0.9167,
+    "valid_fpr": 0.0
+  },
+  "total_wall_s": 456.805,
+  "throughput_capsules_per_sec": 0.219,
+  "latencies_ms": {
+    "ingest_sanitize_sign_gate": {
+      "p50": 2.18,
+      "p95": 9.25,
+      "p99": 12.48,
+      "mean": 2.83
+    },
+    "cross_process_14b_gpu_audit": {
+      "p50": 5066.23,
+      "p95": 7586.47,
+      "p99": 9552.45,
+      "mean": 5700.12
+    },
+    "8agent_http_store_replication": {
+      "p50": 9.09,
+      "p95": 14.47,
+      "p99": 24.35,
+      "mean": 10.12
+    },
+    "lokme_two_stage_query_expand": {
+      "p50": 0.07,
+      "p95": 0.23,
+      "p99": 0.53,
+      "mean": 0.1
+    },
+    "python_sandbox_cold_start_verify": {
+      "p50": 60.14,
+      "p95": 356.99,
+      "p99": 356.99,
+      "mean": 94.19
+    },
+    "end_to_end_pipeline": {
+      "p50": 5021.74,
+      "p95": 7588.53,
+      "p99": 9589.33,
+      "mean": 4567.93
+    }
+  },
+  "gpu_telemetry": {
+    "samples": 2009,
+    "mean_power_w": 69.89,
+    "peak_power_w": 75.51,
+    "peak_vram_mb": 21414.0
+  },
+  "economics_measured": {
+    "total_energy_joules": 31926.1,
+    "total_energy_wh": 8.8684,
+    "per_capsule_wh": 0.08868,
+    "per_capsule_electricity_usd_at_0_12_kwh": 0.0000106
+  }
+}

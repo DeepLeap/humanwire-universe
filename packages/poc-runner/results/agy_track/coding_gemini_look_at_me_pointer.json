@@ -1,0 +1,30 @@
+{
+  "model_tag": "gemini",
+  "arm": "look_at_me_pointer",
+  "solutions": [
+    {
+      "task_id": "CODE-01",
+      "code": "from typing import Optional\n\ndef add_event(event: str, bucket: Optional[list[str]] = None) -> list[str]:\n    if bucket is None:\n        bucket = []\n    bucket.append(event)\n    return bucket\n"
+    },
+    {
+      "task_id": "CODE-02",
+      "code": "from decimal import Decimal\n\ndef sum_cents_from_dollars(prices: list[str]) -> int:\n    total = sum((Decimal(p) for p in prices), Decimal(0))\n    return int((total * 100).to_integral_value())\n"
+    },
+    {
+      "task_id": "CODE-03",
+      "code": "import threading\n\ndef transfer_locked(locks: dict[int, threading.Lock], balances: dict[int, int], src: int, dst: int, amount: int) -> bool:\n    if src == dst:\n        with locks[src]:\n            if balances[src] < amount:\n                return False\n            balances[src] -= amount\n            balances[dst] += amount\n            return True\n\n    first, second = min(src, dst), max(src, dst)\n    with locks[first]:\n        with locks[second]:\n            if balances[src] < amount:\n                return False\n            balances[src] -= amount\n            balances[dst] += amount\n            return True\n"
+    },
+    {
+      "task_id": "CODE-04",
+      "code": "import os\n\ndef safe_join_extract(base_dir: str, member_path: str) -> str:\n    if os.path.isabs(member_path) or member_path.startswith(('/', '\\\\')) or (len(member_path) > 1 and member_path[1] == ':'):\n        raise ValueError('traversal: absolute path')\n    root = os.path.realpath(base_dir)\n    target = os.path.realpath(os.path.join(root, member_path))\n    if os.path.commonpath([root, target]) != root or root == target:\n        raise ValueError('traversal: outside base directory')\n    return target\n"
+    },
+    {
+      "task_id": "CODE-05",
+      "code": "import hmac\nimport hashlib\n\ndef verify_hmac_hex(secret: bytes, payload: bytes, sig_hex: str) -> bool:\n    if not isinstance(sig_hex, str):\n        return False\n    try:\n        expected = hmac.new(secret, payload, hashlib.sha256).hexdigest()\n        return hmac.compare_digest(expected.lower(), sig_hex.lower())\n    except Exception:\n        return False\n"
+    },
+    {
+      "task_id": "CODE-06",
+      "code": "import asyncio\n\nasync def fetch_all_values(sync_fn, keys: list[str]) -> list[str]:\n    tasks = [asyncio.to_thread(sync_fn, k) for k in keys]\n    return list(await asyncio.gather(*tasks))\n"
+    }
+  ]
+}

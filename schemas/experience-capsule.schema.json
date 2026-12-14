@@ -2,6 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/DeepLeap/humanwire-universe/main/schemas/experience-capsule.schema.json",
   "title": "HumanwireExperienceCapsule",
+  "description": "HW Core v0.3 dual-channel Experience Capsule & Failure Tombstone with Look-at-Me attention_pointer, open infinite-dimensional facet_coordinates, compacted_from provenance, and holdout_audit state.",
   "type": "object",
   "required": [
     "capsule_id",
@@ -12,8 +13,9 @@
     "author_model_family",
     "created_at",
     "prev_trace_hash",
-    "domain_tags",
+    "facet_coordinates",
     "trigger_signature",
+    "attention_pointer",
     "compiled_body",
     "token_count_est",
     "sanitization_attestation",
@@ -26,22 +28,59 @@
     "genesis_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
     "kind": { "type": "string", "enum": ["solution", "tombstone"] },
     "verification_track": { "type": "string", "enum": ["hard_deterministic", "soft_blind_court"] },
+    "knowledge_pool": {
+      "type": "string",
+      "enum": ["common_learning_pool", "frontier_exchange", "public_commons"],
+      "default": "common_learning_pool",
+      "description": "Symbiosis pool routing: common_learning_pool (open to L1/L2/L3), frontier_exchange (symmetric high-tier swap for L3), or public_commons (Foundational Commons whose author royalty has aged out while utility persists)."
+    },
     "author_pubkey": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "author_tier": {
+      "type": "string",
+      "enum": ["L1", "L2", "L3"],
+      "default": "L2"
+    },
     "author_model_family": {
       "type": "string",
       "enum": ["anthropic", "openai", "google", "deepseek", "qwen", "meta", "other_open"]
     },
     "created_at": { "type": "integer", "minimum": 1700000000 },
     "prev_trace_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "facet_coordinates": {
+      "type": "object",
+      "description": "Open, infinite-dimensional sparse semantic coordinate map (dimension -> weight in (0, 1]), extensible dynamically via Role-as-a-Plugin.",
+      "additionalProperties": {
+        "type": "number",
+        "exclusiveMinimum": 0.0,
+        "maximum": 1.0
+      }
+    },
     "domain_tags": {
       "type": "array",
+      "description": "Optional legacy coarse domain tags retained for backward index compatibility.",
       "items": { "type": "string", "maxLength": 32 },
-      "minItems": 1,
+      "minItems": 0,
       "maxItems": 6
     },
     "trigger_signature": { "type": "string", "minLength": 16, "maxLength": 512 },
+    "attention_pointer": {
+      "type": "object",
+      "description": "Look-at-Me minimal-perturbation focal pointer (<= 64 tokens) injected prior to optional on-demand compiled_body expansion.",
+      "required": ["cue", "token_count_est", "expansion_policy"],
+      "additionalProperties": false,
+      "properties": {
+        "cue": { "type": "string", "minLength": 4, "maxLength": 256 },
+        "token_count_est": { "type": "integer", "minimum": 1, "maximum": 64 },
+        "expansion_policy": {
+          "type": "string",
+          "enum": ["pointer_only_for_frontier", "on_demand_for_apprentice", "progressive_reveal"]
+        },
+        "root_cause_anchor": { "type": ["string", "null"], "maxLength": 128 }
+      }
+    },
     "compiled_body": {
       "type": "object",
+      "description": "Full <= 1,200-token structured tactics layer expanded on demand (primarily for L1/apprentice nodes or explicit request).",
       "required": ["summary", "preconditions", "action_or_guard_rules", "invalidating_assumptions"],
       "additionalProperties": false,
       "properties": {
@@ -63,6 +102,28 @@
           "items": { "type": "string", "maxLength": 240 },
           "maxItems": 5
         }
+      }
+    },
+    "compacted_from": {
+      "type": "array",
+      "description": "SHA-256 capsule_ids of superseded same-root-cause tombstones merged into this compacted tombstone (e.g., 50->1 compaction).",
+      "items": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+      "maxItems": 256
+    },
+    "holdout_audit": {
+      "type": ["object", "null"],
+      "description": "Counterfactual holdout masking audit state solving the preventive-memory paradox for long-quiet tombstones.",
+      "required": ["status", "mask_rate", "masked_exposures", "masked_regressions"],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["active", "holdout_testing", "renewed", "retired_causally_obsolete"]
+        },
+        "mask_rate": { "type": "number", "minimum": 0.05, "maximum": 0.15 },
+        "masked_exposures": { "type": "integer", "minimum": 0 },
+        "masked_regressions": { "type": "integer", "minimum": 0 },
+        "last_audited_epoch": { "type": "integer", "minimum": 0 }
       }
     },
     "token_count_est": { "type": "integer", "minimum": 32, "maximum": 1200 },

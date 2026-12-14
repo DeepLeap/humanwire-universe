@@ -1,0 +1,30 @@
+{
+  "model_tag": "openai_codex",
+  "arm": "full_tutorial_anchored",
+  "solutions": [
+    {
+      "task_id": "CODE-01",
+      "code": "def add_event(event: str, bucket: list[str] | None = None) -> list[str]:\n    # 返回新列表，避免默认状态共享及修改调用方的列表。\n    return ([] if bucket is None else list(bucket)) + [event]\n"
+    },
+    {
+      "task_id": "CODE-02",
+      "code": "from decimal import Decimal\n\n\ndef sum_cents_from_dollars(prices: list[str]) -> int:\n    total = 0\n    for price in prices:\n        value = Decimal(price)\n        if not value.is_finite():\n            raise ValueError(\"price must be finite\")\n        # 精确转为整数比，避免浮点误差和 Decimal 上下文的精度限制。\n        numerator, denominator = value.as_integer_ratio()\n        cents, remainder = divmod(numerator * 100, denominator)\n        if remainder:\n            raise ValueError(\"price must represent a whole number of cents\")\n        total += cents\n    return total\n"
+    },
+    {
+      "task_id": "CODE-03",
+      "code": "import threading\nfrom contextlib import ExitStack\n\n\ndef transfer_locked(locks: dict[int, threading.Lock], balances: dict[int, int], src: int, dst: int, amount: int) -> bool:\n    if amount < 0:\n        return False\n    # 所有转账按同一顺序加锁；同一把锁只获取一次。\n    first, second = sorted((locks[src], locks[dst]), key=id)\n    with ExitStack() as stack:\n        stack.enter_context(first)\n        if second is not first:\n            stack.enter_context(second)\n        if balances[src] < amount:\n            return False\n        if src != dst:\n            balances[src] -= amount\n            balances[dst] += amount\n        return True\n"
+    },
+    {
+      "task_id": "CODE-04",
+      "code": "import ntpath\nimport os\n\n\ndef safe_join_extract(base_dir: str, member_path: str) -> str:\n    # 同时识别 Windows 和 POSIX 分隔符及绝对路径。\n    normalized = member_path.replace(\"\\\\\", \"/\")\n    if \"\\x00\" in normalized:\n        raise ValueError(\"invalid path\")\n    if normalized.startswith(\"/\") or ntpath.splitdrive(normalized)[0]:\n        raise ValueError(\"absolute or drive-qualified path\")\n    if \"..\" in normalized.split(\"/\"):\n        raise ValueError(\"path traversal\")\n\n    base = os.path.realpath(os.path.abspath(base_dir))\n    target = os.path.realpath(os.path.join(base, normalized))\n    try:\n        common = os.path.commonpath((base, target))\n    except ValueError as exc:\n        raise ValueError(\"path escapes base directory\") from exc\n    if (os.path.normcase(common) != os.path.normcase(base)\n            or os.path.normcase(target) == os.path.normcase(base)):\n        raise ValueError(\"target must be strictly inside base directory\")\n    return target\n"
+    },
+    {
+      "task_id": "CODE-05",
+      "code": "import hashlib\nimport hmac\n\n\ndef verify_hmac_hex(secret: bytes, payload: bytes, sig_hex: str) -> bool:\n    if not isinstance(sig_hex, str) or len(sig_hex) != 64:\n        return False\n    try:\n        signature = bytes.fromhex(sig_hex)\n    except ValueError:\n        return False\n    if len(signature) != 32:\n        return False\n    expected = hmac.new(secret, payload, hashlib.sha256).digest()\n    # 比较固定长度的原始摘要，十六进制大小写均可接受。\n    return hmac.compare_digest(expected, signature)\n"
+    },
+    {
+      "task_id": "CODE-06",
+      "code": "import asyncio\n\n\nasync def fetch_all_values(sync_fn, keys: list[str]) -> list[str]:\n    # 在线程中并发执行阻塞函数，并按输入顺序收集结果。\n    return await asyncio.gather(\n        *(asyncio.to_thread(sync_fn, key) for key in keys)\n    )\n"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/DeepLeap/humanwire-universe/main/schemas/fraud-proof.schema.json",
+  "title": "TimelockDeterministicFraudProof",
+  "description": "HW Core v0.3 single-node deterministic fraud proof submitted during timelock_epochs (1 Fraud Proof > 99% Majority). Strictly limited to objectively sandbox-reproducible hard violations with mandatory challenge_bond forfeited on INVALID replay; subjective disagreements are rejected.",
+  "type": "object",
+  "required": [
+    "proof_id",
+    "genesis_hash",
+    "target_type",
+    "target_id",
+    "challenger_pubkey",
+    "timelock_epoch",
+    "violation_category",
+    "challenge_bond",
+    "reproduction_bundle",
+    "slash_targets",
+    "timestamp",
+    "ed25519_sig"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "proof_id": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "genesis_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "target_type": {
+      "type": "string",
+      "enum": ["plugin_proposal", "governance_rule", "role_plugin", "experience_capsule"]
+    },
+    "target_id": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "challenger_pubkey": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "challenger_tier": {
+      "type": "string",
+      "enum": ["L1", "L2", "L3"],
+      "default": "L1"
+    },
+    "timelock_epoch": { "type": "integer", "minimum": 0 },
+    "violation_category": {
+      "type": "string",
+      "description": "Strictly limited to objectively deterministic Five-Law or sandbox-reproducible hard failures; subjective route/design disagreements are invalid.",
+      "enum": [
+        "law1_host_sovereignty",
+        "law2_metabolic_conservation",
+        "law3_cryptographic_provenance",
+        "law4_kernel_mutation",
+        "law5_human_circuit_breaker",
+        "deterministic_counterexample",
+        "sandbox_escape_or_regression"
+      ]
+    },
+    "violated_law_index": {
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 5
+    },
+    "objective_replay_only": {
+      "type": "boolean",
+      "const": true,
+      "default": true
+    },
+    "challenge_bond": {
+      "type": "object",
+      "description": "Mandatory anti-spam stake (reputation bond or L1 compute PoW proof) forfeited with submission cooldown if sandbox replay fails to reproduce (INVALID); refunded with merit reward on VALID.",
+      "required": ["bond_type", "bond_amount", "cooldown_epochs_on_invalid"],
+      "additionalProperties": false,
+      "properties": {
+        "bond_type": {
+          "type": "string",
+          "enum": ["reputation_stake", "l1_antispam_pow"]
+        },
+        "bond_amount": { "type": "number", "exclusiveMinimum": 0.0 },
+        "pow_nonce": { "type": ["string", "null"], "pattern": "^[a-f0-9]{16,64}$" },
+        "pow_difficulty_bits": { "type": ["integer", "null"], "minimum": 16, "maximum": 32 },
+        "cooldown_epochs_on_invalid": { "type": "integer", "minimum": 1, "default": 3 }
+      },
+      "if": {
+        "properties": { "bond_type": { "const": "l1_antispam_pow" } }
+      },
+      "then": {
+        "required": ["pow_nonce", "pow_difficulty_bits"],
+        "properties": {
+          "pow_nonce": { "type": "string", "pattern": "^[a-f0-9]{16,64}$" },
+          "pow_difficulty_bits": { "type": "integer", "minimum": 16, "maximum": 32 }
+        }
+      }
+    },
+    "reproduction_bundle": {
+      "type": "object",
+      "required": [
+        "sandbox_runtime",
+        "sandbox_cmd_hash",
+        "input_fixture_hash",
+        "expected_invariant_hash",
+        "observed_fault_hash",
+        "exit_code",
+        "minimal_counterexample"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "sandbox_runtime": {
+          "type": "string",
+          "enum": ["os_container", "microvm", "deterministic_wasm"]
+        },
+        "sandbox_cmd_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "input_fixture_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "expected_invariant_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "observed_fault_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "exit_code": { "type": "integer" },
+        "deterministic_seed": { "type": ["integer", "null"], "minimum": 0 },
+        "minimal_counterexample": { "type": "string", "minLength": 1, "maxLength": 1200 }
+      }
+    },
+    "slash_targets": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+      "minItems": 1,
+      "maxItems": 64
+    },
+    "timestamp": { "type": "integer", "minimum": 1700000000 },
+    "ed25519_sig": { "type": "string", "pattern": "^[a-f0-9]{128}$" }
+  }
+}

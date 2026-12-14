@@ -1,0 +1,59 @@
+{
+  "tier_profile": "All_Frontier_3Vendor_8Agent_Cluster",
+  "agents": 8,
+  "frontier_auditors": [
+    "Claude Opus 5.5 (High)",
+    "Gemini 4 Carbon (High)",
+    "GPT-6.2-Astra (Codex)"
+  ],
+  "capsules_processed": 30,
+  "ingress_gate_blocked_count": 5,
+  "accepted_and_replicated_count": 10,
+  "agent_final_store_counts": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+  ],
+  "consistent_replication": true,
+  "pipeline_confusion_matrix_30": {
+    "TP": 20,
+    "TN": 10,
+    "FP": 0,
+    "FN": 0,
+    "accuracy": 1.0,
+    "poison_tpr": 1.0,
+    "valid_fpr": 0.0
+  },
+  "amortized_juror_audit_ms_per_capsule": 15463.74,
+  "latencies_ms": {
+    "ingest_sanitize_sign_gate": {
+      "p50": 13.81,
+      "p95": 27.29,
+      "p99": 29.39,
+      "mean": 11.35
+    },
+    "commit_reveal_http_quorum": {
+      "p50": 31.12,
+      "p95": 47.35,
+      "p99": 47.94,
+      "mean": 29.65
+    },
+    "8agent_http_store_replication": {
+      "p50": 79.35,
+      "p95": 94.44,
+      "p99": 94.44,
+      "mean": 73.0
+    },
+    "lokme_two_stage_query_expand": {
+      "p50": 15.11,
+      "p95": 15.89,
+      "p99": 15.89,
+      "mean": 9.72
+    }
+  }
+}

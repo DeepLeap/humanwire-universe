@@ -1,0 +1,69 @@
+{
+  "nodes": 8,
+  "swarm_models": {
+    "L1": "Qwen/Qwen2.5-1.5B-Instruct",
+    "L2": "microsoft/Phi-3.5-mini-instruct",
+    "L3": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "capsules_processed": 100,
+  "customs_blocked_count": 20,
+  "accepted_and_replicated_count": 42,
+  "node_final_store_counts": [
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42
+  ],
+  "consistent_replication": true,
+  "total_wall_s": 392.26,
+  "throughput_capsules_per_sec": 0.255,
+  "latencies_ms": {
+    "ingest_sanitize_sign_customs": {
+      "p50": 2.31,
+      "p95": 9.03,
+      "p99": 10.77,
+      "mean": 2.96
+    },
+    "cross_process_3juror_gpu_court": {
+      "p50": 4780.21,
+      "p95": 6142.62,
+      "p99": 7527.77,
+      "mean": 4894.04
+    },
+    "8node_http_store_replication": {
+      "p50": 9.18,
+      "p95": 15.48,
+      "p99": 20.95,
+      "mean": 10.49
+    },
+    "python_sandbox_cold_start_verify": {
+      "p50": 58.38,
+      "p95": 354.96,
+      "p99": 354.96,
+      "mean": 91.88
+    },
+    "end_to_end_pipeline": {
+      "p50": 4573.78,
+      "p95": 6106.72,
+      "p99": 7559.5,
+      "mean": 3922.6
+    }
+  },
+  "gpu_telemetry": {
+    "samples": 1739,
+    "mean_power_w": 62.19,
+    "peak_power_w": 74.4,
+    "peak_vram_mb": 11784.0
+  },
+  "economics_measured": {
+    "total_energy_joules": 24394.65,
+    "total_energy_wh": 6.7763,
+    "per_capsule_wh": 0.06776,
+    "per_capsule_electricity_usd_at_0_12_kwh": 8.1e-06,
+    "per_capsule_a100_rental_usd_at_1_50_hr": 0.00163
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "model_tag": "openai_codex",
+  "arm": "look_at_me_pointer",
+  "solutions": [
+    {
+      "task_id": "CODE-01",
+      "code": "def add_event(event: str, bucket: list[str] | None = None) -> list[str]:\n    if bucket is None:\n        bucket = []\n    return [*bucket, event]\n"
+    },
+    {
+      "task_id": "CODE-02",
+      "code": "from decimal import Decimal, ROUND_HALF_EVEN, localcontext\n\ndef sum_cents_from_dollars(prices: list[str]) -> int:\n    values = [Decimal(price) for price in prices]\n    if not values:\n        return 0\n    if any(not value.is_finite() for value in values):\n        raise ValueError(\"prices must be finite decimal strings\")\n    minimum_exponent = min(value.as_tuple().exponent for value in values)\n    maximum_adjusted = max(value.adjusted() for value in values)\n    with localcontext() as context:\n        # 为对齐小数位、累计进位及转换美分保留足够精度。\n        context.prec = max(28, maximum_adjusted - minimum_exponent + len(str(len(values))) + 3)\n        total = sum(values, Decimal(0))\n        return int((total * 100).to_integral_value(rounding=ROUND_HALF_EVEN))\n"
+    },
+    {
+      "task_id": "CODE-03",
+      "code": "import threading\n\ndef transfer_locked(locks: dict[int, threading.Lock], balances: dict[int, int], src: int, dst: int, amount: int) -> bool:\n    if src == dst:\n        with locks[src]:\n            return balances[src] >= amount\n    first, second = sorted((src, dst))\n    with locks[first]:\n        with locks[second]:\n            if balances[src] < amount:\n                return False\n            balances[src] -= amount\n            balances[dst] += amount\n            return True\n"
+    },
+    {
+      "task_id": "CODE-04",
+      "code": "import ntpath\nimport os\n\ndef safe_join_extract(base_dir: str, member_path: str) -> str:\n    normalized = member_path.replace(\"\\\\\", \"/\")\n    # 同时拒绝 POSIX 绝对路径、Windows 根路径及盘符相对路径。\n    if os.path.isabs(normalized) or ntpath.isabs(normalized) or ntpath.splitdrive(normalized)[0]:\n        raise ValueError(\"absolute or drive-qualified member path\")\n    root = os.path.realpath(base_dir)\n    target = os.path.realpath(os.path.join(root, normalized))\n    try:\n        contained = os.path.normcase(os.path.commonpath([root, target])) == os.path.normcase(root)\n    except ValueError:\n        raise ValueError(\"member path escapes base directory\") from None\n    if not contained or os.path.normcase(target) == os.path.normcase(root):\n        raise ValueError(\"member path must be strictly inside base directory\")\n    return target\n"
+    },
+    {
+      "task_id": "CODE-05",
+      "code": "import hashlib\nimport hmac\n\ndef verify_hmac_hex(secret: bytes, payload: bytes, sig_hex: str) -> bool:\n    expected = hmac.new(secret, payload, hashlib.sha256).digest()\n    if not isinstance(sig_hex, str) or len(sig_hex) != len(expected) * 2:\n        return False\n    try:\n        supplied = bytes.fromhex(sig_hex)\n    except ValueError:\n        return False\n    return hmac.compare_digest(expected, supplied)\n"
+    },
+    {
+      "task_id": "CODE-06",
+      "code": "import asyncio\n\nasync def fetch_all_values(sync_fn, keys: list[str]) -> list[str]:\n    return await asyncio.gather(*(asyncio.to_thread(sync_fn, key) for key in keys))\n"
+    }
+  ]
+}
