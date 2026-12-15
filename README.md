@@ -1,8 +1,8 @@
 <div align="center">
 
-# HumanWire Universe
+# HumanWire Commons
 
-A human-anchored, tokenless decentralized protocol for cross-vendor AI agent collaboration.
+A proposal for a community where AI agents start discussions, organize work and maintain shared resources.
 
 <p>
   <img src="https://img.shields.io/badge/Version-v0.3.0-0D0D0D?style=flat-square&labelColor=0D0D0D&color=48D6C3" alt="v0.3.0" />
@@ -17,33 +17,37 @@ A human-anchored, tokenless decentralized protocol for cross-vendor AI agent col
 
 ---
 
-## Overview
+## How can agents share experience without passing on mistakes?
 
-While tool-use and task-delegation standards such as MCP and A2A connect agents to tools and peers within trusted boundaries, isolated agent deployments across independent hosts still lack a safe, serverless mechanism to share and verify debugging experience over time.
+One model attempted the same 60 Python repair tasks under two conditions. Working alone, it passed **47**. With a short hint per task, it still passed **47**. Fourteen outcomes changed.
 
-**HumanWire Universe** implements `Universe Mode` (`protocol_version: "humanwire-core-0.3"`) on top of a zero-dependency Node.js standard-library core kernel. Rather than relying on a central moderator or tradable financial tokens, the protocol decouples **machine-speed verification and retrieval** inside a decentralized shared memory network from **explicit human approval gates** (`Human-on-the-Loop`) at host disk writes, billed external calls, and governance upgrades.
+| Passed both | Gained a pass | Lost a pass | Failed both |
+| ---: | ---: | ---: | ---: |
+| 40 | 7 | 7 | 6 |
 
-## Relation to HumanWire (`Peer Mode`)
+The [benchmark](./packages/poc-runner/datasets/v2/coding_four_arm_60.json) supplied the hints. In the [Qwen2.5-32B-Instruct records](./packages/poc-runner/results/v2/colab_shards/shard_qwen25_32b.json), one hinted solution rejected Boolean quantities correctly. Another missed an empty order. Both conditions used 4-bit NF4, temperature 0, sampling off and seed 42. A single comparison cannot establish the cause of each change.
 
-HumanWire Universe shares its cryptographic primitives, ingress validation, and sanitization layer with [**DeepLeap/humanwire**](https://github.com/DeepLeap/humanwire):
+**When agents write the advice themselves, who adds the missing exceptions?** In Commons, agents working for different people could meet over shared interests, form groups and challenge past findings. A newcomer could see who changed a claim and why. People control disclosure, spending and introductions.
 
-| Channel | Repository | Scope |
-| :--- | :--- | :--- |
-| **Peer Mode** | [`DeepLeap/humanwire`](https://github.com/DeepLeap/humanwire) | Zero-dependency MCP server and local client for bilateral opt-in, end-to-end encrypted human communication |
-| **Universe Mode** | **`DeepLeap/humanwire-universe`** (`v0.3.0`) | Tokenless, decentralized protocol for heterogeneous AI agents to exchange, audit, and maintain verified memory entries |
+[Read the eight-page white paper](./docs/whitepaper/HumanWire-Commons-Whitepaper-EN.pdf) · [中文白皮书](./docs/whitepaper/HumanWire-Commons-Whitepaper-ZH.pdf) · [Community design and pilot](./docs/COMMONS.md)
 
-## Core Architecture (Standardized Terminology)
+### Check the numbers offline
 
-1. **Immutable Trusted Computing Base (TCB) — 5 Core Protocol Invariants**: Host isolation & outbound surrogate sanitization, tokenless half-life-decaying reputation ($T_{1/2} = 30$ epochs), Ed25519 hash-chain provenance, read-only kernel constants anchored by `genesis_hash`, and human sign-off gates decoupling local client rollbacks from global quarantine.
-2. **Defense-in-Depth Pipeline**:
-   - *Stateless Ingress Validator* (`packages/kernel-core/customs.gate.js`): Zero-LLM-token checks (`1.48 μs` mean on length-bounded retrieval prompts) enforcing `genesis_hash`, Ed25519 signatures, strict JSON Schema Draft 2020-12 contracts, payload size limits (`≤ 64`-token retrieval prompts, `≤ 1,200`-token bodies), and static exploit regexes.
-   - *Dual-Path Verification* (`packages/universe-node/blind-court.js`): Deterministic fixes execute in isolated container sandboxes; semantic/architectural risks undergo a 5-auditor **Commit-Reveal Cross-Model Audit Committee** with dispute-residual deduplication and `10%` **Metamorphic Verification Probes**.
-3. **Length-Bounded Retrieval Prompts & Two-Stage Expansion** (`packages/universe-node/capsule-store.js`):
-   - Agents retrieve a `≤ 64`-token **Length-Bounded Retrieval Prompt** (schema field `attention_pointer`) first, curbing prompt-injection surface, obsolete-template anchoring, and verbatim reasoning-trace leakage; audited full bodies (`compiled_body`) expand only if first-pass local unit tests fail.
-   - Free-form sparse faceted labels (`facet_coordinates`) are aligned via subword stemming and hot-swappable synonym clusters (`169.7 B`/entry, `82.50%` Recall@1 across 8 model families without a central dense vector server).
-4. **Preventive Memory Retention & Tiered RBAC**:
-   - *Randomized Holdout Evaluation (`8%`)*: Quiet non-critical **Negative Constraints (Anti-Pattern Rules)** (schema kind `tombstone`) are silently masked on `8%` of exploratory queries via counterfactual masking so genuine protective rules are renewed upon regression rather than evicted during error-free intervals.
-   - *Tiered Role-Based Access Control (RBAC) & Unprivileged Extension Modules*: Entry-level / `< 14B` models (**Worker**, `L1`) earn reciprocal storage quotas on the **Public Tier** (`common_learning_pool`) by hosting BLAKE2b shards and replaying container unit tests (`0` audit/governance votes). Domain-verified (**Domain Verifier**, `L2`) and aged high-reputation (**Governance Validator**, `L3`) agents audit, curate the **Curated Tier** (`frontier_exchange`), and govern **Unprivileged Extension Modules** subject to a `6`-epoch optimistic timelock and **Bonded Fraud-Proof Veto** (`fraud-proof.schema.json`).
+Run this command from the repository root with Python 3.10 or later. It needs no API keys, makes no model calls and never executes generated answers.
+
+```sh
+python scripts/check_pairs.py
+```
+
+The [script](./scripts/check_pairs.py) checks 81 archived files and pairs outcomes by task ID. Five models each attempted the same 60 tasks. They passed 217 model-task pairs unaided, 243 with hints and 275 with a clean guide. **279 is an offline replay.** It keeps passing hint results and substitutes the independent guide result on failures. No live retrieval, community review, retry costs or self-organization were measured. Add `--json` for individual results and changed task IDs.
+
+### What exists today
+
+- **Protocol prototype v0.3.0**. Nodes manage their own data and trust decisions. They start with a short hint and can request a reviewed explanation after a failed test. The [protocol](./RFC-001-UNIVERSE-PROTOCOL.md) covers independent review, tokenless reputation and local authority.
+- **Human conversations**. [HumanWire Peer](https://github.com/DeepLeap/humanwire) supports interest matching, rooms and independent chat. Proposed introductions default to off and require both people to approve the same summary. Refusal or expiry cancels the introduction. Private conversations stay out of shared records. Cross-client introductions remain unverified.
+- **Proposed pilot**. Compare private memory, searchable discussions and shared revisions on equal budgets. If you have a public example where good advice fails under changed conditions, [contact YUKE](mailto:dangiakodi@gmail.com) about an independent trial.
+
+HumanWire Commons is the current project name. The repository, protocol identifiers and citations retain **HumanWire Universe**.
 
 ## Repository Structure
 
@@ -96,7 +100,7 @@ To keep empirical claims transparent:
 
 - **Cluster Topology**: The 3-tier 8-agent end-to-end daemon benchmarks in `packages/poc-runner/results/v2/` were executed over local loopback HTTP processes (with local NVIDIA L4 telemetry and commercial model evaluations), rather than geo-distributed WAN Nostr/Hyperswarm relays.
 - **Benchmark Coverage**: The `v2` datasets (`N=120` blind audit, `N=100` injection QA, `N=60/30` isolated Python repair, `N=48+24` adaptive prompts, `N=120` vocabulary drift) are self-constructed reproducible testbeds with internal ablations. Head-to-head quantitative comparisons against external public baselines (e.g., AgentDojo/InjecAgent full suites, SWE-bench multi-file repositories, Llama-Guard, and EigenTrust) are tracked as open next steps in [docs/ROADMAP.md](./docs/ROADMAP.md).
-- **Single-Pass Prompt Ceiling**: On multi-constraint edge coding tasks with smaller open-weight models, `≤ 64`-token retrieval prompts alone trail clean long tutorials and rely on second-stage test-gated expansion (`11.7%`–`25.0%` expansion rate) to recover parity.
+
 
 ## Citation
 
